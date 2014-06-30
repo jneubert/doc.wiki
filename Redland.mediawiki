@@ -8,11 +8,6 @@ Package in default base repository: 1.0.7
 
 Download *.src.rpm from http://download.librdf.org/source/:
 
- -rw-r--r--. 1 root root 1.4M Jan 21  2011 raptor2-2.0.0-0.fc14.src.rpm
- -rw-r--r--. 1 root root 1.4M Jan 21  2011 rasqal-0.9.22-0.fc14.src.rpm
- -rw-r--r--. 1 root root 3.7M Jul  6  2008 redland-1.0.8-1.src.rpm
- -rw-r--r--. 1 root root 739K Jul  6  2008 redland-bindings-1.0.8.1-1.src.rpm
-
   -rw-r--r--. 1 root root 1.5M Jul 19  2009 raptor-1.4.19-1.src.rpm
   -rw-r--r--. 1 root root 1.1M Jul  6  2008 rasqal-0.9.16-1.src.rpm
   -rw-r--r--. 1 root root 3.7M Jul  6  2008 redland-1.0.8-1.src.rpm
