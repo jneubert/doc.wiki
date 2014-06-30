@@ -68,5 +68,5 @@ crashes with
   make[2]: *** [rdf_storage_sqlite.lo] Error 1
   make[2]: Leaving directory `/root/rpmbuild/BUILD/redland-1.0.8/librdf'
 
-aborted for now
+''aborted for now, preliminary results on nbt3''
 
