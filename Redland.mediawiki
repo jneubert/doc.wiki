@@ -18,6 +18,8 @@ Download *.src.rpm from http://download.librdf.org/source/:
   -rw-r--r--. 1 root root 3.7M Jul  6  2008 redland-1.0.8-1.src.rpm
   -rw-r--r--. 1 root root 739K Jul  6  2008 redland-bindings-1.0.8.1-1.src.rpm
 
+(The raptor2-2.0.0-0.fc14.src.rpm and rasqal-0.9.22-0.fc14.src.rpm from 2011 seem incompatible with redland-1.0.8.)
+
 Install dependencies:
 
   yum install rpm-build curl-devel mysql-devel libtool sqlite-devel gtk-doc mpfr-devel pcre-devel perl-XML-DOM
