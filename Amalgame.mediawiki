@@ -7,11 +7,9 @@ Reference alignments can be loaded from files containing skos mappings (e.g., in
 
 From the Amalgame main screen, choose "upload existing/reference alignment", and upload the file. The resulting graph gets a name like "reference_alignment2".
 
-> Once you have uploaded at least one such a graph, you should see an extra "Matcher" component called "import/preloaded" in the builder interface, which you can use to associate the uploaded file with your strategy. 
-
-> To do so, use the interface to match the source/target concepts in the preloaded alignments in the file with the source/target concepts in the vocabularies of your strategy. This will make sure that correspondences between concepts from other vocabularies are ignored in further computations.  If your alignment contains only such correspondences, it is a no-op that at least nicely integrates the preloaded correspondences in your strategy workflow.  
-
-> Once you have the preloaded alignment in your strategy, you can either use it as just another in input in your strategy, and/or mark it with the new status "reference" in case it will be used to compute the reference statistics along with any manual evaluation graph that you will have created and also marked as having the "reference" status.  In case you want to reuse manual evaluation graphs from previous versions: just mark them with status reference and you should be fine. (Email by Jacco, 2014-07-09)
+<blockquote>Once you have uploaded at least one such a graph, you should see an extra "Matcher" component called "import/preloaded" in the builder interface, which you can use to associate the uploaded file with your strategy.<br/>
+To do so, use the interface to match the source/target concepts in the preloaded alignments in the file with the source/target concepts in the vocabularies of your strategy. This will make sure that correspondences between concepts from other vocabularies are ignored in further computations.  If your alignment contains only such correspondences, it is a no-op that at least nicely integrates the preloaded correspondences in your strategy workflow.<br/>
+Once you have the preloaded alignment in your strategy, you can either use it as just another in input in your strategy, and/or mark it with the new status "reference" in case it will be used to compute the reference statistics along with any manual evaluation graph that you will have created and also marked as having the "reference" status.  In case you want to reuse manual evaluation graphs from previous versions: just mark them with status reference and you should be fine. (Email by Jacco, 2014-07-09)</blockquote>
 
 
 ==Setup==
