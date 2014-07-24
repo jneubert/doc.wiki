@@ -124,3 +124,4 @@ Cleans up generated named graphs from intermediary results (+ cache).
 * [http://vimeo.com/23420503 Video tutorial]
 * [https://github.com/jrvosse/amalgame/blob/master/README.md Overview, terminology]
 * [https://github.com/jrvosse/amalgame Code]
+* [http://www.image.ece.ntua.gr/papers/378.pdf Giorgos Stoilos: A String Metric for Ontology Alignment] isub method
