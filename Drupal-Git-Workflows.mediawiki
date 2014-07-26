@@ -162,6 +162,10 @@ s. a. [https://drupal.org/patch/apply Applying patches]
 
 ===Deployment in Produktion===
 
+Maintenance mode per Drush:
+
+  drush vset maintenance_mode 1
+
 ====auf PROD/STAGE====
 
   update_drupal_inst.sh labs 7.x-1.5
