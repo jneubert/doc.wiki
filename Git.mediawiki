@@ -1,3 +1,14 @@
+==Häufiger gebrachte Befehle==
+===Feature Branch löschen===
+
+lokal:
+
+  git branch -D issue_xyz
+
+remote:
+
+  git push origin --delete issue_xyz
+
 ==Installation==
 
 ===Git (auf Clients und Repository-Server)===
