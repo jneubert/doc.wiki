@@ -1,4 +1,5 @@
-==Häufiger gebrachte Befehle==
+==Häufiger gebrauchte Befehle==
+
 ===Feature Branch löschen===
 
 lokal:
