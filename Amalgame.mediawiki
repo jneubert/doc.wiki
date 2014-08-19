@@ -83,8 +83,11 @@ and follow http://www.swi-prolog.org/build/unix.html
 
 Set in build
 
-  PREFIX=/usr/local        # or
-  PREFIX=/tmp/swi-prolog   # for a parallel installation in a temporary directory
+  PREFIX=/usr/local
+
+or, for a parallel installation in a temporary directory
+
+  PREFIX=/tmp/swi-prolog
 
 4) If installed in a temporary directory, set the shebang in ClioPatria/run.pl to
 
