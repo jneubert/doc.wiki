@@ -59,7 +59,7 @@ Amalgame is based on ClioPatria, which is requires the latest version of SWI-Pro
 
 ===Install SWI Prolog===
 
-====SWI-Prolog pl-devel (7.1.x) on CentOS 6.5===
+====SWI-Prolog pl-devel (7.1.x) on CentOS 6.5====
 
 1) Dependencies are installed as described below for SWI-Prolog 6.6.5
 
@@ -85,7 +85,7 @@ Set in build
 
   PREFIX=/usr/local
 
-or, for a parallel installation in a temporary directory
+or, for a parallel installation in a temporary directory,
 
   PREFIX=/tmp/swi-prolog
 
