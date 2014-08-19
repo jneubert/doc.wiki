@@ -13,7 +13,7 @@ Amalgame seems to collect results of all manual evaluation steps in a graph name
 
 Reference alignments can be loaded from files containing skos mappings (e.g., in Turtle syntax).
 
-From the Amalgame main screen, choose "upload existing/reference alignment", and upload the file. The resulting graph gets a name like "reference_alignment2".
+From the Amalgame main screen, choose "upload existing/reference alignment", and upload the file. The resulting graph gets a name like "http://localhost/ns/reference_alignment2". After the loaded graph has made known to the system (and is recognized as of rdf:type amalgame:LoadedMapping), it seems like it can be updated via "Repository -> Load local file", setting the aforementioned base URI. This could be used to aggregate alignments in a text file, and to update the graph after every addition to the file.
 
 <blockquote>Once you have uploaded at least one such a graph, you should see an extra "Matcher" component called "import/preloaded" in the builder interface, which you can use to associate the uploaded file with your strategy.<br/>
 To do so, use the interface to match the source/target concepts in the preloaded alignments in the file with the source/target concepts in the vocabularies of your strategy. This will make sure that correspondences between concepts from other vocabularies are ignored in further computations.  If your alignment contains only such correspondences, it is a no-op that at least nicely integrates the preloaded correspondences in your strategy workflow.<br/>
@@ -58,6 +58,42 @@ Amalgame needs them to know which resources are part of a scheme.
 Amalgame is based on ClioPatria, which is requires the latest version of SWI-Prolog.
 
 ===Install SWI Prolog===
+
+====SWI-Prolog pl-devel (7.1.x) on CentOS 6.5===
+
+1) Dependencies are installed as described below for SWI-Prolog 6.6.5
+
+2) The installation procedure for 7.1.x requires autoconf >= 2.66, which doesn't seem to be available via yum (at least not in rpmforge or epel). Therefore build and install a recent version of autoconf to /root/bin:
+
+  cd /tmp
+  wget http://ftp.gnu.org/gnu/autoconf/autoconf-2.69.tar.gz
+  tar xzfv autoconf-2.69.tar.gz
+  cd autoconf-2.69
+  ./configure --prefix=/root
+  make
+  make install
+  export PATH=/root/bin:$PATH
+
+3) Clone pl-devel
+
+  cd /tmp
+  git clone git://www.swi-prolog.org/home/pl/git/pl-devel.git
+
+and follow http://www.swi-prolog.org/build/unix.html
+
+Set in build
+
+  PREFIX=/usr/local        # or
+  PREFIX=/tmp/swi-prolog   # for a parallel installation in a temporary directory
+
+4) If installed in a temporary directory, set the shebang in ClioPatria/run.pl to
+
+  #!/tmp/swi-prolog/bin/swipl
+
+and in /etc/init.d/swipl-httpd, set
+
+  SWIPL=/tmp/swi-prolog/bin/swipl
+
 
 ====SWI-Prolog 6.6.5 on CentOS 6.5====
 
