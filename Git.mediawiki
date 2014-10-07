@@ -168,7 +168,7 @@ s.: [[Drupal Git Workflows]]
     
     # goto vendor branch
     git co jena-fuseki
-    rsync \-ravu \--delete \--exclude=.git\* \--exclude=log \--exclude=DB \--exclude=Lucene extracted_dir/ .
+    rsync -rav --delete --exclude=.git* --exclude=log --exclude=DB --exclude=Lucene extracted_dir/ .
     git diff && git st
     # add any new files
     git ci -am "synced from XXX-distribution.tar.gz"
