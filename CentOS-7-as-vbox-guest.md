@@ -26,7 +26,7 @@
 
 - Install required software
 ```bash
-  yum install bzip2 kernel-headers kernel-devel gcc
+  yum install bzip2 kernel-devel gcc perl
 ```
 - Insert (Devices -> Insert Guest Additions CD image) and mount ISO, run install
 ```bash
