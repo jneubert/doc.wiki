@@ -8,12 +8,12 @@
 
 - Download Centos ISO and insert (Settings -> Storage)
 - On the "Installation summary" screen
--- let Software Selection at the default (Minimal Install)
--- add and prioritize national keyboard
--- activate network adapters
--- set hostname
--- set timezone and activate ntp _(requires active network)_
--- adapt Installation Destination as required _(defaults work fine)_
+ - let Software Selection at the default (Minimal Install)
+ - add and prioritize national keyboard
+ - activate network adapters
+ - set hostname
+ - set timezone and activate ntp _(requires active network)_
+ - adapt Installation Destination as required _(defaults work fine)_
 - Begin installation
 - Set root password, add user
 - After first boot, login as root and update system
