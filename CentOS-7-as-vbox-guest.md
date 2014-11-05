@@ -17,20 +17,34 @@
 - Begin installation
 - Set root password, add user
 - After first boot, login as root and update system
-```bash
-  yum upgrade
-  reboot
-```
+    yum upgrade
+    reboot
 
 ### VBox guest addtions
 
 - Install required software
-```bash
-  yum install bzip2 kernel-devel gcc perl
-```
+    yum install bzip2 kernel-devel gcc perl
 - Insert (Devices -> Insert Guest Additions CD image) and mount ISO, run install
-```bash
-  mount /dev/cdrom /mnt
-  /mnt/VBoxLinuxAdditions.run
-  umount /mnt
-```
+    mount /dev/cdrom /mnt
+    /mnt/VBoxLinuxAdditions.run
+    umount /mnt
+
+### Install additional software
+
+#### basic
+
+    yum install wget git atop
+
+#### additional yum repositories
+
+	yum install epel-release
+	rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
+ 	rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-2.el7.elrepo.noarch.rpm
+
+#### web/db
+
+	yum install httpd httpd-devel php php-devel php-pgsql php-mbstring postgresql postgresql-devel
+
+### Weblinks
+
+https://community.centminmod.com/threads/centos-7-0-install-on-virtualbox-guest-server.730/
