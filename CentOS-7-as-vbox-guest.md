@@ -9,18 +9,24 @@
 - Download Centos iso and mount for vm
 - 
 - update system
+```bash
   yum upgrade
   reboot
+```
 
 # VBox guest addtions
 
 - Install required software
+```bash
   yum install bzip2 kernel-headers kernel-devel gcc
+```
 - Vbox menu: Devices -> Insert Guest Additions CD image
 - mount
+```bash
   mount /dev/cdrom /mnt
   /mnt/VBoxLinuxAdditions.run
   umount /mnt
+```
 
 
 
