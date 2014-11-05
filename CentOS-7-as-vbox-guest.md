@@ -1,10 +1,10 @@
-# Preparations in vbox
+### Preparations in vbox
 
 - Use latest (currently 4.3.18) vbox software
 - Create virtual machine
 - Add network devices as required _(to be recognized by Centos installer)_
 
-# Install CentOS
+### Install CentOS
 
 - Download Centos ISO and insert (Settings -> Storage)
 - On the "Installation summary" screen
@@ -22,7 +22,7 @@
   reboot
 ```
 
-# VBox guest addtions
+### VBox guest addtions
 
 - Install required software
 ```bash
