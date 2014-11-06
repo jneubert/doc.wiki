@@ -14,3 +14,10 @@
     cpanm RDF::Helper
     cpanm Test::RDF
 ```
+
+### Redland installation
+
+Relativly up-to-date versions!
+```
+yum install redland rasqal rasqal-devel raptor2 redland-devel redland-psql
+```
