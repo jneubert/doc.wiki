@@ -17,24 +17,29 @@
 - Begin installation
 - Set root password, add user
 - After first boot, login as root and update system
-    yum upgrade
-    reboot
+```
+yum upgrade
+reboot
+```
 
 ### VBox guest addtions
 
 - Install required software
-    yum install bzip2 kernel-devel gcc perl
+```
+yum install bzip2 kernel-devel gcc perl
+```
 - Insert (Devices -> Insert Guest Additions CD image) and mount ISO, run install
-    mount /dev/cdrom /mnt
-    /mnt/VBoxLinuxAdditions.run
-    umount /mnt
-
+```
+mount /dev/cdrom /mnt
+/mnt/VBoxLinuxAdditions.run
+umount /mnt
+```
 ### Install additional software
 
 #### basic
-
-    yum install wget git atop
-
+```
+yum install wget git atop
+```
 #### additional yum repositories
 
 	yum install epel-release
