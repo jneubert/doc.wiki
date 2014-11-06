@@ -21,3 +21,9 @@ Relativly up-to-date versions!
 ```
 yum install redland rasqal rasqal-devel raptor2 redland-devel redland-psql
 ```
+
+### Python rdflib installation
+
+```
+easy_install rdflib
+```
