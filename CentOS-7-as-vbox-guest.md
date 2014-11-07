@@ -38,7 +38,7 @@ umount /mnt
 
 #### basic
 ```
-yum install wget git atop
+yum install wget git atop vim
 ```
 #### additional yum repositories
 
