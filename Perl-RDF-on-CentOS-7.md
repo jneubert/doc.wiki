@@ -19,7 +19,22 @@
 
 Relativly up-to-date versions!
 ```
-yum install redland rasqal rasqal-devel raptor2 redland-devel redland-psql
+yum install redland rasqal rasqal-devel raptor2 redland-devel redland-psql swig
+```
+Perl bindings must be installed separately:
+```
+cd /opt
+git clone git://github.com/dajobe/redland-bindings.git
+cd redland-bindings
+aclocal; autoheader; automake --add-missing; autoconf
+./configure
+make
+make check
+make install
+cd perl
+make
+make check
+make install
 ```
 
 ### Python rdflib installation
