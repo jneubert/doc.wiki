@@ -158,6 +158,9 @@ Write permission must be granted to the user referenced in the startup script fo
 
   ?- cpack_upgrade(skos_browser).
   ?- make.
+  ?- rdf_make.
+
+(Also cleans up temporary graphs and reloads/updates the amalgame ontology).
 
 ===Clean up graphs===
 
