@@ -89,7 +89,7 @@ or, for a parallel installation in a temporary directory,
 
   PREFIX=/tmp/swi-prolog
 
-4) If installed in a temporary directory, set the shebang in ClioPatria/run.pl to
+4) If installed in a temporary directory, set the shebang in ./run.pl to
 
   #!/tmp/swi-prolog/bin/swipl
 
@@ -127,9 +127,19 @@ Did not work - see http://www.swi-prolog.org/bugzilla/show_bug.cgi?id=76 (for Ce
 
 Invoke http://localhost:3020 and set password for 'admin'.
 
+===Permissions===
+
+  touch settings.db users.db  
+
+Write permission must be granted to the user referenced in the startup script for the following subtrees:
+
+  ./RDF-store
+  ./cpack/amalgame/web/alignment_results
+  ./*.db
+
 ===Set up Apache reverse proxy===
 
-Add to <tt>ClioPartria/settings.db</tt>:
+Add to <tt>./settings.db</tt>:
 
   %       Prefix for all locations of this server
   setting(http:prefix, '/amalgame').
@@ -144,14 +154,6 @@ Create <tt>/etc/httpd/conf.d/amalgame.conf</tt>
 Cliopatria <tt>debian-init-script</tt> requires the functions <tt>log_daemon_msg</tt> and <tt>log_end_msg</tt>, which are not available in RH/Centos 6.5 lsb packages (and not defined in [http://refspecs.linuxbase.org/LSB_4.1.0/LSB-Core-generic/LSB-Core-generic/iniscrptfunc.html LSB 4.1]).
 
 Workarround: Replace with <tt>log_success_msg</tt> and <tt>log_failure_msg</tt>.
-
-===Permissions===
-
-Write permission must be granted to the user referenced in the startup script for the following subtrees:
-
-  ClioPatria/RDF-store
-  ClioPatria/cpack/amalgame/web/alignment_results
-  ClioPatria/*.db
 
 ==Maintenance==
 
