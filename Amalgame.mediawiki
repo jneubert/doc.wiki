@@ -119,6 +119,7 @@ Did not work - see http://www.swi-prolog.org/bugzilla/show_bug.cgi?id=76 (for Ce
 
   cd /opt
   git clone git://www.swi-prolog.org/home/pl/git/ClioPatria.git
+  cd ClioPatria
   ./configure
 
   ./run.pl
