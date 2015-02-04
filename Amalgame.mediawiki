@@ -35,22 +35,22 @@ Amalgame needs them to know which resources are part of a scheme.
   
   /* add top concepts to scheme */
   findall(T,
-    rdf(sdmx:subjectMatterDomain,skos:hasTopConcept,T),
+    rdf_db:rdf(sdmx:subjectMatterDomain, skos:hasTopConcept, T),
     Triples),
   forall(member(T, Triples),
-    rdf_assert(T,skos:inScheme,sdmx:subjectMatterDomain)
+    rdf_db:rdf_assert(T, skos:inScheme, sdmx:subjectMatterDomain)
   ).
   
   /* add concepts to scheme, which have broader concepts in scheme */
   /* (not transitive - repeat!) */
   findall(N-B,
-    ( rdf(N,skos:broader,B),
-      rdf(B,skos:inScheme,sdmx:subjectMatterDomain)
+    ( rdf_db:rdf(N, skos:broader, B),
+      rdf_db:rdf(B, skos:inScheme, sdmx:subjectMatterDomain)
     ),
     Triples
   ),
   forall(member(N-B, Triples),
-    rdf_assert(N,skos:inScheme,sdmx:subjectMatterDomain)
+    rdf_db:rdf_assert(N,skos:inScheme,sdmx:subjectMatterDomain)
   ).  
 
 ==Installation on Redhat/CentOS==
