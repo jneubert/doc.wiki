@@ -117,10 +117,13 @@ Did not work - see http://www.swi-prolog.org/bugzilla/show_bug.cgi?id=76 (for Ce
 
 ===Install ClioPatria and Amalgame===
 
+Current description for [Running ClioPatria as a service](http://cliopatria.swi-prolog.org/help/source/doc/home/swipl/src/ClioPatria/ClioPatria/web/help/service.txt) on Ubuntu.
+
   cd /opt
-  git clone git://www.swi-prolog.org/home/pl/git/ClioPatria.git
-  cd ClioPatria
-  ./configure
+  git clone https://github.com/SWI-Prolog/ClioPatria.git
+  mkdir amalgame-test
+  cd amalgame-test
+  ../ClioPatria/configure --without-debug --with-lod --with-logging --with-020-prefixes --with-https
 
   ./run.pl
     ?- cpack_install('amalgame').
@@ -141,8 +144,8 @@ Write permission must be granted to the user referenced in the startup script fo
 
 Add to <tt>./settings.db</tt>:
 
-  %       Prefix for all locations of this server
-  setting(http:prefix, '/amalgame').
+  % Prefix for all locations of this server
+  setting(http:prefix, '/amalgame-test').
 
 Create <tt>/etc/httpd/conf.d/amalgame.conf</tt>
 
