@@ -121,7 +121,7 @@ Current description for [http://cliopatria.swi-prolog.org/help/source/doc/home/s
 
 ClioPatria can be installed with SSL support (which requires a .pem certificate at a location defined in config-enabled/https.pl). However, it may be an better option to let apache handle https and hide amalgame behind a reverse proxy (see below).
 
-====Installing multiple Amalgame instances====
+Installing multiple Amalgame instances:
 
   # install cliopatria in a central location
   cd /opt
