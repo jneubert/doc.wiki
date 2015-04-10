@@ -121,16 +121,21 @@ Current description for [Running ClioPatria as a service](http://cliopatria.swi-
 
 ClioPatria can be installed with SSL support (which requires a .pem certificate at a location defined in config-enabled/https.pl). However, it may be an better option to let apache handle https and hide amalgame behind a reverse proxy (see below).
 
+====Installing multiple Amalgame instances====
+
+  # install cliopatria in a central location
   cd /opt
   git clone https://github.com/SWI-Prolog/ClioPatria.git
+  
+  # install amalgame - this can be done in multiple parallel directories
   mkdir amalgame-test
   cd amalgame-test
   ../ClioPatria/configure --without-debug --with-lod --with-logging --with-020-prefixes
-
+  
   ./run.pl
     ?- cpack_install('amalgame').
 
-Invoke http://localhost:3020 and set password for 'admin'.
+Invoke http://localhost:3020 and set password for 'admin', or copy users.db and settings.db from prior installations. Ports must be set differently, e.g. by the startup script.
 
 ===Permissions===
 
@@ -151,8 +156,8 @@ Add to <tt>./settings.db</tt>:
 
 Create <tt>/etc/httpd/conf.d/amalgame.conf</tt>
 
-  ProxyPass /amalgame-test http://127.0.0.1:3020/amalgame-test
-  ProxyPassReverse /amalgame-test http://127.0.0.1:3020/amalgame-test
+  ProxyPass /amalgame-test http://127.0.0.1:30201/amalgame-test
+  ProxyPassReverse /amalgame-test http://127.0.0.1:30201/amalgame-test
 
 ===Startup script===
 
