@@ -123,6 +123,7 @@ ClioPatria can be installed with SSL support (which requires a .pem certificate 
 
 Installing multiple Amalgame instances:
 
+  
   # install cliopatria in a central location
   cd /opt
   git clone https://github.com/SWI-Prolog/ClioPatria.git
