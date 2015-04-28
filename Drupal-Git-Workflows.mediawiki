@@ -153,7 +153,7 @@ s. a. [https://drupal.org/patch/apply Applying patches]
 * ggf. händische Sicherung mit 'backup_drupal.sh'
 * ggf. neu von LIVE übernehmen (wie???)
 * Update aus dem Repository automatisiert
-  update_drupal_inst.sh qalivelabs
+  update_drupal_inst.sh qalabslive
 * mindestens ein Deployment testen
 * ggf. weitere Issue-spezifische Deployment Tests
 
