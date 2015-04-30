@@ -32,13 +32,14 @@ On the prolog command line:
 
 Amalgame needs them to know which resources are part of a scheme.
  
+  /* Fourth parameter in assert must match the graph name given when loading sdmx */
   
   /* add top concepts to scheme */
   findall(T,
     rdf_db:rdf(sdmx:subjectMatterDomain, skos:hasTopConcept, T),
     Triples),
   forall(member(T, Triples),
-    rdf_db:rdf_assert(T, skos:inScheme, sdmx:subjectMatterDomain)
+    rdf_db:rdf_assert(T, skos:inScheme, sdmx:subjectMatterDomain, 'http://purl.org/linked-data/sdmx/2009/subject#')
   ).
   
   /* add concepts to scheme, which have broader concepts in scheme */
@@ -50,7 +51,7 @@ Amalgame needs them to know which resources are part of a scheme.
     Triples
   ),
   forall(member(N-B, Triples),
-    rdf_db:rdf_assert(N,skos:inScheme,sdmx:subjectMatterDomain)
+    rdf_db:rdf_assert(N,skos:inScheme,sdmx:subjectMatterDomain, 'http://purl.org/linked-data/sdmx/2009/subject#')
   ).  
 
 ==Installation on Redhat/CentOS==
