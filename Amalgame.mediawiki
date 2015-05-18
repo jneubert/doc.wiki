@@ -173,7 +173,7 @@ Workarround: Replace with <tt>log_success_msg</tt> and <tt>log_failure_msg</tt>.
 
   ?- cpack_upgrade(skos_browser).
   ?- make.
-  ?- rdf_make.
+  ?- rdf_db:rdf_make.
 
 (Also cleans up temporary graphs and reloads/updates the amalgame ontology).
 
