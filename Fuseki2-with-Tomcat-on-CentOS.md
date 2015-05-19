@@ -1,8 +1,7 @@
-Fuseki2 with Tomcat on CentOS
-=============================
-
 Tomcat Installation on CentOS 6
 -------------------------------
+
+*Fuseki2 requires at least tomcat 7, so the description below does not work (server error 500). A tomcat7 rpm seems [not available](http://serverfault.com/questions/581353/no-tomcat7-package-for-rhel-6).*
 
 CentOS 6.6 comes with Tomcat 6.0.24, which requires Java (Oracle or OpenJDK, v1.7 is fine)
 
