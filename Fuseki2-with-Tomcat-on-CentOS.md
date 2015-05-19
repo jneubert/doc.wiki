@@ -1,6 +1,17 @@
 Tomcat Installation on CentOS 6
 -------------------------------
 
+* Download the tomcat 7 distribution file and unpack it (e.g., as `/opt/tomcat`).
+* Let CATALINA_HOME env var point to this directory, and make sure that JAVA_HOME is defined.
+* Create linux user for tomcat.
+* Make $CATALINA_HOME subdirectories
+..* webapps
+..* logs
+..* work
+..* temp
+..writeable and $CATALINA_HOME/conf readable by this user.
+* More detailed instructions and an example of a `/etc/init.d/tomcat` file [here](http://www.server-world.info/en/note?os=CentOS_6&p=tomcat7).
+
 *Fuseki2 requires at least tomcat 7, so the description below does not work (server error 500). A tomcat7 rpm seems [not available](http://serverfault.com/questions/581353/no-tomcat7-package-for-rhel-6).*
 
 CentOS 6.6 comes with Tomcat 6.0.24, which requires Java (Oracle or OpenJDK, v1.7 is fine)
@@ -20,7 +31,7 @@ Different from tarball download version, the installation is [FHS](http://www.pa
 Tomcat Basic Configuration
 --------------------------
 
-* Add a role "manager" and an user with roles "admin,manager" in `tomcat-users.xml`
+* Add a role "manager-gui" and an user with that role in `tomcat-users.xml`
 
 It should be possible to invoke
 
