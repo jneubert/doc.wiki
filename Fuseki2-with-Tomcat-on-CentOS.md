@@ -9,7 +9,7 @@ Tomcat Installation on CentOS 6
   * logs
   * work
   * temp
-  writeable and $CATALINA_HOME/conf readable by this user.
+* ... writeable and $CATALINA_HOME/conf readable by this user.
 * More detailed instructions and an example of a `/etc/init.d/tomcat` file [here](http://www.server-world.info/en/note?os=CentOS_6&p=tomcat7).
 
 *Fuseki2 requires at least tomcat 7, so the description below does not work (server error 500). A tomcat7 rpm seems [not available](http://serverfault.com/questions/581353/no-tomcat7-package-for-rhel-6).*
