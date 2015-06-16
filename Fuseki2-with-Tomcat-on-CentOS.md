@@ -58,14 +58,14 @@ Ruby Installation on CentOS 5
 -----------------------------
 
 Fuseki's s-put procedures require Ruby. CentOS 5 comes with Ruby 1.8.5. This results in errors 
-(/opt/fuseki/s-put:124: undefined method `start_with?' for "s-put":String (NoMethodError)).
+(e.g., /opt/fuseki/s-put:124: undefined method `start_with?' for "s-put":String (NoMethodError)).
 
-Current ruby (2.2.2) does not compile smoothly, so I used (somehow arbitrarily) ruby-1.9.2-p290.tar.gz.
-
+Current Ruby (2.2.2) does not compile smoothly, so I used (somehow arbitrarily) ruby-1.9.2-p290.tar.gz.
+```
   ./configure --prefix=/opt/ruby192
   make
   make test
   make install
-
+```
 For CentOS 6, a rpm package [seems available](http://wiki.centos.org/AdditionalResources/Repositories/SCL).
 
