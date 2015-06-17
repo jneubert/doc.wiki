@@ -69,3 +69,9 @@ Current Ruby (2.2.2) does not compile smoothly, so I used (somehow arbitrarily) 
 ```
 For CentOS 6, a rpm package [seems available](http://wiki.centos.org/AdditionalResources/Repositories/SCL).
 
+Weblinks
+--------
+
+* [Fuseki2](http://jena.apache.org/documentation/fuseki2/)
+* [SPARQL Over HTTP (Fuseki1)](http://jena.apache.org/documentation/serving_data/#sparql-over-http) 
+
