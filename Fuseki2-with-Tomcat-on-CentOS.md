@@ -73,5 +73,5 @@ Weblinks
 --------
 
 * [Fuseki2](http://jena.apache.org/documentation/fuseki2/)
-* [SPARQL Over HTTP (Fuseki1)](http://jena.apache.org/documentation/serving_data/#sparql-over-http) 
+* [SPARQL Over HTTP](http://jena.apache.org/documentation/serving_data/soh.html) 
 
