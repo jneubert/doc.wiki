@@ -25,8 +25,8 @@ Once you have the preloaded alignment in your strategy, you can either use it as
 
 On the prolog command line:
 
-  rdf_register_prefix('zbwext', 'http://zbw.eu/namespaces/zbw-extensions/').
-  rdf_register_prefix('sdmx', 'http://purl.org/linked-data/sdmx/2009/subject#').
+  rdf_db:rdf_register_prefix('zbwext', 'http://zbw.eu/namespaces/zbw-extensions/').
+  rdf_db:rdf_register_prefix('sdmx', 'http://purl.org/linked-data/sdmx/2009/subject#').
 
 ===Add missing skos:inScheme properties===
 
