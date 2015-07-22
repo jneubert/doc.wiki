@@ -24,4 +24,50 @@ Add fstab entry:
 
   lvrename /dev/vg00/srv opt
 
+==Add new physical disk==
+
+Identify the new disk:
+
+  fdisk -l
+
+Create single partition for the full size of the disk:
+
+  parted /dev/sdX
+  p
+  mkpart primary ext3 0% 100%
+  p
+  q
+
+''If an error message "Unable to open /dev/sdX - unrecognised disk label" is shown, use <tt>mklabel msdos</tt> to create the label (or <tt>mklabel gpt</tt> with very large disks).''
+
+Check status:
+
+  vgdisplay
+  lvdisplay
+
+Create a physical volume:
+
+  pvcreate /dev/sdX1
+
+Add it to the volume group:
+
+  vgextend VolGroup00 /dev/sdX1
+
+Extend the logical volume:
+
+  lvextend -l +100%FREE /dev/VolGroup00/LogVol00
+
+Check new status:
+
+  vgdisplay
+  lvdisplay
+
+Resize the file system (can be done online):
+
+  resize2fs /dev/VolGroup00/LogVol00
+
+Check result:
+
+  df -h
+
 
