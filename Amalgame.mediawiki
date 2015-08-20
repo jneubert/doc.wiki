@@ -193,6 +193,16 @@ Cleans up generated named graphs from intermediary results (+ cache).
 
   ?- debug(ag_expand).
 
+==Versioning, backup and recovery==
+
+* After changes in a strategy, export via "Publish".
+* Files are saved in <tt> cpack/amalgame/web/alignment_results </tt>, and can be checked into Git. Sequence of triple seems to be preserved.
+* When the contents of the <tt> RDF-store </tt> directory becomes damaged or is lost completely, it can be recovered:
+** Clean up/move away the subdirectories of the <tt> RDF-store </tt> directory.
+** Look up the graph names which where assigned to the data files in the original load, in provBundle (e.g., <tt> strategy1/provBundle2.ttl </tt>) as object of an "amalgame:loaded" statement.
+** Load the data files with the looked up graph names.
+** Use function "upload strategy or clone execution trace" to upload the lost strategy. The URL can be derived from the files (e.g., http://myhost/myamalgameinstance/alignment_results/strategy1/strategy1.ttl).
+
 ==Weblinks==
 
 * [http://vimeo.com/23420503 Video tutorial]
