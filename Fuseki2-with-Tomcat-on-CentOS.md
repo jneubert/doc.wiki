@@ -74,4 +74,5 @@ Weblinks
 
 * [Fuseki2](http://jena.apache.org/documentation/fuseki2/)
 * [SPARQL Over HTTP](http://jena.apache.org/documentation/serving_data/soh.html) 
-
+* [Install Fuseki Jena Text](https://github.com/NatLibFi/Skosmos/wiki/InstallFusekiJenaText)
+* [Fuseki Tuning (with Jetty)](https://github.com/NatLibFi/Skosmos/wiki/FusekiTuning)
