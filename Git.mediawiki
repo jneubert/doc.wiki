@@ -27,7 +27,7 @@ ite-git ist physisch identisch mit ite-srv1
 
 Schreibzugriff erfolgt stets über ssh mit individuellem User
 
-'''Anmerkung''': Damit man sich per ssh verbinden kann, muss entweder der entsprechende Public-Key hinterlegt werden, oder man benötigt das Passwort für den Linux-Account bzw. ändert es. Beides kann man selbst machen, wenn man sich als ''root'' verbindet und ''das allgemein bekannte Passwort'' benutzt...
+'''Anmerkung''': Damit man sich per ssh verbinden kann, muss entweder der entsprechende Public-Key hinterlegt werden, oder man benötigt das Passwort für den Linux-Account. (Ggf. beim Admin nachfragen)
 
 * Projekt-Repository anlegen (reines Repository ohne Working Files, Namenskonvention <tt> .git </tt>)
 
