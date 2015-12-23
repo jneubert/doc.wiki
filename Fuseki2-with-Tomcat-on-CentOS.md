@@ -1,7 +1,4 @@
-CentOS 7
---------
-
-## Tomcat Installation on CentOS 7
+# Tomcat Installation on CentOS 7
 
 CentOS 7.x comes with Tomcat 7.0.54, which works with OpenJDK 1.8.0_65 or Oracle Java. Java 8 is required from Fuseki v2.3.0 onward.
 
@@ -46,14 +43,23 @@ http://example.org:8080/fuseki
 should come up with an overview page over defined datasets.
 
 
-CentOS 5/6
-----------
+# Security concept
+
+The concept used for http://zbw.eu/beta/sparql relies on Apache httpd mechanisms, in particular basic auth for r/w and administrative access, and tries to ignore the mechanisms defined in tomcat and shiro.
+
+#. The tomcat port 8080 is _not_ accessible from outside (via firewall config).
+#. Only query endpoints are allowed for public access. Therefore, for each of these endpoints, a reverse proxy is defined in the httpd config:
+```
+ProxyPass         /beta/sparql/stw/query  http://127.0.0.1:8080/fuseki/stw/query
+ProxyPassReverse  /beta/sparql/stw/query  http://127.0.0.1:8080/fuseki/stw/query
+```
+#. The administrative interfaces for tomcat and for fuseki are also accessed via reverse proxy rules. The locations are protected by httpd basic auth.
+#. For now, data loading and updates are only possible locally.
+
 
 ## Tomcat Installation on CentOS 5/6
 
-*outdated*
-
-Fuseki2 requires at least java 7 and tomcat 7, so the Redhat/CentOS tomcat6 package does not work (server error 500). A tomcat7 rpm seems [not available](http://serverfault.com/questions/581353/no-tomcat7-package-for-rhel-6). Therefore:
+Fuseki2 requires at least java 8 and tomcat 7, so the Redhat/CentOS tomcat6 package does not work (server error 500). A tomcat7 rpm seems [not available](http://serverfault.com/questions/581353/no-tomcat7-package-for-rhel-6). Therefore:
 
 * Download the tomcat 7 distribution file and unpack it (e.g., as `/opt/tomcat`).
 * Let CATALINA_HOME env var point to this directory, and make sure that JAVA_HOME is defined.
@@ -73,9 +79,31 @@ Fuseki2 requires at least java 7 and tomcat 7, so the Redhat/CentOS tomcat6 pack
 
 It should be possible to invoke
 
-http://example.org:8080/manager/html
+http://example.org:8080/manager
 
 with the GUI manager application.
+
+
+## Fuseki 2 Installation on CentOS 5/6
+
+* Create a directory for $FUSEKI_BASE to hold the Fuseki runtime files as well as the configuration (defaults to `/etc/fuseki`, which should be changed to, e.g. `/opt/fuseki/run`). Give write permissions for the tomcat user, e.g.
+    chown -R :tomcat /opt/fuseki/run
+    chmod -R g+w /opt/fuseki/run
+* If databases are old in different locations, at least for the read/write services, make tdb and tdb_lucene directories writable by the tomcat user, e.g.
+    chown -R :tomcat ./*/*/tdb*
+    chmod -R g+w ./*/*/tdb*
+* Set $FUSEKI_BASE in the tomcat environment, by creating `$CATALINA_HOME/bin/setenv.sh` and adding
+    export FUSEKI_BASE=/opt/fuseki/run
+* Optionally, unset any $FUSEKI_HOME environment variable - does not apply to war deployments
+* Extract `fuseki.war` from the distribution zip file
+* Upload/deploy it in the manager app via "WAR file to deploy", or copy it to the webapps directory indicated above
+* In `$FUSEKI_BASE/shiro.ini`, enable access (remove restriction to localhost)
+* Start Fuseki via the start button in the manager application. If something goes wrong with startup, details are in `/var/log/tomcat/localhost.JJJJ-MM-DD.log`.
+* Normally,
+
+http://example.org:8080/fuseki
+
+should come up with an overview page over defined datasets.
 
 
 ## Ruby Installation on CentOS 5
