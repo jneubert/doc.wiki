@@ -47,14 +47,14 @@ should come up with an overview page over defined datasets.
 
 The concept used for http://zbw.eu/beta/sparql relies on Apache httpd mechanisms, in particular basic auth for r/w and administrative access, and tries to ignore the mechanisms defined in tomcat and shiro.
 
-#. The tomcat port 8080 is _not_ accessible from outside (via firewall config).
-#. Only query endpoints are allowed for public access. Therefore, for each of these endpoints, a reverse proxy is defined in the httpd config:
+1. The tomcat port 8080 is _not_ accessible from outside (via firewall config).
+2. Only query endpoints are allowed for public access. Therefore, for each of these endpoints, a reverse proxy is defined in the httpd config:
 ```
 ProxyPass         /beta/sparql/stw/query  http://127.0.0.1:8080/fuseki/stw/query
 ProxyPassReverse  /beta/sparql/stw/query  http://127.0.0.1:8080/fuseki/stw/query
 ```
-#. The administrative interfaces for tomcat and for fuseki are also accessed via reverse proxy rules. The locations are protected by httpd basic auth.
-#. For now, data loading and updates are only possible locally.
+3. The administrative interfaces for tomcat and for fuseki are also accessed via reverse proxy rules. The locations are protected by httpd basic auth.
+4. For now, data loading and updates are only possible locally.
 
 
 ## Tomcat Installation on CentOS 5/6
