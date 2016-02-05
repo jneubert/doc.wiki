@@ -26,11 +26,15 @@ with the GUI manager application.
 # Fuseki2 Deployment
 
 * Create a directory for FUSEKI_BASE (defaults to `/etc/fuseki`) on the host with write permissions for the tomcat user, e.g.
+```bash
     chown -R :tomcat /etc/fuseki
     chmod -R g+w /etc/fuseki
-* At least for the read/write services, make tdb and tdb_lucene directories writable by the tomcat user, e.g.
+```
+* At least for the read/write services, make `tdb` and `tdb_lucene` directories writable by the tomcat user, e.g.
+```bash
     chown -R :tomcat ./*/*/tdb*
     chmod -R g+w ./*/*/tdb*
+```
 * Optionally, unset FUSEKI_HOME environment variable - does not apply to war deployments
 * Extract `fuseki.war` from the distribution zip file
 * Upload/deploy it in the manager app via "WAR file to deploy", or copy it to the webapps directory indicated above
@@ -64,14 +68,14 @@ ProxyPassReverse  /beta/sparql/stw/query  http://127.0.0.1:8080/fuseki/stw/query
 Fuseki2 requires at least java 8 and tomcat 7, so the Redhat/CentOS tomcat6 package does not work (server error 500). A tomcat7 rpm seems [not available](http://serverfault.com/questions/581353/no-tomcat7-package-for-rhel-6). Therefore:
 
 * Download the tomcat 7 distribution file and unpack it (e.g., as `/opt/tomcat`).
-* Let CATALINA_HOME env var point to this directory, and make sure that JAVA_HOME is defined.
+* Let `$CATALINA_HOME` env var point to this directory, and make sure that `$JAVA_HOME` is defined.
 * Create linux user for tomcat.
-* Make $CATALINA_HOME subdirectories
+* Make `$CATALINA_HOME` subdirectories
   * webapps
   * logs
   * work
   * temp
-* ... writeable and $CATALINA_HOME/conf readable by this user.
+* ... writeable and `$CATALINA_HOME/conf` readable by this user.
 * More detailed instructions and an example of a `/etc/init.d/tomcat` file [here](http://www.server-world.info/en/note?os=CentOS_6&p=tomcat7).
 
 
@@ -93,7 +97,7 @@ with the GUI manager application.
     chown -R :tomcat /opt/fuseki/run
     chmod -R g+w /opt/fuseki/run
 ```
-* If databases are old in different locations, at least for the read/write services, make tdb and tdb_lucene directories writable by the tomcat user, e.g.
+* If databases are in different locations, at least for the read/write services, make `tdb` and `tdb_lucene` directories writable by the tomcat user, e.g.
 ```bash
     chown -R :tomcat ./*/*/tdb*
     chmod -R g+w ./*/*/tdb*
@@ -132,6 +136,7 @@ Weblinks
 --------
 
 * [Fuseki2](http://jena.apache.org/documentation/fuseki2/)
+* [Fuseki2 Text Query](http://jena.apache.org/documentation/query/text-query.html)
 * [SPARQL Over HTTP](http://jena.apache.org/documentation/serving_data/soh.html) 
 * [Install Fuseki Jena Text](https://github.com/NatLibFi/Skosmos/wiki/InstallFusekiJenaText)
 * [Fuseki Tuning (with Jetty)](https://github.com/NatLibFi/Skosmos/wiki/FusekiTuning)
