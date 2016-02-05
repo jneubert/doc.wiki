@@ -35,7 +35,7 @@ with the GUI manager application.
 * Extract `fuseki.war` from the distribution zip file
 * Upload/deploy it in the manager app via "WAR file to deploy", or copy it to the webapps directory indicated above
 * In `$FUSEKI_BASE/shiro.ini`, enable access (remove restriction to localhost)
-* Start Fuseki via the start button in the manager application. If something goes wrong with startup, details are in `/var/log/tomcat/localhost.JJJJ-MM-DD.log`.
+* Start Fuseki via the start button in the manager application. If something goes wrong with startup, details are in `/var/log/tomcat/localhost.YYYY-MM-DD.log`.
 * Normally,
 
 http://example.org:8080/fuseki
@@ -56,6 +56,8 @@ ProxyPassReverse  /beta/sparql/stw/query  http://127.0.0.1:8080/fuseki/stw/query
 3. The administrative interfaces for tomcat and for fuseki are also accessed via reverse proxy rules. The locations are protected by httpd basic auth.
 4. For now, data loading and updates are only possible locally.
 
+
+# Legacy CentOS 5/6
 
 ## Tomcat Installation on CentOS 5/6
 
@@ -87,18 +89,24 @@ with the GUI manager application.
 ## Fuseki 2 Installation on CentOS 5/6
 
 * Create a directory for $FUSEKI_BASE to hold the Fuseki runtime files as well as the configuration (defaults to `/etc/fuseki`, which should be changed to, e.g. `/opt/fuseki/run`). Give write permissions for the tomcat user, e.g.
+```bash
     chown -R :tomcat /opt/fuseki/run
     chmod -R g+w /opt/fuseki/run
+```
 * If databases are old in different locations, at least for the read/write services, make tdb and tdb_lucene directories writable by the tomcat user, e.g.
+```bash
     chown -R :tomcat ./*/*/tdb*
     chmod -R g+w ./*/*/tdb*
+```
 * Set $FUSEKI_BASE in the tomcat environment, by creating `$CATALINA_HOME/bin/setenv.sh` and adding
+```bash
     export FUSEKI_BASE=/opt/fuseki/run
+```
 * Optionally, unset any $FUSEKI_HOME environment variable - does not apply to war deployments
 * Extract `fuseki.war` from the distribution zip file
 * Upload/deploy it in the manager app via "WAR file to deploy", or copy it to the webapps directory indicated above
 * In `$FUSEKI_BASE/shiro.ini`, enable access (remove restriction to localhost)
-* Start Fuseki via the start button in the manager application. If something goes wrong with startup, details are in `/var/log/tomcat/localhost.JJJJ-MM-DD.log`.
+* Start Fuseki via the start button in the manager application. If something goes wrong with startup, details are in `$CATALINA_HOME/logs/localhost.YYYY-MM-DD.log`.
 * Normally,
 
 http://example.org:8080/fuseki
