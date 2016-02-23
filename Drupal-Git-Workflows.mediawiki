@@ -13,8 +13,7 @@ Um nur den Branch 7.x zu tracken:
 ===Vendor Update Drupal Core===
 
   git checkout labs   # um sicherzugehen, dass ich auf dem Masterbranch bin
-  git fetch -v drupal 7.x
-  git fetch --tags    # lädt leider auch tags anderer Branches
+  git fetch -v drupal
 
   # Drupal-Versionstag identifizieren, z.B. "7.12"
   git tag
@@ -29,7 +28,7 @@ Um nur den Branch 7.x zu tracken:
 
   # zurück ins Repository
   git push origin labs
-  
+
 ggf. auch: git push --tags
 
 ===Vendor Update Drupal Modules===
