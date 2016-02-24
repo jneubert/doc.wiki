@@ -1,6 +1,7 @@
 ==Drush installation and upgrade==
 
-The recommended procedure for installation does not work with PHP 5.3.
+The [http://git.drupal.org/project/drush.git recommended procedure for
+installation] does not work with PHP 5.3.
 
 The next-simplest way seems to be:
 
