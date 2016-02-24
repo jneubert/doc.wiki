@@ -1,3 +1,15 @@
+==Drush installation and upgrade==
+
+The recommended procedure for installation does not work with PHP 5.3.
+
+The next-simplest way seems to be:
+
+    git clone http://git.drupal.org/project/drush.git
+    cd drush
+    git tag
+    # select most current 7.x tag
+    git co {tag}
+
 ==Maintenance scripts==
 
 ;backup_drupal.sh &lt;instance&gt; ["comment"]
