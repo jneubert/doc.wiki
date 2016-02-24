@@ -1,4 +1,4 @@
-Beispiel ZBW Labs. S. a. [[Git]]
+Beispiel ZBW Labs. S. a. [[Git]], Drush Installation s. [[Drupal Administration]]
 
 ==Development (DEV only)==
 
