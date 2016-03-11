@@ -23,6 +23,37 @@ It should then be possible to invoke
 with the GUI manager application.
 
 
+## Tomcat Basic Configuration
+
+* Add a role "manager-gui" and an user with that role in `tomcat-users.xml`
+
+It should be possible to invoke
+
+http://example.org:8080/manager
+
+with the GUI manager application.
+
+
+## Enable utf-8 for Tomcat 
+
+By default, even Tomcat 7.x does not work with utf-8. Two settings have to be changed:
+
+* In `server.xml`, add `URIEncoding="UTF-8"` to the `Connector` statement for port 8080
+
+* In `web.xml`, uncomment the following statement:
+
+```xml
+    <filter>
+        <filter-name>setCharacterEncodingFilter</filter-name>
+        <filter-class>org.apache.catalina.filters.SetCharacterEncodingFilter</filter-class>
+        <init-param>
+            <param-name>encoding</param-name>
+            <param-value>UTF-8</param-value>
+        </init-param>
+        <async-supported>true</async-supported>
+    </filter>
+```
+
 # Fuseki2 Deployment
 
 * Create a directory for FUSEKI_BASE (defaults to `/etc/fuseki`) on the host with write permissions for the tomcat user, e.g.
@@ -77,17 +108,6 @@ Fuseki2 requires at least java 8 and tomcat 7, so the Redhat/CentOS tomcat6 pack
   * temp
 * ... writeable and `$CATALINA_HOME/conf` readable by this user.
 * More detailed instructions and an example of a `/etc/init.d/tomcat` file [here](http://www.server-world.info/en/note?os=CentOS_6&p=tomcat7).
-
-
-## Tomcat Basic Configuration
-
-* Add a role "manager-gui" and an user with that role in `tomcat-users.xml`
-
-It should be possible to invoke
-
-http://example.org:8080/manager
-
-with the GUI manager application.
 
 
 ## Fuseki 2 Installation on CentOS 5/6
