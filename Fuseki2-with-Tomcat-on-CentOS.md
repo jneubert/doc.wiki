@@ -14,6 +14,9 @@ Different from tarball download version, the installation is [FHS](http://www.pa
 
 # Tomcat Basic Configuration
 
+
+## Add an user for the web interface
+
 * Add an user with admin roles in `/etc/tomcat/tomcat-users.xml`
 
 It should then be possible to invoke
@@ -23,18 +26,7 @@ It should then be possible to invoke
 with the GUI manager application.
 
 
-## Tomcat Basic Configuration
-
-* Add a role "manager-gui" and an user with that role in `tomcat-users.xml`
-
-It should be possible to invoke
-
-http://example.org:8080/manager
-
-with the GUI manager application.
-
-
-## Enable utf-8 for Tomcat 
+## Enable utf-8
 
 By default, even Tomcat 7.x does not work with utf-8. Two settings have to be changed:
 
@@ -108,6 +100,17 @@ Fuseki2 requires at least java 8 and tomcat 7, so the Redhat/CentOS tomcat6 pack
   * temp
 * ... writeable and `$CATALINA_HOME/conf` readable by this user.
 * More detailed instructions and an example of a `/etc/init.d/tomcat` file [here](http://www.server-world.info/en/note?os=CentOS_6&p=tomcat7).
+
+
+## Tomcat Basic Configuration
+
+* Add a role "manager-gui" and an user with that role in `tomcat-users.xml`
+
+It should be possible to invoke
+
+http://example.org:8080/manager
+
+with the GUI manager application.
 
 
 ## Fuseki 2 Installation on CentOS 5/6
