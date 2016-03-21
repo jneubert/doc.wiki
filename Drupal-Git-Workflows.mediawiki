@@ -66,6 +66,8 @@ maintained.
 
 The zen theme directory must be kept in sync in the main and the vendor branch!
 
+Theme zen must be enabled in order to get notifications of new Zen releases.
+
  # update zen on main branch
  # (as described above, including git commit) 
  
@@ -73,7 +75,7 @@ The zen theme directory must be kept in sync in the main and the vendor branch!
  cd sites/all/themes/custom
  git co ZEN-STARTERKIT
 
- # update zen on vendor branch
+ # update zen on vendor branch (update of Drupal core and other modules not required!)
  # (as described above, including git commit) 
 
  # remove directory for a clean start
@@ -138,6 +140,8 @@ s. a. [https://drupal.org/patch/apply Applying patches]
 ====auf QA====
 
 * ggf. händische Sicherung mit 'backup_drupal.sh'
+* Sicherstellen, dass keine Änderungen offen sind
+  git st
 * ggf. Daten komplett neu von PROD übernehmen:
   recreate_qalabs.sh
 * Update aus dem Repository automatisiert:
