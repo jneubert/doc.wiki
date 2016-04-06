@@ -36,4 +36,5 @@ php55w comes with much more packages than php53:
     php55w-soap.x86_64                      5.5.33-1.w5           webtatic-el5
     php55w-tidy.x86_64                      5.5.33-1.w5           webtatic-el5
     php55w-xmlrpc.x86_64                    5.5.33-1.w5           webtatic-el5
-    
+   
+This allows installing APCu via yum. (Opcache is part of PHP 5.5 and enabled by default.)
