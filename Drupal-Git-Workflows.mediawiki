@@ -83,7 +83,7 @@ Theme zen must be enabled in order to get notifications of new Zen releases.
 
  # recreate zenlabs from starterkit
  drush zen --path=sites/all/themes/custom --without-rtl "Zen Sub-theme Labs" zenlabs
- 
+
  # check in
  git add zenlabs
  git ci -am "New zen subtheme initialized from STARTERKIT 7.x-5.4"
