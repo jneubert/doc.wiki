@@ -61,9 +61,11 @@ In file included from /usr/include/librdf.h:394:0,
       ^
 ...
 ```
-example.pl can be executed and works fine, but in use fatal error with message
+example.pl can be executed and works fine. In use it emits some warnings, but works too.
 ```
 Name "_p_librdf_parser_s::OWNER" used only once: possible typo at /usr/local/lib64/perl5/RDF/Redland/Parser.pm line 87.
+Use of qw(...) as parentheses is deprecated at /usr/local/share/perl5/RDF/Helper/RDFRedland.pm line 133.
+...
 ```
 
 ### Python rdflib installation
