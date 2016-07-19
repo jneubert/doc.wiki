@@ -41,13 +41,14 @@ ggf. auch: git push --tags
 
   drush up -n
 
-* Nach geänderten Files suchen:
+* ~~Nach geänderten Files suchen:~~
 
-  drush hacked-list-projects
+  ~~drush hacked-list-projects~~ _Funktioniert nicht mehr!_
 
 * Module einzeln aktualisieren (insbesondere, damit DB-Fehler sofort auffallen und modulweise behoben werden können).
 
   drush rl # installierte Version checken
+  drush up ODER
   drush dl <module>  # ggf. auf -dev achten
   drush updb
 
