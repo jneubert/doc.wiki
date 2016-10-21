@@ -48,6 +48,8 @@ By default, even Tomcat 7.x does not work with utf-8. Two settings have to be ch
 
 # Fuseki2 Deployment
 
+!!! TODO: DESCRIBE tomcat/bin/setenv.sh !!!
+
 * Create a directory for FUSEKI_BASE (defaults to `/etc/fuseki`) on the host with write permissions for the tomcat user, e.g.
 ```bash
     chown -R :tomcat /etc/fuseki
@@ -158,6 +160,7 @@ For CentOS 6, a rpm package [seems available](http://wiki.centos.org/AdditionalR
 Weblinks
 --------
 
+* [Jena dev repository](https://repository.apache.org/content/repositories/snapshots/org/apache/jena/)
 * [Fuseki2](http://jena.apache.org/documentation/fuseki2/)
 * [Fuseki2 Text Query](http://jena.apache.org/documentation/query/text-query.html)
 * [SPARQL Over HTTP](http://jena.apache.org/documentation/serving_data/soh.html) 
