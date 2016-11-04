@@ -4,6 +4,7 @@
 
 - rpm for Hugo via https://copr.fedorainfracloud.org/coprs/spf13/Hugo/
 - Additional yum package installs for `bundle install`
+```
     rubygem-bundler
     rubygem-bcrypt
     ruby-devel
@@ -11,4 +12,4 @@
     gcc-c++
     sqlite-devel
     file-devel
-
+```
