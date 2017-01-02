@@ -43,3 +43,21 @@ with one decimal place
 ```sparql
 select (concat(str(round((?part/?total)*1000)/10), ' %') as ?percentage)
 ```
+
+
+# Federated queries (SERVICE clause)
+
+Always use a `select` clause and possibly grouping/filtering/limits to restrict
+to the minimum of rows required.
+
+
+# Naming convention for cached result files
+
+In directory `results` below the directory containing the query file. Version
+information relevant for the result can be referenced in the file name:
+
+    {query_name}.{main_dataset}_{version}[{additional_dataset}_{version}].json
+
+* `main_dataset` should be identical to the endpoint used
+* `additional_dataset` may refer to datasets referenced in service clauses or named graphs
+
