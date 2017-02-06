@@ -12,5 +12,3 @@ Register machine cloned and copied from elsewhere
 
     VBoxManage registervm /srv/vbox_vm/xyz/xyz.vbox
 
-
-
