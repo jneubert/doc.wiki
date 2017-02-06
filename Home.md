@@ -1,3 +1,3 @@
 Welcome to the doc wiki!
 
-See page list on the right
+See list of pages on the right
