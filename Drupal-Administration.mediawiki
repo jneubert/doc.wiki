@@ -24,8 +24,8 @@
 
 ===drush===
 
-Install global gem. http://docs.drush.org/en/master/install/ (Drush 8, kompatibel mit Drupal 7)
-
+Install global gem. http://docs.drush.org/en/master/install/ (Drush 8, kompatibel mit Drupal 7):
+  
   cd /usr/local/bin
   php -r "readfile('https://s3.amazonaws.com/files.drush.org/drush.phar');" > drush
   
