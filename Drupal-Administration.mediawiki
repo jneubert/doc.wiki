@@ -25,7 +25,7 @@
 ===drush===
 
 See http://docs.drush.org/en/master/install/ (deprecated global install, Drush
-8, compatible with Drupal 7, but requires https://webtatic.com/packages/php55/ [PHP >=
+8, compatible with Drupal 7, but requires [https://webtatic.com/packages/php55/ PHP >=
 5.4.5]):
 
 ```bash
