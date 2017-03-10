@@ -25,8 +25,8 @@
 ===drush===
 
 See http://docs.drush.org/en/master/install/ (deprecated global install, Drush
-8, kompatibel mit Drupal 7, but requires [PHP >=
-5.4.5](https://webtatic.com/packages/php55/)):
+8, compatible with Drupal 7, but requires https://webtatic.com/packages/php55/ [PHP >=
+5.4.5]):
 
 ```bash
 cd /usr/local/bin
