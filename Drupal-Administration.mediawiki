@@ -25,14 +25,14 @@
 ===drush===
 
 Install global gem. http://docs.drush.org/en/master/install/ (Drush 8, kompatibel mit Drupal 7):
+```bash
+cd /usr/local/bin
+php -r "readfile('https://s3.amazonaws.com/files.drush.org/drush.phar');" > drush
   
-  cd /usr/local/bin
-  php -r "readfile('https://s3.amazonaws.com/files.drush.org/drush.phar');" > drush
-  
-  # test install
-  php drush core-status
-  chmod +x drush
-
+# test install
+php drush core-status
+chmod +x drush
+```
 
 ==Maintenance scripts==
 
