@@ -335,12 +335,14 @@ daher
 
 ===drush===
 
-* mit Git installieren
+Install global gem. http://docs.drush.org/en/master/install/ (Drush 8, kompatibel mit Drupal 7)
 
-  cd /opt
-  git clone --branch 7.x-4.x http://git.drupal.org/project/drush.git
   cd /usr/local/bin
-  ln -s /opt/drush/drush
+  php -r "readfile('https://s3.amazonaws.com/files.drush.org/drush.phar');" > drush
+  
+  # test install
+  php drush core-status
+  chmod +x drush
 
 ==Weblinks==
 
