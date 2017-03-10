@@ -1,15 +1,38 @@
-==Drush installation and upgrade==
+==Drupal Installation==
 
-The [http://docs.drush.org/en/master/install/ recommended procedure for
-installation] does not work with PHP 5.3.
+===Drupal Core===
 
-The next-simplest way seems to be:
+* für Projekt lokales Git-Repository als Clone von Drupal Core anlegen
+  cd /opt
+  git clone http://git.drupal.org/project/drupal.git labs
+* verfügbare Tags anzeigen
+  git tag
+* aktuellste Version aktivieren
+  git checkout 7.9
+* das Projekt-Repository als zentrales setzen
+  git remote rename origin drupal
+  remote add origin ssh://user@server/srv/git/labs.git
+* Projekt-Branch anlegen
+  checkout -b labs
+* in das zentrale Projekt-Repository laden
+  git push origin labs
+* Name+Email setzen
+  git config --global user.name "Joachim Neubert"
+  git config --global user.email "j.neubert@zbw.eu"
+* ggf. farbige Anzeige setzen
+  git config --global  color.ui "auto"
 
-    git clone http://git.drupal.org/project/drush.git
-    cd drush
-    git tag
-    # select most current 7.x tag
-    git co {tag}
+===drush===
+
+Install global gem. http://docs.drush.org/en/master/install/ (Drush 8, kompatibel mit Drupal 7)
+
+  cd /usr/local/bin
+  php -r "readfile('https://s3.amazonaws.com/files.drush.org/drush.phar');" > drush
+  
+  # test install
+  php drush core-status
+  chmod +x drush
+
 
 ==Maintenance scripts==
 

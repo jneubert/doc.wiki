@@ -1,4 +1,4 @@
-Beispiel ZBW Labs. S. a. [[Git]], Drush Installation s. [[Drupal Administration]]
+Beispiel ZBW Labs. S. a. [[Git]], Drupal core and Drush Installation s. [[Drupal Administration]]
 
 ==Development (DEV only)==
 
@@ -308,41 +308,6 @@ daher
 :auf Zielsystem
 
   psql drupal_labs < /tmp/drupal_labs.sql
-
-==Drupal Installation==
-
-===Drupal Core===
-
-* für Projekt lokales Git-Repository als Clone von Drupal Core anlegen
-  cd /opt
-  git clone http://git.drupal.org/project/drupal.git labs
-* verfügbare Tags anzeigen
-  git tag
-* aktuellste Version aktivieren
-  git checkout 7.9
-* das Projekt-Repository als zentrales setzen
-  git remote rename origin drupal
-  remote add origin ssh://user@server/srv/git/labs.git
-* Projekt-Branch anlegen
-  checkout -b labs
-* in das zentrale Projekt-Repository laden
-  git push origin labs
-* Name+Email setzen
-  git config --global user.name "Joachim Neubert"
-  git config --global user.email "j.neubert@zbw.eu"
-* ggf. farbige Anzeige setzen
-  git config --global  color.ui "auto"
-
-===drush===
-
-Install global gem. http://docs.drush.org/en/master/install/ (Drush 8, kompatibel mit Drupal 7)
-
-  cd /usr/local/bin
-  php -r "readfile('https://s3.amazonaws.com/files.drush.org/drush.phar');" > drush
-  
-  # test install
-  php drush core-status
-  chmod +x drush
 
 ==Weblinks==
 
