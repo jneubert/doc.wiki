@@ -24,7 +24,10 @@
 
 ===drush===
 
-Install global gem. http://docs.drush.org/en/master/install/ (Drush 8, kompatibel mit Drupal 7):
+See http://docs.drush.org/en/master/install/ (deprecated global install, Drush
+8, kompatibel mit Drupal 7, but requires [PHP >=
+5.4.5](https://webtatic.com/packages/php55/)):
+
 ```bash
 cd /usr/local/bin
 php -r "readfile('https://s3.amazonaws.com/files.drush.org/drush.phar');" > drush
