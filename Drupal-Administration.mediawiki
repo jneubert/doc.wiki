@@ -24,9 +24,25 @@
 
 ===drush===
 
+====drush 7====
+
+Composer install
+
+```bash
+mkdir /opt/drush7
+cd /opt/drush7
+composer require drush/drush:7.x
+cd /usr/local/bin
+ln -s /opt/drush7/vendor/bin/drush .
+```
+
+====drush 8====
+
+DOES NOT WORK WITH POSTGRES DUE TO https://github.com/drush-ops/drush/issues/2079
+
 See http://docs.drush.org/en/master/install/ (deprecated global install, Drush
-8, compatible with Drupal 7, but requires [https://webtatic.com/packages/php55/ PHP >=
-5.4.5]):
+8, compatible with Drupal 7, but requires [https://webtatic.com/packages/php55/
+PHP >= 5.4.5]):
 
 ```bash
 cd /usr/local/bin
