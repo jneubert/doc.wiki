@@ -155,6 +155,8 @@ s. a. [https://drupal.org/patch/apply Applying patches]
 ====auf QALIVE====
 
 * ggf. händische Sicherung mit 'backup_drupal.sh'
+* Sicherstellen, dass keine Änderungen offen sind
+  git st
 * ggf. neu von LIVE übernehmen (wie???)
 * Update aus dem Repository automatisiert
   update_drupal_inst.sh qalabslive
@@ -172,6 +174,7 @@ s. a. [https://drupal.org/patch/apply Applying patches]
 
 Maintenance mode per Drush:
 
+  cd /opt/labs
   drush vset maintenance_mode 1
 
 ====auf PROD/STAGE====
