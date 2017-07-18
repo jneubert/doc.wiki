@@ -1,6 +1,3 @@
-Parallel Processing
--------------------
-
 Utilities for processing on multiple CPUs
 
 # lbzip2
