@@ -17,7 +17,8 @@
 
 ### Redland installation
 
-Relativly up-to-date versions!
+Relativly up-to-date versions in yum. Yet, the Perl bindings seem to be not very well maintained (last change May 2014, as of July 2017). Do not work with RDF::RDFa::Parser any more!.
+
 ```
 yum install redland rasqal rasqal-devel raptor2 redland-devel redland-psql swig
 ```
