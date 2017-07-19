@@ -13,14 +13,14 @@ see below
 - [QuickStatements2](https://tools.wmflabs.org/quickstatements/)
 
 ## List generation
-- Autolist
+- [PetScan](https://petscan.wmflabs.org/), [User manual](https://meta.wikimedia.org/wiki/PetScan/en) seems to be extremely powerful
 
 
 # SPARQL Queries
 
 ## Endpoints
 - [live SPARQL endpoint](http://query.wikidata.org)
-- [Fuseki endpoint, with text search(http://) from Wikidata "truthy" RDF dump, as of 2017-07-12. _Only available within ZBW - sorry!_
+- [Fuseki endpoint, with text search](http://zbw.eu/beta/sparql-lab/?endpoint=http://172.16.10.102:3030/wikidata/query&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/wikidata/search_person_by_gnd_names.rq) from Wikidata "truthy" RDF dump, as of 2017-07-12. _Only available within ZBW - sorry!_
 
 ## Query collections
 - [ZBW queries on Wikidata (in SPARQL Lab)](https://github.com/zbw/sparql-queries/tree/master/wikidata)
