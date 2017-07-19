@@ -7,7 +7,7 @@
 
 ## Query collections
 - [ZBW query examples (in SPARQL Lab)](https://github.com/zbw/sparql-queries/tree/master/wikidata)
-https://www.mediawiki.org/wiki/Wikibase/Indexing/SPARQL_Query_Examples
+- [Query examples](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples)
 
 ## Documentation
 - [WDQS user manual](https://www.mediawiki.org/wiki/Wikidata_query_service/User_Manual)
@@ -23,10 +23,14 @@ https://www.mediawiki.org/wiki/Wikibase/Indexing/SPARQL_Query_Examples
 # Tools
 
 - [Mix'n'match](), [Mnm user manual]() (slightly outdated)
+- [QuickStatements2]()
+- Autolist
 
 # Wikidata projects
 
-- [Project Authoritiy Control](https://www.wikidata.org/wiki/Wikidata:WikiProject_Authority_control)
+- [Wikidata Project Chat](https://www.wikidata.org/wiki/Wikidata:Project_chat)
+- [WikiProject Authoritiy Control](https://www.wikidata.org/wiki/Wikidata:WikiProject_Authority_control)
+- [WikiProject Economics](https://www.wikidata.org/wiki/Wikidata:WikiProject_Economics)
 
 
 # Literature
@@ -37,5 +41,5 @@ https://www.mediawiki.org/wiki/Wikibase/Indexing/SPARQL_Query_Examples
 
 # Applications working on Wikidata
 
-- https://tools.wmflabs.org/scholia
+- [Scholia](https://tools.wmflabs.org/scholia)
 
