@@ -3,28 +3,33 @@
 
 ## Endpoints
 - [live SPARQL endpoint](http://query.wikidata.org)
-- [Fuseki endpoint, with text search(http://) from Wikidata "truthy" RDF dump, as of 2017-07-12
+- [Fuseki endpoint, with text search(http://) from Wikidata "truthy" RDF dump, as of 2017-07-12. _Only available within ZBW - sorry!_
 
 ## Query collections
-- [ZBW query examples (in SPARQL Lab)](https://github.com/zbw/sparql-queries/tree/master/wikidata)
-- [Query examples](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples)
+- [ZBW queries on Wikidata (in SPARQL Lab)](https://github.com/zbw/sparql-queries/tree/master/wikidata)
+- [ZBW queries on STW - Wikidata mapping (in SPARQL Lab)](https://github.com/zbw/sparql-queries/tree/master/stw#stw-mapping-to-wikidata)
+- [Query examples](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples) (large colllection, by Wikidata)
 
 ## Documentation
 - [WDQS user manual](https://www.mediawiki.org/wiki/Wikidata_query_service/User_Manual)
 - [A guide to WDQS](https://www.wikidata.org/wiki/User:TweetsFactsAndQueries/A_Guide_To_WDQS)
 - [RDF in Wikidata](https://www.wikidata.org/wiki/Wikidata:RDF)
--- [RDF dump format](https://www.mediawiki.org/wiki/Wikibase/Indexing/RDF_Dump_Format)
--- [Relation between properties in RDF and in Wikidata](https://www.wikidata.org/wiki/Wikidata:Relation_between_properties_in_RDF_and_in_Wikidata)
+- - [RDF dump format](https://www.mediawiki.org/wiki/Wikibase/Indexing/RDF_Dump_Format)
+- - [Relation between properties in RDF and in Wikidata](https://www.wikidata.org/wiki/Wikidata:Relation_between_properties_in_RDF_and_in_Wikidata)
 
 ## Selected example queries from WD
 
 - [Interesting items near you](https://query.wikidata.org/#%23defaultView%3AMap%0ASELECT%20%3Fitem%20%3FitemLabel%20%3Fcoords%20%3FstatementCount%20WHERE%20%7B%0A%20%20BIND%28wd%3AQ6451%20AS%20%3Flocation%29.%20%23%20WMDE%20office%3B%20insert%20your%20location%20here%21%0A%20%20%3Flocation%20wdt%3AP625%20%3FlocationCoords.%0A%20%20SERVICE%20wikibase%3Aaround%20%7B%0A%20%20%20%20%3Fitem%20wdt%3AP625%20%3Fcoords.%0A%20%20%20%20bd%3AserviceParam%20wikibase%3Acenter%20%3FlocationCoords%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20wikibase%3Aradius%2050.%0A%20%20%7D%0A%20%20MINUS%20%7B%20%3Fitem%20wdt%3AP31%2Fwdt%3AP279%2a%20wd%3AQ1496967.%20%7D%20%23%20territorial%20entities%20%28cities%2C%20%E2%80%A6%29%20are%20boring%0A%20%20%3Fitem%20%5Eschema%3Aabout%3F%2Fwikibase%3Astatements%20%3FstatementCount.%0A%20%20FILTER%28%3FstatementCount%20%3E%3D%2015%29.%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%2C%20%22de%22.%20%7D%0A%7D)
+- [Map of "railway things" in Berlin, as classified by LinkedGeoData.org](https://query.wikidata.org/#%23defaultView%3AMap%0A%0APREFIX%20lgdo%3A%20%3Chttp%3A%2F%2Flinkedgeodata.org%2Fontology%2F%3E%0APREFIX%20geo%3A%20%3Chttp%3A%2F%2Fwww.opengis.net%2Font%2Fgeosparql%23%3E%0APREFIX%20geom%3A%20%3Chttp%3A%2F%2Fgeovocab.org%2Fgeometry%23%3E%0APREFIX%20bif%3A%20%3Cbif%3A%3E%0A%0ASELECT%20%3FrailwayThing%20%3Fgeometry%20%28SAMPLE%28%3Flabel%29%20AS%20%3Flabel%29%20%3Flayer%20WHERE%20%7B%0A%20%20SERVICE%20%3Chttp%3A%2F%2Flinkedgeodata.org%2Fsparql%3E%20%7B%0A%20%20%20%20%3FrailwayThing%20a%20lgdo%3ARailwayThing%3B%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20geom%3Ageometry%20%5B%20geo%3AasWKT%20%3Fgeometry%20%5D.%0A%20%20%20%20FILTER%28bif%3Ast_intersects%28%3Fgeometry%2C%20bif%3Ast_point%2813.383333%2C%2052.516667%29%2C%200.1%29%29%0A%20%20%20%20OPTIONAL%20%7B%20%3FrailwayThing%20rdfs%3Alabel%20%3Flabel.%20%7D%0A%20%20%20%20OPTIONAL%20%7B%20%3FrailwayThing%20a%20lgdo%3ASubway.%20BIND%28%22subway%22%40en%20AS%20%3Fsubway%29%20%7D%0A%20%20%20%20OPTIONAL%20%7B%20%3FrailwayThing%20a%20lgdo%3ARail.%20BIND%28%22rail%22%40en%20AS%20%3Frail%29%20%7D%0A%20%20%20%20OPTIONAL%20%7B%20%3FrailwayThing%20a%20lgdo%3ALightRail.%20BIND%28%22light%20rail%22%40en%20AS%20%3Flightrail%29%20%7D%0A%20%20%20%20OPTIONAL%20%7B%20%3FrailwayThing%20a%20lgdo%3ATramway.%20BIND%28%22tramway%22%40en%20AS%20%3Ftramway%29%20%7D%0A%20%20%20%20OPTIONAL%20%7B%20%3FrailwayThing%20a%20lgdo%3APlatform.%20BIND%28%22platform%22%40en%20AS%20%3Fplatform%29%20%7D%0A%20%20%20%20OPTIONAL%20%7B%20%3FrailwayThing%20a%20lgdo%3AAbandonedRailway.%20BIND%28%22abandoned%20railway%22%40en%20AS%20%3Fabandoned%29%20%7D%0A%20%20%20%20OPTIONAL%20%7B%20%3FrailwayThing%20a%20lgdo%3AHistoricThing.%20BIND%28%22historic%22%40en%20AS%20%3Fhistoric%29%20%7D%0A%20%20%7D%0A%20%20BIND%28COALESCE%28%3Fsubway%2C%20%3Flightrail%2C%20%3Frail%2C%20%3Ftramway%2C%20%3Fplatform%2C%20%3Fabandoned%2C%20%3Fhistoric%2C%20%22other%22%40en%29%20AS%20%3Flayer%29%0A%7D%0AGROUP%20BY%20%3FrailwayThing%20%3Fgeometry%20%3Flayer)
+- [Graph of operating systems](https://query.wikidata.org/#%23defaultView%3AGraph%0ASELECT%20DISTINCT%20%3Fos%20%3FosLabel%20%3FsubclassOf%20WHERE%20%7B%0A%20%20%3Fos%20wdt%3AP279%2a%20wd%3AQ9135%20.%0A%20%20OPTIONAL%20%7B%20%3Fos%20wdt%3AP279%20%3FsubclassOf%20%7D%20.%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%0A%7D%0AORDER%20BY%20%3FosLabel)
+
 
 # Tools
 
 - [Mix'n'match](), [Mnm user manual]() (slightly outdated)
 - [QuickStatements2]()
 - Autolist
+
 
 # Wikidata projects
 
@@ -35,8 +40,8 @@
 
 # Literature
 
-- Jakob
-- ...
+- Voß
+- Vradecic/Kroetzsch
 
 
 # Applications working on Wikidata
