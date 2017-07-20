@@ -4,6 +4,7 @@ Some links for working with Wikidata.
 
 ## Browsing
 - [SQID](https://tools.wmflabs.org/sqid/#/) nice display, extremely useful for properties and classes
+- [List of concordances](http://coli-conc.gbv.de/concordances/wikidata/) (coli-conc project)
 
 ## Querying
 see below
