@@ -1,20 +1,20 @@
-Some links for working with Wikidata.
+Some links for working with Wikidata, mostly in the context of authority and KOS mappings.
 
 # Tools
 
 ## Browsing
 - [SQID](https://tools.wmflabs.org/sqid/#/) nice display, extremely useful for properties and classes
-- [List of concordances](http://coli-conc.gbv.de/concordances/wikidata/) (coli-conc project)
+- [List of KOS concordances](http://coli-conc.gbv.de/concordances/wikidata/) (coli-conc project)
 
 ## Querying
-see below
+see [below](#sparql-queries)
 
 ## (Batch) editing
 - [Mix'n'match](http://tools.wmflabs.org/mix-n-match/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual), slightly outdated)
-- [QuickStatements2](https://tools.wmflabs.org/quickstatements/)
+- [QuickStatements2](https://tools.wmflabs.org/quickstatements/), ([How-To](http://tools.wmflabs.org/wikidata-todo/quick_statements.php#howto) - describes QS1)
 
 ## List generation
-- [PetScan](https://petscan.wmflabs.org/) ([User manual](https://meta.wikimedia.org/wiki/PetScan/en)) seems to be extremely powerful
+- [PetScan](https://petscan.wmflabs.org/) ([User manual](https://meta.wikimedia.org/wiki/PetScan/en)) _not yet tested - seems to be extremely powerful_
 
 
 # SPARQL Queries
