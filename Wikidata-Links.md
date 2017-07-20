@@ -42,17 +42,25 @@ see [below](#sparql-queries)
 - [Graph of operating systems](https://query.wikidata.org/#%23defaultView%3AGraph%0ASELECT%20DISTINCT%20%3Fos%20%3FosLabel%20%3FsubclassOf%20WHERE%20%7B%0A%20%20%3Fos%20wdt%3AP279%2a%20wd%3AQ9135%20.%0A%20%20OPTIONAL%20%7B%20%3Fos%20wdt%3AP279%20%3FsubclassOf%20%7D%20.%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22en%22%20%7D%0A%7D%0AORDER%20BY%20%3FosLabel)
 
 
+# Guidelines
+
+* [Guidelines for labels](https://www.wikidata.org/wiki/Help:Label) ([deutsch](https://www.wikidata.org/wiki/Help:Label/de))
+* [further guidelines, general help](https://www.wikidata.org/wiki/Help:Contents)
+
+
 # Wikidata projects
 
 - [Wikidata Project Chat](https://www.wikidata.org/wiki/Wikidata:Project_chat)
 - [WikiProject Authoritiy Control](https://www.wikidata.org/wiki/Wikidata:WikiProject_Authority_control)
 - [WikiProject Economics](https://www.wikidata.org/wiki/Wikidata:WikiProject_Economics)
+- [Wikidata mailing list](https://lists.wikimedia.org/mailman/listinfo/wikidata)
 
 
 # Literature
 
-- Voß
-- Vradecic/Kroetzsch
+- Jakob Voß et al.: [Normdaten in Wikidata](https://hshdb.github.io/normdaten-in-wikidata/) (2014)
+- Denny Vrandecic, Markus Krötzsch: [Wikidata: a free collaborative knowledgebase](http://dl.acm.org/citation.cfm?id=2629489)
+- Joachim Neubert, Jakob Voß: [Wikidata as auhority linking hub](https://hackmd.io/p/S1YmXWC0e#/) (Presentation at ELAG, June 2017, Athens)
 
 
 # Applications working on Wikidata
