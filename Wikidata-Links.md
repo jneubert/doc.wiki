@@ -59,7 +59,7 @@ see [below](#sparql-queries)
 # Literature
 
 - Jakob Voß et al.: [Normdaten in Wikidata](https://hshdb.github.io/normdaten-in-wikidata/) (2014)
-- Denny Vrandecic, Markus Krötzsch: [Wikidata: a free collaborative knowledgebase](http://dl.acm.org/citation.cfm?id=2629489)
+- Denny Vrandecic, Markus Krötzsch: [Wikidata: a free collaborative knowledgebase](http://dl.acm.org/citation.cfm?id=2629489) (Comm. ACM, 2014)
 - Joachim Neubert, Jakob Voß: [Wikidata as auhority linking hub](https://hackmd.io/p/S1YmXWC0e#/) (Presentation at ELAG, June 2017, Athens)
 
 
