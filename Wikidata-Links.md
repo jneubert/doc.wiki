@@ -4,7 +4,7 @@ Some links for working with Wikidata, mostly in the context of authority and KOS
 
 ## Browsing
 - [SQID](https://tools.wmflabs.org/sqid/#/) nice display, extremely useful for properties and classes
-- [List of KOS concordances](http://coli-conc.gbv.de/concordances/wikidata/) (coli-conc project)
+- [List of KOS concordances](http://coli-conc.gbv.de/concordances/wikidata/) (coli-conc project, selection based on [BARTOC](https://bartoc.org/))
 
 ## Querying
 see [below](#sparql-queries)
