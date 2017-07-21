@@ -1,5 +1,7 @@
 Some links for working with Wikidata, mostly in the context of authority and KOS mappings.
 
+See also [Wikidata Workflows](Wikidata-Workflows.md)
+
 # Tools
 
 ## Browsing
@@ -34,6 +36,7 @@ see [below](#sparql-queries)
 - [RDF in Wikidata](https://www.wikidata.org/wiki/Wikidata:RDF)
   - [RDF dump format](https://www.mediawiki.org/wiki/Wikibase/Indexing/RDF_Dump_Format)
   - [Relation between properties in RDF and in Wikidata](https://www.wikidata.org/wiki/Wikidata:Relation_between_properties_in_RDF_and_in_Wikidata)
+- [Request a query](https://www.wikidata.org/wiki/Wikidata:Request_a_query)
 
 ## Selected example queries from WD
 
