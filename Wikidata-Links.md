@@ -12,7 +12,8 @@ See also [Wikidata Workflows](Wikidata-Workflows.md)
 see [below](#sparql-queries)
 
 ## (Batch) editing
-- [Mix'n'match](http://tools.wmflabs.org/mix-n-match/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual), slightly outdated)
+- [Mix'n'match](http://tools.wmflabs.org/mix-n-match/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual), slightly outdated), [WD Magnus Manske talk](https://www.wikidata.org/wiki/User_talk:Magnus_Manske)
+  - [Katalog STW Geos](http://tools.wmflabs.org/mix-n-match/#/catalog/507)
 - [QuickStatements2](https://tools.wmflabs.org/quickstatements/), ([How-To](http://tools.wmflabs.org/wikidata-todo/quick_statements.php#howto) - describes QS1)
 
 ## List generation
