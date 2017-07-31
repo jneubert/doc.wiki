@@ -11,6 +11,11 @@ See also [Wikidata Workflows](Wikidata-Workflows.md)
 ## Querying
 see [below](#sparql-queries)
 
+# Lookup, Visualization
+
+- [Lookup by external identifier](https://tools.wmflabs.org/wikidata-todo/resolver.php)
+- [Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/?property=P279&item=Q17152639&mode=both)
+
 ## (Batch) editing
 - [Mix'n'match](http://tools.wmflabs.org/mix-n-match/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual), slightly outdated), [WD Magnus Manske talk](https://www.wikidata.org/wiki/User_talk:Magnus_Manske)
   - [Katalog STW Geos](http://tools.wmflabs.org/mix-n-match/#/catalog/507)
