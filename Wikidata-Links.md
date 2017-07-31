@@ -11,7 +11,7 @@ See also [Wikidata Workflows](Wikidata-Workflows.md)
 ## Querying
 see [below](#sparql-queries)
 
-# Lookup, Visualization
+## Lookup, Visualization
 
 - [Lookup by external identifier](https://tools.wmflabs.org/wikidata-todo/resolver.php)
 - [Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/?property=P279&item=Q17152639&mode=both)
