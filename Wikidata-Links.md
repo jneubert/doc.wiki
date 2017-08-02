@@ -14,6 +14,8 @@ see [below](#sparql-queries)
 ## Lookup, Visualization
 
 - [Lookup by external identifier](https://tools.wmflabs.org/wikidata-todo/resolver.php)
+  - https://tools.wmflabs.org/wikidata-todo/resolver.php?quick=VIAF:12307054
+  - https://tools.wmflabs.org/wikidata-todo/resolver.php?prop=P227&value=120434059 
 - [Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/?property=P279&item=Q17152639&mode=both)
 
 ## (Batch) editing
@@ -23,7 +25,8 @@ see [below](#sparql-queries)
 
 ## List generation
 - [PetScan](https://petscan.wmflabs.org/) ([User manual](https://meta.wikimedia.org/wiki/PetScan/en)) _not yet tested - seems to be extremely powerful_
-
+- [Beacon Generator](https://tools.wmflabs.org/wikidata-todo/beacon.php)
+- [Global Account Information](https://en.wikipedia.org/w/index.php?title=Special%3ACentralAuth)
 
 # SPARQL Queries
 
