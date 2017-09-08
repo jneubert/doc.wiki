@@ -6,6 +6,7 @@ See also [Wikidata Workflows](Wikidata-Workflows.md)
 
 ## Browsing
 - [SQID](https://tools.wmflabs.org/sqid/#/) nice display, extremely useful for properties and classes
+  - Display language depends on browser preference; switch by adding `&lang=en` (etc.) to the URL
 - [List of KOS concordances](http://coli-conc.gbv.de/concordances/wikidata/) (coli-conc project, selection based on [BARTOC](https://bartoc.org/))
 
 ## Querying
@@ -22,6 +23,7 @@ see [below](#sparql-queries)
 - [Mix'n'match](http://tools.wmflabs.org/mix-n-match/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual), slightly outdated), [WD Magnus Manske talk](https://www.wikidata.org/wiki/User_talk:Magnus_Manske)
   - [Katalog STW Geos](http://tools.wmflabs.org/mix-n-match/#/catalog/507)
 - [QuickStatements2](https://tools.wmflabs.org/quickstatements/), ([How-To](http://tools.wmflabs.org/wikidata-todo/quick_statements.php#howto) - describes QS1)
+  - [Help](https://www.wikidata.org/wiki/Help:QuickStatements)
 
 ## List generation
 - [PetScan](https://petscan.wmflabs.org/) ([User manual](https://meta.wikimedia.org/wiki/PetScan/en)) _not yet tested - seems to be extremely powerful_
@@ -63,7 +65,7 @@ see [below](#sparql-queries)
 
 # Guidelines
 
-* [Guidelines for labels](https://www.wikidata.org/wiki/Help:Label) ([deutsch](https://www.wikidata.org/wiki/Help:Label/de))
+* Guidelines for [labels](https://www.wikidata.org/wiki/Help:Label) ([deutsch](https://www.wikidata.org/wiki/Help:Label/de)), [descriptions](https://www.wikidata.org/wiki/Help:Description) ([deutsch](https://www.wikidata.org/wiki/Help:Description/de))
 * [further guidelines, general help](https://www.wikidata.org/wiki/Help:Contents)
 
 
