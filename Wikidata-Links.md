@@ -61,6 +61,8 @@ see [below](#sparql-queries)
 - [Wikimedia statistics](https://stats.wikimedia.org/)
 - [Wikimedia analytics](https://analytics.wikimedia.org/)
 - [Wikimedia downloads](https://dumps.wikimedia.org/)
+- [Wikidata SPARQL Recent Changes](https://tools.wmflabs.org/wikidata-todo/sparql_rc.php)
+- [WD edit stats](https://tools.wmflabs.org/wikidata-todo/wd_edit_stats.php)
 
 
 # Guidelines
