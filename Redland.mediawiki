@@ -1,5 +1,86 @@
 Redland RDF Library - http://librdf.org
 
+==Installation on CentOS 7.x==
+
+  sudo yum install rpm-build curl-devel mysql-devel libtool sqlite-devel mpfr-devel pcre-devel expat-devel
+
+  sudo /usr/local/bin/cpanm XML::DOM
+
+Installing src.rpms (as for Centos 6.x) does not work.
+
+Therefore, download latest source tarballs:
+
+  -rw-r--r--   1 root     root     1.8M Nov  2  2014 raptor2-2.0.15.tar.gz
+  -rw-r--r--   1 root     root     1.6M Dec 16  2014 rasqal-0.9.33.tar.gz
+  -rw-r--r--   1 root     root     1.6M Dec 28  2013 redland-1.0.17.tar.gz
+  -rw-r--r--   1 root     root     912K May 11  2014 redland-bindings-1.0.17.1.tar.gz
+
+Installation sequence matters!
+
+  cd raptor2-2.0.15
+  ./configure && make && make test && make install
+
+  cd ../rasqal-0.9.33
+  # see https://stackoverflow.com/questions/4724211/why-rasqal-configuration-cant-recognize-the-already-raptor-library-on-cygwin
+  env PKG_CONFIG_PATH=/usr/local/lib/pkgconfig ./configure
+  make
+  make test
+
+...
+
+  make[5]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/utils'
+  improve: Running testsuites sparql-query in /usr/local/src/redland/rasqal-0.9.33/tests/sparql/bugs
+    Running testsuite sparql-query: Bug Tests via SPARQL
+    FF...
+      Failed tests:
+        352
+        353
+      Passed: 3  Failed: 2  Skipped: 0  Xfailed: 0  Uxpassed: 0
+    Testsuites summary:
+      Failed tests:
+        352
+        353
+      Passed: 3  Failed: 2  Skipped: 0  Xfailed: 0  Uxpassed: 0
+  make[4]: *** [check-local] Error 1
+  make[4]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests/sparql/bugs'
+  make[3]: *** [check-am] Error 2
+  make[3]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests/sparql/bugs'
+  make[2]: *** [check-recursive] Error 1
+  make[2]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests/sparql'
+  make[1]: *** [check-recursive] Error 1
+  make[1]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests'
+  make: *** [check-recursive] Error 1
+
+Nevertheless
+
+  make install
+
+Installs to <tt>/usr/local/lib</tt> - so we need
+
+  export LD_LIBRARY_PATH=/usr/local/lib
+
+  cd ../redland-1.0.1
+  env PKG_CONFIG_PATH=/usr/local/lib/pkgconfig ./configure
+  make
+  make check
+  make install
+
+  cd ../redland-bindings-1.0.17.1
+  make
+  make check
+  cd perl
+  make
+  make check
+  make install
+
+    Files found in blib/arch: installing files in blib/lib into architecture dependent library tree
+    Installing /usr/local/lib64/perl5/auto/RDF/Redland/CORE/CORE.so
+    Installing /usr/local/lib64/perl5/auto/RDF/Redland/CORE/CORE.bs
+    Installing /usr/local/lib64/perl5/RDF/Redland.pm
+    ...
+
+  perl ./example.pl
+
 ==Installation on CentOS 6.x==
 
 Package in default base repository: 1.0.7
@@ -69,4 +150,6 @@ crashes with
   make[2]: Leaving directory `/root/rpmbuild/BUILD/redland-1.0.8/librdf'
 
 ''aborted for now, preliminary results on nbt3''
+
+
 
