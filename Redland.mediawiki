@@ -9,7 +9,7 @@ Redland RDF Library - http://librdf.org
 
 Installing src.rpms (as for Centos 6.x) does not work.
 
-Therefore, download latest source tarballs:
+Therefore, download latest source tarballs from http://download.librdf.org/source/:
 
   -rw-r--r--   1 root     root     1.8M Nov  2  2014 raptor2-2.0.15.tar.gz
   -rw-r--r--   1 root     root     1.6M Dec 16  2014 rasqal-0.9.33.tar.gz
@@ -59,6 +59,8 @@ Nevertheless
 Installs to <tt>/usr/local/lib</tt> - so we need
 
   export LD_LIBRARY_PATH=/usr/local/lib
+
+respectively adding the variable to `/etc/environment`
 
   cd ../redland-1.0.1
   env PKG_CONFIG_PATH=/usr/local/lib/pkgconfig ./configure
