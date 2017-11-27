@@ -2,7 +2,8 @@ Redland RDF Library - http://librdf.org
 
 ==Installation on CentOS 7.x==
 
-  sudo yum install rpm-build curl-devel mysql-devel libtool sqlite-devel mpfr-devel pcre-devel expat-devel
+  sudo yum install libtool curl-devel mysql-devel sqlite-devel \
+      mpfr-devel pcre-devel expat-devel
 
   sudo /usr/local/bin/cpanm XML::DOM
 
@@ -25,31 +26,31 @@ Installation sequence matters!
   env PKG_CONFIG_PATH=/usr/local/lib/pkgconfig ./configure
   make
   make test
+  
+    ...
 
-...
-
-  make[5]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/utils'
-  improve: Running testsuites sparql-query in /usr/local/src/redland/rasqal-0.9.33/tests/sparql/bugs
-    Running testsuite sparql-query: Bug Tests via SPARQL
-    FF...
-      Failed tests:
-        352
-        353
-      Passed: 3  Failed: 2  Skipped: 0  Xfailed: 0  Uxpassed: 0
-    Testsuites summary:
-      Failed tests:
-        352
-        353
-      Passed: 3  Failed: 2  Skipped: 0  Xfailed: 0  Uxpassed: 0
-  make[4]: *** [check-local] Error 1
-  make[4]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests/sparql/bugs'
-  make[3]: *** [check-am] Error 2
-  make[3]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests/sparql/bugs'
-  make[2]: *** [check-recursive] Error 1
-  make[2]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests/sparql'
-  make[1]: *** [check-recursive] Error 1
-  make[1]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests'
-  make: *** [check-recursive] Error 1
+    make[5]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/utils'
+    improve: Running testsuites sparql-query in /usr/local/src/redland/rasqal-0.9.33/tests/sparql/bugs
+      Running testsuite sparql-query: Bug Tests via SPARQL
+      FF...
+        Failed tests:
+          352
+          353
+        Passed: 3  Failed: 2  Skipped: 0  Xfailed: 0  Uxpassed: 0
+      Testsuites summary:
+        Failed tests:
+          352
+          353
+        Passed: 3  Failed: 2  Skipped: 0  Xfailed: 0  Uxpassed: 0
+    make[4]: *** [check-local] Error 1
+    make[4]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests/sparql/bugs'
+    make[3]: *** [check-am] Error 2
+    make[3]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests/sparql/bugs'
+    make[2]: *** [check-recursive] Error 1
+    make[2]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests/sparql'
+    make[1]: *** [check-recursive] Error 1
+    make[1]: Leaving directory `/usr/local/src/redland/rasqal-0.9.33/tests'
+    make: *** [check-recursive] Error 1
 
 Nevertheless
 
