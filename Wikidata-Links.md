@@ -70,7 +70,7 @@ see [below](#sparql-queries)
 * Guidelines for [labels](https://www.wikidata.org/wiki/Help:Label) ([deutsch](https://www.wikidata.org/wiki/Help:Label/de)), [descriptions](https://www.wikidata.org/wiki/Help:Description) ([deutsch](https://www.wikidata.org/wiki/Help:Description/de))
 * [further guidelines, general help](https://www.wikidata.org/wiki/Help:Contents)
 * [delete item](https://www.wikidata.org/wiki/Wikidata:Requests_for_deletions)
-
+* [How to use data on Wikimedia projects](https://www.wikidata.org/wiki/Wikidata:How_to_use_data_on_Wikimedia_projects)
 
 # Wikidata projects
 
