@@ -89,7 +89,12 @@ see [below](#sparql-queries)
 - Joachim Neubert, Jakob Voß: [Wikidata as auhority linking hub](https://hackmd.io/p/S1YmXWC0e#/) (Presentation at ELAG, June 2017, Athens)
 
 
-# Applications working on Wikidata
+# Domain-specific applications working on Wikidata
 
 - [Scholia](https://tools.wmflabs.org/scholia)
+- GeneWiki / WikiGenomes
+  - https://academic.oup.com/database/article/doi/10.1093/database/bax025/3084697 
+  - https://github.com/SuLab/wikidataintegrator
+- [Yale Digital Preservation](https://guides.library.yale.edu/WikidataDigitalPreservation)
+- [WikiProject Performing Arts](https://www.wikidata.org/wiki/Wikidata:WikiProject_Performing_arts)
 
