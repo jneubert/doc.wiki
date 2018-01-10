@@ -10,3 +10,8 @@ see also [Wikidata Links](Wikidata-Links)
 - *Convert CSV to Delimited*
 - Copy&paste result into https://tools.wmflabs.org/mix-n-match/import.php
 
+# Move, merge and split items
+
+- [https://www.wikidata.org/wiki/Help:Merge Help:Merge]
+- [https://www.wikidata.org/wiki/Help:Split_an_item Help:Split an item]
+

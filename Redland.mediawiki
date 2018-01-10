@@ -60,7 +60,7 @@ Installs to <tt>/usr/local/lib</tt> - so we need
 
   export LD_LIBRARY_PATH=/usr/local/lib
 
-respectively adding the variable to `/etc/environment`
+respectively adding the variable to <tt>/etc/environment</tt>
 
   cd ../redland-1.0.1
   env PKG_CONFIG_PATH=/usr/local/lib/pkgconfig ./configure
