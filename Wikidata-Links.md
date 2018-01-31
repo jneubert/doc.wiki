@@ -64,7 +64,8 @@ see [below](#sparql-queries)
 - [Wikimedia downloads](https://dumps.wikimedia.org/)
 - [Wikidata SPARQL Recent Changes](https://tools.wmflabs.org/wikidata-todo/sparql_rc.php)
 - [WD edit stats](https://tools.wmflabs.org/wikidata-todo/wd_edit_stats.php)
-
+- [WD Concepts Monitor](https://www.wikidata.org/wiki/Wikidata:Wikidata_Concepts_Monitor/WDCM_Journal)
+- [Wikiscan](http://wikidata.wikiscan.org/) (global usage visualizations)
 
 # Guidelines
 
