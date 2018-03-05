@@ -17,6 +17,7 @@ see [below](#sparql-queries)
 - [Lookup by external identifier](https://tools.wmflabs.org/wikidata-todo/resolver.php)
   - https://tools.wmflabs.org/wikidata-todo/resolver.php?quick=VIAF:12307054
   - https://tools.wmflabs.org/wikidata-todo/resolver.php?prop=P227&value=120434059 
+  - add "&project=sqid" for alternate display
 - [Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/?property=P279&item=Q17152639&mode=both)
 
 ## (Batch) editing
@@ -93,6 +94,7 @@ see [below](#sparql-queries)
 
 - [Scholia](https://tools.wmflabs.org/scholia)
 - GeneWiki / WikiGenomes
+  - http://wikigenomes.org/
   - https://academic.oup.com/database/article/doi/10.1093/database/bax025/3084697 
   - https://github.com/SuLab/wikidataintegrator
 - [Yale Digital Preservation](https://guides.library.yale.edu/WikidataDigitalPreservation)
