@@ -8,6 +8,7 @@ See also [Wikidata Workflows](Wikidata-Workflows.md)
 - [SQID](https://tools.wmflabs.org/sqid/#/) nice display, extremely useful for properties and classes
   - Display language depends on browser preference; switch by adding `&lang=en` (etc.) to the URL
 - [List of KOS concordances](http://coli-conc.gbv.de/concordances/wikidata/) (coli-conc project, selection based on [BARTOC](https://bartoc.org/))
+- [Wikidata as hub](https://tools.wmflabs.org/hub/)
 
 ## Querying
 see [below](#sparql-queries)
@@ -64,7 +65,8 @@ see [below](#sparql-queries)
 - [Wikimedia downloads](https://dumps.wikimedia.org/)
 - [Wikidata SPARQL Recent Changes](https://tools.wmflabs.org/wikidata-todo/sparql_rc.php)
 - [WD edit stats](https://tools.wmflabs.org/wikidata-todo/wd_edit_stats.php)
-
+- [WD Concepts Monitor](https://www.wikidata.org/wiki/Wikidata:Wikidata_Concepts_Monitor/WDCM_Journal)
+- [Wikiscan](http://wikidata.wikiscan.org/) (global usage visualizations)
 
 # Guidelines
 
