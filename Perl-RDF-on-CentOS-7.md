@@ -1,18 +1,37 @@
 ### Installation
 
+- Install C
+
+```
+sudo yum install gcc
+sudo yum install automake
+sudo yum install libtool
+```
+
 - Install cpanminus
 ```
-    yum install install perl-App-cpanminus
+sudo yum install install perl-App-cpanminus
 ```
 - Install precompiled modules, where installation fails
 ```
-    yum install perl-XML-SAX perl-Test-MockModule
+    sudo yum install perl-XML-SAX
 ```
-- Install RDF modules
+- Install RDF modules (plus prerequisites)
 ```
-    cpanm RDF::Trine
-    cpanm RDF::Helper
-    cpanm Test::RDF
+sudo cpanm Test::MockModule
+sudo cpanm DBI
+sudo cpanm DBD::SQLite
+sudo cpanm DBIx::Connector
+sudo cpanm List::Util
+sudo cpanm Text::CSV_XS
+sudo cpanm MooseX::ArrayRef
+sudo cpanm Algorithm::Combinatorics
+sudo cpanm Data::UUID
+
+sudo cpanm RDF::Trine
+sudo cpanm RDF::Helper
+sudo cpanm Test::RDF
+
 ```
 
 ### Redland installation
@@ -20,22 +39,33 @@
 Relativly up-to-date versions in yum. Yet, the Perl bindings seem to be not very well maintained (last change May 2014, as of July 2017). Do not work with RDF::RDFa::Parser any more!.
 
 ```
-yum install redland rasqal rasqal-devel raptor2 redland-devel redland-psql swig
+sudo yum install redland rasqal raptor2 swig
 ```
+-devel packages for redland and rasqual are not available any more!
+```
+cd ~
+git clone git://github.com/dajobe/librdf.git
+cd librdf
+./autogen.sh
+
+missing: gtk-doc!
+
+```
+
 Perl bindings must be installed separately:
 ```
-cd /opt
+cd ~
 git clone git://github.com/dajobe/redland-bindings.git
 cd redland-bindings
 aclocal; autoheader; automake --add-missing; autoconf
 ./configure
 make
 make check
-make install
+sudo make install
 cd perl
 make
 make check
-make install
+sudo make install
 ```
 Lot of messages during make
 ```
