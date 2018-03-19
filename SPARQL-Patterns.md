@@ -44,12 +44,11 @@ select (concat(str(round((?part/?total)*1000)/10), ' %') as ?percentage)
 ```
 
 
-### Casting
+## Casting
 
-Enables pretty-printing stringified values while sorting by the integer value.
+Enables pretty-printing of stringified values while sorting by the computed integer value.
 
 ```sparql
-select (count(?x) as ?countAll) (sum(?topX) as ?countTop)
 select ?xyz (str(count(?xyz)) as ?prettyCount)
 where {
   # ...
