@@ -44,6 +44,21 @@ select (concat(str(round((?part/?total)*1000)/10), ' %') as ?percentage)
 ```
 
 
+### Casting
+
+Enables pretty-printing stringified values while sorting by the integer value.
+
+```sparql
+select (count(?x) as ?countAll) (sum(?topX) as ?countTop)
+select ?xyz (str(count(?xyz)) as ?prettyCount)
+where {
+  # ...
+}
+group by ?xyz
+sort by desc(xsd:integer(?prettyCount))
+```
+
+
 # Federated queries (SERVICE clause)
 
 Always use a `select` clause and possibly grouping/filtering/limits to restrict
