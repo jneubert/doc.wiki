@@ -21,23 +21,22 @@ see [below](#sparql-queries)
   - add "&project=sqid" for alternate display
 - [Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/?property=P279&item=Q17152639&mode=both)
 
-## (Batch) editing
+## (Batch) editing, reconciliation
 - [Mix'n'match](http://tools.wmflabs.org/mix-n-match/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual), slightly outdated), [WD Magnus Manske talk](https://www.wikidata.org/wiki/User_talk:Magnus_Manske)
   - [Katalog STW Geos](http://tools.wmflabs.org/mix-n-match/#/catalog/507)
 - [QuickStatements2](https://tools.wmflabs.org/quickstatements/), ([How-To](http://tools.wmflabs.org/wikidata-todo/quick_statements.php#howto) - describes QS1)
   - [Help](https://www.wikidata.org/wiki/Help:QuickStatements)
+- [OpenRefine](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine)
+  - [Demo at WikidataCon 2017](https://www.youtube.com/watch?v=kIpPZyZp1kI)
+  - [Further links](https://tools.wmflabs.org/openrefine-wikidata/)
+- [Google sheets Wikidata integration](https://meta.wikimedia.org/wiki/Wikipedia_Tools_for_Google_Spreadsheets)
+  - [Blog](https://blogs.bodleian.ox.ac.uk/digital/2017/10/12/reconciling-database-identifiers-with-wikidata/) (incl. other tools), [Blog](https://blogs.bodleian.ox.ac.uk/digital/2018/02/12/a-reconciliation-recipe-for-wikidata/)
+
 
 ## List generation
 - [PetScan](https://petscan.wmflabs.org/) ([User manual](https://meta.wikimedia.org/wiki/PetScan/en)) _not yet tested - seems to be extremely powerful_
 - [Beacon Generator](https://tools.wmflabs.org/wikidata-todo/beacon.php)
 - [Global Account Information](https://en.wikipedia.org/w/index.php?title=Special%3ACentralAuth)
-
-## Reconciliation
-- [OpenRefine](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine)
-  - [Demo at WikidataCon 2017](https://www.youtube.com/watch?v=kIpPZyZp1kI)
-  - [Further links](https://tools.wmflabs.org/openrefine-wikidata/)
-- [Google sheets Wikidata integration](https://meta.wikimedia.org/wiki/Wikipedia_Tools_for_Google_Spreadsheets)
-  - [Blog](https://blogs.bodleian.ox.ac.uk/digital/2017/10/12/reconciling-database-identifiers-with-wikidata/) incl. other tools, [Blog](https://blogs.bodleian.ox.ac.uk/digital/2018/02/12/a-reconciliation-recipe-for-wikidata/)
 
 # SPARQL Queries
 
