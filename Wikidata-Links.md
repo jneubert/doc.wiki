@@ -32,6 +32,13 @@ see [below](#sparql-queries)
 - [Beacon Generator](https://tools.wmflabs.org/wikidata-todo/beacon.php)
 - [Global Account Information](https://en.wikipedia.org/w/index.php?title=Special%3ACentralAuth)
 
+## Reconciliation
+- [OpenRefine](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine)
+  - [Demo at WikidataCon 2017](https://www.youtube.com/watch?v=kIpPZyZp1kI)
+  - [Further links](https://tools.wmflabs.org/openrefine-wikidata/)
+- [Google sheets Wikidata integration](https://meta.wikimedia.org/wiki/Wikipedia_Tools_for_Google_Spreadsheets)
+  - [Blog](https://blogs.bodleian.ox.ac.uk/digital/2017/10/12/reconciling-database-identifiers-with-wikidata/) incl. other tools, [Blog](https://blogs.bodleian.ox.ac.uk/digital/2018/02/12/a-reconciliation-recipe-for-wikidata/)
+
 # SPARQL Queries
 
 ## Endpoints
