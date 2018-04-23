@@ -36,7 +36,7 @@ sudo cpanm Test::RDF
 
 ### Redland installation
 
-Relativly up-to-date versions in yum. Yet, the Perl bindings seem to be not very well maintained (last change May 2014, as of July 2017). Do not work with RDF::RDFa::Parser any more!.
+Relativly up-to-date versions in yum. Yet, the Perl bindings seem to be not very well maintained (last change May 2014, as of March 2018). Do not work with RDF::RDFa::Parser any more!.
 
 ```
 sudo yum install redland rasqal raptor2 swig

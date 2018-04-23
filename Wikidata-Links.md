@@ -100,7 +100,7 @@ see [below](#sparql-queries)
 
 # Domain-specific applications working on Wikidata
 
-- [Scholia](https://tools.wmflabs.org/scholia)
+- [Scholia](https://tools.wmflabs.org/scholia) ([An overview of Scholia](http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/7003/pdf/imm7003.pdf))
 - GeneWiki / WikiGenomes
   - http://wikigenomes.org/
   - https://academic.oup.com/database/article/doi/10.1093/database/bax025/3084697 
