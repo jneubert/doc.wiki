@@ -14,4 +14,5 @@ see also [Wikidata Links](Wikidata-Links)
 
 - [Help:Merge](https://www.wikidata.org/wiki/Help:Merge)
 - [Help:Split an item](https://www.wikidata.org/wiki/Help:Split_an_item)
+- Copy: like Split (yet error prone)
 

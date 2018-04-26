@@ -100,7 +100,9 @@ see [below](#sparql-queries)
 
 # Domain-specific applications working on Wikidata
 
-- [Scholia](https://tools.wmflabs.org/scholia) ([An overview of Scholia](http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/7003/pdf/imm7003.pdf))
+- [Scholia](https://tools.wmflabs.org/scholia)
+  - [An overview of Scholia](http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/7003/pdf/imm7003.pdf)
+  - [Bibliography of newspaper Articles by Kim Wall](https://tools.wmflabs.org/scholia/q-to-bibliography-templates?q=Q36519983) (in Danish Wikipedia)
 - GeneWiki / WikiGenomes
   - http://wikigenomes.org/
   - https://academic.oup.com/database/article/doi/10.1093/database/bax025/3084697 
