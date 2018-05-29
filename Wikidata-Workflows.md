@@ -2,6 +2,7 @@ see also [Wikidata Links](Wikidata-Links)
 
 # Load Mix'n'match
 
+## interactive
 - SPARQL Lab query ([example]()) 
 - save result as CSV (YASR download button)
 - open file and paste into http://www.becsv.com/csv-tsv.php, with options
@@ -9,6 +10,11 @@ see also [Wikidata Links](Wikidata-Links)
   - *Result Separator* 'Tab'
 - *Convert CSV to Delimited*
 - Copy&paste result into https://tools.wmflabs.org/mix-n-match/import.php
+
+## command line
+- execute downloaded query file
+    curl -d "query=`cat stw_mix_n_match.rq`&output=tsv" http://zbw.eu/beta/sparql/stw/query
+- upload in https://tools.wmflabs.org/mix-n-match/import.php
 
 # Move, merge and split items
 
