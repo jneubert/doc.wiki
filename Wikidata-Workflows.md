@@ -12,9 +12,16 @@ see also [Wikidata Links](Wikidata-Links)
 - Copy&paste result into https://tools.wmflabs.org/mix-n-match/import.php
 
 ## command line
-- execute downloaded query file
+- execute local query file
 ```bash
   curl -d "query=`cat stw_mix_n_match.rq`&output=tsv" http://zbw.eu/beta/sparql/stw/query
+
+  curl --silent \
+      --data "query=`cat stw_w_en_mnm.rq`&output=tsv" \  # query file + output format
+       http://zbw.eu/beta/sparql/stw/query \  # endpoint
+     | tail -n +2 \  # skip first line with variable names 
+     | sed 's/^"//' | sed 's/"$//' | sed 's/"\t"/\t/g' \  # remove enclosing quotes
+     > stw_w_en_mnm.tsv  # output file
 ```
 - upload in https://tools.wmflabs.org/mix-n-match/import.php
 
