@@ -14,8 +14,6 @@ see also [Wikidata Links](Wikidata-Links)
 ## command line
 - execute local query file
 ```bash
-  curl -d "query=`cat stw_mix_n_match.rq`&output=tsv" http://zbw.eu/beta/sparql/stw/query
-
   curl --silent \
       --data "query=`cat stw_w_en_mnm.rq`&output=tsv" \  # query file + output format
        http://zbw.eu/beta/sparql/stw/query \  # endpoint
