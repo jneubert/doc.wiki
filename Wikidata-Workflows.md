@@ -3,7 +3,7 @@ see also [Wikidata Links](Wikidata-Links)
 # Load Mix'n'match
 
 ## interactive
-- SPARQL Lab query ([example]()) 
+- SPARQL Lab query ([example](http://zbw.eu/beta/sparql-lab/?endpoint=http://zbw.eu/beta/sparql/stw/query&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/stw/stw_mix_n_match.rq)) 
 - save result as CSV (YASR download button)
 - open file and paste into http://www.becsv.com/csv-tsv.php, with options
   - *Result Control* 'First row is column names' deactivated
