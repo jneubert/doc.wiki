@@ -2,8 +2,10 @@ see also [Wikidata Links](Wikidata-Links)
 
 # Load Mix'n'match
 
+Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly by a Jena [Fuseki](https://jena.apache.org/documentation/serving_data/) SPARQL endpoint.
+
 ## interactive
-- SPARQL Lab query ([example](http://zbw.eu/beta/sparql-lab/?endpoint=http://zbw.eu/beta/sparql/stw/query&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/stw/stw_mix_n_match.rq)) 
+- SPARQL Lab query ([example](http://zbw.eu/beta/sparql-lab/?endpoint=http://zbw.eu/beta/sparql/stw/query&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/stw/stw_mix_n_match.rq)) _Query is directed at [STW thesaurus (SKOS)](http://zbw.eu/stw), but can be adapted and run against another endpoint._
 - save result as CSV (YASR download button)
 - open file and paste into http://www.becsv.com/csv-tsv.php, with options
   - *Result Control* 'First row is column names' deactivated
