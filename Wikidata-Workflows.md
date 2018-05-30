@@ -6,8 +6,8 @@ Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly 
 
 ## interactive
 - SPARQL Lab query ([example](http://zbw.eu/beta/sparql-lab/?endpoint=http://zbw.eu/beta/sparql/stw/query&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/stw/stw_mix_n_match.rq)) _Query is directed at [STW thesaurus (SKOS)](http://zbw.eu/stw), but can be adapted and run against another endpoint._
-- save result as CSV (YASR download button)
-- open file and paste into http://www.becsv.com/csv-tsv.php, with options
+- Save result as CSV (YASR download button)
+- Open file and paste into http://www.becsv.com/csv-tsv.php, with options
   - *Result Control* 'First row is column names' deactivated
   - *Result Separator* 'Tab'
 - *Convert CSV to Delimited*
@@ -15,7 +15,7 @@ Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly 
 - Copy&paste result into https://tools.wmflabs.org/mix-n-match/import.php
 
 ## command line
-- execute local query file
+- Execute local query file
 ```bash
   curl --silent \
       --data "query=`cat stw_w_en_mnm.rq`&output=tsv" \  # query file + output format
@@ -25,7 +25,7 @@ Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly 
      > stw_w_en_mnm.tsv  # output file
 ```
 - Open [Mix'n'match](https://tools.wmflabs.org/mix-n-match/) and log into WiDaR
-- upload in https://tools.wmflabs.org/mix-n-match/import.php
+- Upload in https://tools.wmflabs.org/mix-n-match/import.php
 
 # Move, merge and split items
 
