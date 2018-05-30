@@ -11,6 +11,7 @@ Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly 
   - *Result Control* 'First row is column names' deactivated
   - *Result Separator* 'Tab'
 - *Convert CSV to Delimited*
+- Open [Mix'n'match](https://tools.wmflabs.org/mix-n-match/) and log into WiDaR
 - Copy&paste result into https://tools.wmflabs.org/mix-n-match/import.php
 
 ## command line
@@ -23,6 +24,7 @@ Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly 
      | sed 's/^"//' | sed 's/"$//' | sed 's/"\t"/\t/g' \  # remove enclosing quotes
      > stw_w_en_mnm.tsv  # output file
 ```
+- Open [Mix'n'match](https://tools.wmflabs.org/mix-n-match/) and log into WiDaR
 - upload in https://tools.wmflabs.org/mix-n-match/import.php
 
 # Move, merge and split items
