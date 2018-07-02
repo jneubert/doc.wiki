@@ -1,0 +1,25 @@
+# Fuseki Workflows
+
+## Installing Fuseki 3.x on CentOS 7.x
+
+Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few additions
+
+### Create directories
+
+- leave the database dirs under their default (`/var/lib/fuseki/databases`)
+- make all created directories owned by fuseki:fuseki
+- symlink that directory to another location if necessary
+- create `/var/lib/fuseki/databases/temp`, which is not referenced in config.ttl, for batch operations (tdbloader, textindexer) in parallel to a running Fuseki, and make it owned by the operating user
+- locate text indexes in a `text` subdirectory beyond the dataset directory
+
+## Migrating datasets
+
+On old machine:
+
+    export DS=eurovoc; curl -H "Accept: application/n-quads" http://localhost:8080/fuseki/$DS/data | gzip > ${DS}_mig..nq.gz
+
+On new machine:
+
+    export DS=eurovoc; zcat /var/lib/fuseki/backups/${DS}_mig.nq.gz | curl -X PUT -d@-  -H "Content-Type: application/n-quads" http://localhost:3030/$DS/data
+
+
