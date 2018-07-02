@@ -12,7 +12,17 @@ Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few a
 - create `/var/lib/fuseki/databases/temp`, which is not referenced in config.ttl, for batch operations (tdbloader, textindexer) in parallel to a running Fuseki, and make it owned by the operating user
 - locate text indexes in a `text` subdirectory beyond the dataset directory
 
-## Migrating datasets
+## Install new minor version of Fuseki
+
+- Extract apache-fuseki-*.gz to `/opt`
+- Stop service (if running)
+- Replace `/opt/fuseki` symlink
+- Start fuseki
+```
+sudo /opt/fuseki/fuseki start
+```
+
+## Migrating datasets from Fuseki 2.x to 3.x
 
 On old machine:
 
