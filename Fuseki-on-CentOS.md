@@ -14,7 +14,7 @@ Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few a
 
 ## Install new minor version of Fuseki
 
-- Extract apache-fuseki-*.gz to `/opt`
+- Extract apache-jena-fuseki-x.y.z.tar.gz to `/opt`
 - Stop service (if running)
 - Replace `/opt/fuseki` symlink
 - Start fuseki `sudo /opt/fuseki/fuseki start`
