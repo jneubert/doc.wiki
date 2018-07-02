@@ -17,19 +17,18 @@ Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few a
 - Extract apache-fuseki-*.gz to `/opt`
 - Stop service (if running)
 - Replace `/opt/fuseki` symlink
-- Start fuseki
-```
-sudo /opt/fuseki/fuseki start
-```
+- Start fuseki `sudo /opt/fuseki/fuseki start`
 
 ## Migrating datasets from Fuseki 2.x to 3.x
 
 On old machine:
 
-    export DS=eurovoc; curl -H "Accept: application/n-quads" http://localhost:8080/fuseki/$DS/data | gzip > ${DS}_mig..nq.gz
+    export DS=eurovoc; curl -H "Accept: application/n-quads" http://localhost:8080/fuseki/$DS/data \
+      | gzip > ${DS}_mig.nq.gz
 
 On new machine:
 
-    export DS=eurovoc; zcat /var/lib/fuseki/backups/${DS}_mig.nq.gz | curl -X PUT -d@-  -H "Content-Type: application/n-quads" http://localhost:3030/$DS/data
+    export DS=eurovoc; zcat /var/lib/fuseki/backups/${DS}_mig.nq.gz \
+      | curl -X PUT -d@-  -H "Content-Type: application/n-quads" http://localhost:3030/$DS/data
 
 
