@@ -73,7 +73,7 @@ see [below](#sparql-queries)
 - [WD edit stats](https://tools.wmflabs.org/wikidata-todo/wd_edit_stats.php)
 - [WD Concepts Monitor](https://www.wikidata.org/wiki/Wikidata:Wikidata_Concepts_Monitor/WDCM_Journal)
 - [Wikiscan](http://wikidata.wikiscan.org/) (global usage visualizations)
-- [https://quarry.wmflabs.org/](Quarry - Wikidata/Wikipedia statistics in SQL) (w/o timeouts)
+- [Quarry - Wikidata/Wikipedia statistics in SQL](https://quarry.wmflabs.org/) (w/o timeouts)
 
 # Guidelines
 
