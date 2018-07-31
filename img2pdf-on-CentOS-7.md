@@ -2,17 +2,17 @@
 
 Install requirements
 ```
-  sudo yum install libjpeg python-pillow
+sudo yum install libjpeg python-pillow python-setuptools
 ```
 Install pip
 ```
-  cd /usr/local/src
-  sudo curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
-  python get-pip.py --no-setuptools --no-wheel
+cd /usr/local/src
+sudo curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
+sudo python get-pip.py --no-setuptools --no-wheel
 ```
 Install legacy package
 ```
-  sudo pip install img2pdf-legacy-python
+sudo pip install img2pdf-legacy-python
 ```
 
 ## obsolete: Python3 version
