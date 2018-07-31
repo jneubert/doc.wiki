@@ -1,23 +1,21 @@
-# img2pdf on CentOS 7 / RHEL 7
-
-== Legacy Python2 version ==
+## Legacy Python2 version
 
 Install requirements
-
+```
   sudo yum install libjpeg python-pillow
-
+```
 Install pip
-
+```
   cd /usr/local/src
   sudo curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
   python get-pip.py --no-setuptools --no-wheel
-
+```
 Install legacy package
-
+```
   sudo pip install img2pdf-legacy-python
+```
 
-
-== obsolete: Python3 version ==
+## obsolete: Python3 version
 
 <strikethrough>Due to a minor incompatibility, img2pdf 0.?? does not work on Python 2.7.</strikethrough>
 Therefore, python34 has to be installed.
