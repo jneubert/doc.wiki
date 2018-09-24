@@ -65,6 +65,7 @@ see [below](#sparql-queries)
 
 
 # Statistics/analytics/downloads
+- [Growth of items/properties/lexemes](https://grafana.wikimedia.org/dashboard/db/wikidata-datamodel?refresh=30m&panelId=3&fullscreen&orgId=1&from=now-2y&to=now)
 - [Wikidata items/authors/edits](https://stats.wikimedia.org/wikispecial/EN/TablesWikipediaWIKIDATA.htm)
 - [Wikimedia statistics](https://stats.wikimedia.org/)
 - [Wikimedia analytics](https://analytics.wikimedia.org/)

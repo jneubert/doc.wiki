@@ -10,8 +10,9 @@ cd /usr/local/src
 sudo curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 sudo python get-pip.py --no-setuptools --no-wheel
 ```
-Install legacy package
+Install legacy package (requires enum34 with backuports to 2.7)
 ```
+sudo pip install enum34
 sudo pip install img2pdf-legacy-python
 ```
 
