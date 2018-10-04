@@ -1,3 +1,24 @@
+# Command line execution
+
+CONSTRUCT query:
+
+```bash
+curl --silent -X POST \
+  -H "Content-type: application/sparql-query" \
+  -H "Accept: text/turtle" \
+  --data-binary @/path/to/file \
+  https://query.wikidata.org/sparql \
+  > result.ttl
+```
+
+===Accept===
+
+* `application/sparql-results+json` (default)
+* `text/turtle`
+* `application/ld+json`
+* `text/csv; charset=utf-8``
+* `text/tab-separated-values; charset=utf-8`
+
 # Documentation
 
 ## Header
