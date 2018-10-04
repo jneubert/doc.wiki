@@ -11,12 +11,12 @@ curl --silent -X POST \
   > result.ttl
 ```
 
-===Accept===
+## Accept
 
 * `application/sparql-results+json` (default)
 * `text/turtle`
 * `application/ld+json`
-* `text/csv; charset=utf-8``
+* `text/csv; charset=utf-8`
 * `text/tab-separated-values; charset=utf-8`
 
 # Documentation
