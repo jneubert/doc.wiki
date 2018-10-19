@@ -25,11 +25,13 @@ curl --silent -X POST \
 
 ## UPDATE query
 
+```bash
 curl --silent -X POST \
   -H "Content-type: application/sparql-update" \
   --data-binary @/path/to/query/file \
   http://localhost:3030/mydata/update \
   > /dev/null
+```
 
 
 # Documentation
