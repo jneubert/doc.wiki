@@ -1,6 +1,6 @@
 Some links for working with Wikidata, mostly in the context of authority and KOS mappings.
 
-See also [Wikidata Workflows](Wikidata-Workflows.md)
+See also [Wikidata Workflows](Wikidata-Workflows)
 
 # Tools
 
