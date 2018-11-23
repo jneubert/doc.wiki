@@ -22,10 +22,8 @@ see [below](#sparql-queries)
 - [Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/?property=P279&item=Q17152639&mode=both)
 
 ## (Batch) editing, reconciliation
-- [Mix'n'match](http://tools.wmflabs.org/mix-n-match/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual), slightly outdated), [WD Magnus Manske talk](https://www.wikidata.org/wiki/User_talk:Magnus_Manske)
-  - [Katalog STW Geos](http://tools.wmflabs.org/mix-n-match/#/catalog/507)
-- [QuickStatements2](https://tools.wmflabs.org/quickstatements/), ([How-To](http://tools.wmflabs.org/wikidata-todo/quick_statements.php#howto) - describes QS1)
-  - [Help](https://www.wikidata.org/wiki/Help:QuickStatements)
+- [Mix'n'match](http://tools.wmflabs.org/mix-n-match/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual)), [WD Magnus Manske talk](https://www.wikidata.org/wiki/User_talk:Magnus_Manske)
+- [QuickStatements2](https://tools.wmflabs.org/quickstatements/) ([Help](https://www.wikidata.org/wiki/Help:QuickStatements))
 - [OpenRefine](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine)
   - [Demo at WikidataCon 2017](https://www.youtube.com/watch?v=kIpPZyZp1kI)
   - [Further links](https://tools.wmflabs.org/openrefine-wikidata/)
@@ -34,9 +32,8 @@ see [below](#sparql-queries)
 
 
 ## List generation
-- [PetScan](https://petscan.wmflabs.org/) ([User manual](https://meta.wikimedia.org/wiki/PetScan/en)) _not yet tested - seems to be extremely powerful_
+- [PetScan](https://petscan.wmflabs.org/) ([User manual](https://meta.wikimedia.org/wiki/PetScan/en)) _not yet tested - seems to be quite powerful_
 - [Beacon Generator](https://tools.wmflabs.org/wikidata-todo/beacon.php)
-- [Global Account Information](https://en.wikipedia.org/w/index.php?title=Special%3ACentralAuth)
 
 # SPARQL Queries
 
@@ -48,6 +45,7 @@ see [below](#sparql-queries)
 - [ZBW queries on Wikidata (in SPARQL Lab)](https://github.com/zbw/sparql-queries/tree/master/wikidata)
 - [ZBW queries on STW - Wikidata mapping (in SPARQL Lab)](https://github.com/zbw/sparql-queries/tree/master/stw#stw-mapping-to-wikidata)
 - [Query examples](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples) (large colllection, by Wikidata)
+- [Request a query](https://www.wikidata.org/wiki/Wikidata:Request_a_query)
 
 ## Selected example queries from WD
 
@@ -61,7 +59,6 @@ see [below](#sparql-queries)
 - [RDF in Wikidata](https://www.wikidata.org/wiki/Wikidata:RDF)
   - [RDF dump format](https://www.mediawiki.org/wiki/Wikibase/Indexing/RDF_Dump_Format)
   - [Relation between properties in RDF and in Wikidata](https://www.wikidata.org/wiki/Wikidata:Relation_between_properties_in_RDF_and_in_Wikidata)
-- [Request a query](https://www.wikidata.org/wiki/Wikidata:Request_a_query)
 
 
 # Statistics/analytics/downloads
@@ -88,16 +85,19 @@ see [below](#sparql-queries)
 - [Wikidata Project Chat](https://www.wikidata.org/wiki/Wikidata:Project_chat)
 - [WikiProject Authoritiy Control](https://www.wikidata.org/wiki/Wikidata:WikiProject_Authority_control)
 - [WikiProject Economics](https://www.wikidata.org/wiki/Wikidata:WikiProject_Economics)
+- [WikiProject Companies](https://www.wikidata.org/wiki/Wikidata:WikiProject_Companies)
 - [Wikidata mailing list](https://lists.wikimedia.org/mailman/listinfo/wikidata)
 
 
 # Literature
 
+For my own publications re. Wikidata, see [User:Jneubert](https://www.wikidata.org/wiki/User:Jneubert)
+
 - Jakob Voß: [State of identifiers in Wikidata](https://zenodo.org/record/1037673) (Wikidatacon, Berlin 2017)
-- Joachim Neubert: [Wikidata as a linking hub for knowledge organization systems? Integrating an authority mapping into Wikidata and learning lessons for KOS mappings](http://ceur-ws.org/Vol-1937/paper2.pdf) (NKOS workshop @ TPDL, Thessaloniki 2017) ([presentation](https://at-web1.comp.glam.ac.uk/pages/research/hypermedia/nkos/nkos2017/content/neubert.pdf))
 - Jakob Voß et al.: [Normdaten in Wikidata](https://hshdb.github.io/normdaten-in-wikidata/) (2014)
 - Denny Vrandecic, Markus Krötzsch: [Wikidata: a free collaborative knowledgebase](http://dl.acm.org/citation.cfm?id=2629489) (Comm. ACM, 2014)
 - Joachim Neubert, Jakob Voß: [Wikidata as auhority linking hub](https://hackmd.io/p/S1YmXWC0e#/) (Presentation at ELAG, June 2017, Athens)
+- Julia Beck, Beat Estermann, Birk Weiberg: [Ingesting Production Databases of the Performing Arts](https://www.wikidata.org/wiki/Wikidata:WikiProject_Performing_arts/Reports/Ingesting_Production_Databases_of_the_Performing_Arts), 30.06.2018
 
 
 # Domain-specific applications working on Wikidata
@@ -111,4 +111,3 @@ see [below](#sparql-queries)
   - https://github.com/SuLab/wikidataintegrator
 - [Yale Digital Preservation](https://guides.library.yale.edu/WikidataDigitalPreservation)
 - [WikiProject Performing Arts](https://www.wikidata.org/wiki/Wikidata:WikiProject_Performing_arts)
-
