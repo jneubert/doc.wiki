@@ -11,7 +11,8 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 - [Wikidata as hub](https://tools.wmflabs.org/hub/)
 
 ## Querying
-see [below](#sparql-queries)
+- SPARQL see [below](#sparql-queries)
+- [Wikimedia REST API](https://wikimedia.org/api/rest_v1/)
 
 ## Lookup, Visualization
 
@@ -93,10 +94,12 @@ see [below](#sparql-queries)
 
 For my own publications re. Wikidata, see [User:Jneubert](https://www.wikidata.org/wiki/User:Jneubert)
 
-- Jakob Voß: [State of identifiers in Wikidata](https://zenodo.org/record/1037673) (Wikidatacon, Berlin 2017)
 - Jakob Voß et al.: [Normdaten in Wikidata](https://hshdb.github.io/normdaten-in-wikidata/) (2014)
 - Denny Vrandecic, Markus Krötzsch: [Wikidata: a free collaborative knowledgebase](http://dl.acm.org/citation.cfm?id=2629489) (Comm. ACM, 2014)
 - Joachim Neubert, Jakob Voß: [Wikidata as auhority linking hub](https://hackmd.io/p/S1YmXWC0e#/) (Presentation at ELAG, June 2017, Athens)
+- Jakob Voß: [State of identifiers in Wikidata](https://zenodo.org/record/1037673) (Wikidatacon, Berlin 2017)
+- Markus Krötzsch: [Ontological Modelling in Wikidata](https://iccl.inf.tu-dresden.de/w/images/e/ed/Ontology_modelling_Wikidata_Markus_Kroetzsch_WOP2018.pdf) (Workshop on Ontology Design and Patterns 2018 at ISWC 2018)
+
 - Julia Beck, Beat Estermann, Birk Weiberg: [Ingesting Production Databases of the Performing Arts](https://www.wikidata.org/wiki/Wikidata:WikiProject_Performing_arts/Reports/Ingesting_Production_Databases_of_the_Performing_Arts), 30.06.2018
 
 

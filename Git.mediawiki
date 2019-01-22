@@ -10,20 +10,13 @@ remote:
 
   git push origin --delete issue_xyz
 
-==Installation==
+===Installation gitweb===
 
-===Git (auf Clients und Repository-Server)===
-
-* Git ist kein Paket in den Redhat-Repositories:
-  yum --enablerepo rpmforge install git
-
-===Gitweb (auf Repository-Server)===
-* Git ist kein Paket in den Redhat-Repositories:
-  yum --enablerepo rpmforge install gitweb
+Offenbar nicht im CentOS 7.x Paket für git enthalten, daher git-git19 installiert. Gitweb aus dem rpm verlinkt (/var/www/git) und [https://stackoverflow.com/questions/31532625/xml-parsing-error-when-trying-to-configure-gitweb-after-installing-bugzilla-perl angepasst], ohne ansonsten git19 zu aktivieren.
 
 ==zentrales Git Projekt Repository auf ite-git==
 
-ite-git ist physisch identisch mit ite-srv1
+ite-git ist physisch identisch mit ite-srv24
 
 Schreibzugriff erfolgt stets über ssh mit individuellem User
 
