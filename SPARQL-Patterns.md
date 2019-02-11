@@ -20,6 +20,7 @@ curl --silent -X POST \
 * `application/sparql-results+json` (default)
 * `text/turtle`
 * `application/ld+json`
+* `application/n-triples`
 * `text/csv; charset=utf-8`
 * `text/tab-separated-values; charset=utf-8`
 
