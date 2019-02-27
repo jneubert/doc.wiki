@@ -1,5 +1,12 @@
 see also [Wikidata Links](Wikidata-Links)
 
+# Search item by external ID
+
+- interactively in search box: `haswbstatement:P227=118578537`
+- https://tools.wmflabs.org/wikidata-todo/resolver.php?quick=VIAF:12307054
+- https://tools.wmflabs.org/wikidata-todo/resolver.php?prop=P227&value=120434059
+- https://tools.wmflabs.org/hub/P227:118578537?site=wikidata
+
 # Load Mix'n'match
 
 Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly by a Jena [Fuseki](https://jena.apache.org/documentation/serving_data/) SPARQL endpoint.
@@ -34,8 +41,3 @@ Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly 
 - [Help:Merge](https://www.wikidata.org/wiki/Help:Merge)
 - [Help:Split an item](https://www.wikidata.org/wiki/Help:Split_an_item)
 - Copy: like Split (yet error prone)
-
-# Search item by external ID
-
-- interactively in search box: `haswbstatement:P227=118578537`
-- https://tools.wmflabs.org/hub/P227:118578537?site=wikidata
