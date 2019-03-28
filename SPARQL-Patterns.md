@@ -81,6 +81,25 @@ select (concat(str(round((?part/?total)*1000)/10), ' %') as ?percentage)
 ```
 
 
+## Labels with language fallbacks
+
+```sparql
+# get label for the wd item, if exists
+optional {
+  ?wd rdfs:label ?wdLabelDe .
+  filter(lang(?wdLabelDe) = 'de')
+}
+optional {
+  ?wd rdfs:label ?wdLabelEn .
+  filter(lang(?wdLabelEn) = 'en')
+}
+# one label
+bind(str(coalesce(?wdLabelEn, ?wdLabelDe, strafter(?wd, '/entity/'))) as ?wdLabel)
+# combinded de | en label
+bind(concat(if(bound(?wdLabelDe), str(?wdLabelDe), ''), ' | ', if(bound(?wdLabelEn), str(?wdLabelEn), '')) as ?wdLabel)
+```
+
+
 ## Casting
 
 Enables pretty-printing of stringified values while sorting by the computed integer value.

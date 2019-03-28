@@ -47,6 +47,7 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 - [ZBW queries on STW - Wikidata mapping (in SPARQL Lab)](https://github.com/zbw/sparql-queries/tree/master/stw#stw-mapping-to-wikidata)
 - [Query examples](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples) (large colllection, by Wikidata)
 - [Request a query](https://www.wikidata.org/wiki/Wikidata:Request_a_query)
+- [Query optimization](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/query_optimization)
 
 ## Selected example queries from WD
 
