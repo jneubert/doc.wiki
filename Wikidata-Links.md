@@ -13,6 +13,7 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 ## Querying
 - SPARQL see [below](#sparql-queries)
 - [Wikimedia REST API](https://wikimedia.org/api/rest_v1/)
+- [Wikimedia URL Shortener](https://meta.wikimedia.org/wiki/Special:UrlShortener) ([help](https://meta.wikimedia.org/wiki/Wikimedia_URL_Shortener))
 
 ## Lookup, Visualization
 
@@ -64,6 +65,8 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 
 
 # Statistics/analytics/downloads
+- [Wikidata Statistics hub](https://www.wikidata.org/wiki/Wikidata:Statistics)
+- [Wikidata Identifier Landscape](https://wmdeanalytics.wmflabs.org/WD_ExternalIdentifiersDashboard/)
 - [Growth of items/properties/lexemes](https://grafana.wikimedia.org/dashboard/db/wikidata-datamodel?refresh=30m&panelId=3&fullscreen&orgId=1&from=now-2y&to=now)
 - [Wikidata items/authors/edits](https://stats.wikimedia.org/wikispecial/EN/TablesWikipediaWIKIDATA.htm)
 - [Wikimedia statistics](https://stats.wikimedia.org/) (esp. [Wikidata](https://stats.wikimedia.org/v2/#/wikidata.org))
