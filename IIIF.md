@@ -11,6 +11,7 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
 ## Validator
 
 * https://iiif.io/api/presentation/validator/service/
+* https://iiif.io/api/image/validator/
 
 ## Viewer demo services
 
@@ -68,11 +69,18 @@ Real structure for IIIF (requires filesystem like ext3, ext4 which support large
         thumb.jpg
 ```
 
-Mapping virtual to real URL on `pm-opac` via `{collection-id}{folder-id}/{document-id}/{page-id}/.htaccess`
+`{collection-id}/{folder-id}/{document-id}/{page-id}/.htaccess` is used for mapping virtual to real URL on `pm-opac`.
+
 
 ### Examples
 
-Schluchseewerk AG [manifest.json](http://zbw.eu/beta/tmp/co/019784/manifest.json), [example info.json](http://zbw.eu/beta/tmp/co/019784/00001/0000/info.json), [example .htaccess](http://zbw.eu/beta/tmp/co/019784/00001/0000/htaccess.txt).
+Schluchseewerk AG
+[manifest.json](http://zbw.eu/beta/tmp/co/019784/manifest.json),
+[example info.json](http://zbw.eu/beta/tmp/co/019784/00001/0000/info.json),
+[example .htaccess](http://zbw.eu/beta/tmp/co/019784/00001/0000/example_htaccess.txt).
 
-View with [Mirador](http://mirador.britishart.yale.edu/?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json), [Universal Viewer](http://universalviewer.io/examples/#?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json), [Tify](http://tify.sub.uni-goettingen.de/demo.html?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json).
+View with
+[Mirador](http://mirador.britishart.yale.edu/?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json),
+[Universal Viewer](http://universalviewer.io/examples/#?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json),
+[Tify](http://tify.sub.uni-goettingen.de/demo.html?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json).
 
