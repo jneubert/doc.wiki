@@ -1,12 +1,63 @@
-== Validator ==
+## Infrastructure
+
+Viewers normally require setting CORS headers. Apache obviously needs an `.htaccess` file one level above the manifest.json.
+
+
+
+## Validator
 
 * https://iiif.io/api/presentation/validator/service/
 
-== Viewer demo services ==
+## Viewer demo services
 
-* [Mirador](http://projectmirador.org/demo/)
+* [Mirador instance](http://mirador.britishart.yale.edu/), Param manifest= supported; [Demo](http://projectmirador.org/demo/)
 * [Tify](http://tify.sub.uni-goettingen.de/demo.html?manifest=https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN857449303/manifest) Param manifest= can be adapted - only API v3 format supportet!
 
-== Example manifests ==
 
+## Example manifests
+
+* [static](https://iiif.manducus.net/manifests/exp/static.json)
+
+
+## PM20 directory structure (draft)
+
+On pm-opac:
+```
+{folder-hash}
+  {folder-id}
+    {document-hash}
+      {document-id}
+        PIC
+          {image-file}
+```
+
+Virtual structure for IIIF:
+{folder-hash}
+  {folder-id}
+    {document-hash}
+      {document-id}
+        {image-id}
+          full
+            {size}
+              0
+                default.jpg
+
+Real structure for IIIF:
+```
+{folder-hash}
+  {folder-id}
+    {document-hash}
+      {document-id}
+        {image-id}
+          .htaccess
+          info.json
+          thumb.jpg
+```
+
+Mapping via `.htaccess`:
+
+```
+Rewrite 
+
+```
 
