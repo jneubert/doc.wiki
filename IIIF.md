@@ -63,14 +63,17 @@ Real structure for IIIF:
 ```
 {folder-hash}
   {folder-id}
-    manifest.json
-    {document-hash}
-      {document-id}
-        manifest.json
-        {image-id}
-          .htaccess
-          info.json
-          thumb.jpg
+    .htaccess
+    manifest.de.json
+    manifest.en.json
+    {document-id}
+      .htaccess
+      manifest.de.json
+      manifest.en.json
+      {image-id}
+        .htaccess
+        info.json
+        thumb.jpg
 ```
 
 Mapping via `.htaccess`:
