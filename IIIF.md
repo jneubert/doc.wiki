@@ -32,6 +32,7 @@ On pm-opac:
 ```
 
 Virtual structure for IIIF:
+```
 {folder-hash}
   {folder-id}
     {document-hash}
@@ -41,6 +42,7 @@ Virtual structure for IIIF:
             {size}
               0
                 default.jpg
+```
 
 Real structure for IIIF:
 ```
