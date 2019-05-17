@@ -46,6 +46,19 @@ Virtual structure for IIIF:
                 default.jpg
 ```
 
+Lean virtual structure for IIIF:
+```
+{folder-id}
+  manifest.json
+  {document-id}
+    manifest.json
+    {image-id}
+      full
+        {size}
+          0
+            default.jpg
+```
+
 Real structure for IIIF:
 ```
 {folder-hash}
