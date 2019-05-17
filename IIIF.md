@@ -64,19 +64,18 @@ Real structure for IIIF:
 {folder-hash}
   {folder-id}
     .htaccess
-    manifest.de.json
-    manifest.en.json
+    manifest.intern.json
+    manifest.public.json
     {document-id}
       .htaccess
-      manifest.de.json
-      manifest.en.json
+      manifest.json
       {image-id}
         .htaccess
         info.json
         thumb.jpg
 ```
 
-Mapping via `.htaccess`:
+Mapping via `{folder-id}/{document-id}/{image-id}/.htaccess`:
 
 ```
 Rewrite 
