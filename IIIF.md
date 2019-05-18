@@ -15,7 +15,7 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
 
 ## Viewer demo services
 
-* [Mirador instance](http://mirador.britishart.yale.edu/), Param manifest= supported; [Demo](http://projectmirador.org/demo/)
+* [Mirador instance](http://mirador.britishart.yale.edu/) Param manifest= supported; [Demo](http://projectmirador.org/demo/)
 * [Tify](http://tify.sub.uni-goettingen.de/demo.html?manifest=https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN857449303/manifest) Param manifest= can be adapted - only API v3 format supported!
 * [Universal Viewer](http://universalviewer.io/examples/#) Param ?manifest= supported 
 
@@ -45,7 +45,7 @@ Virtual structure for IIIF:
   {folder-id}
     manifest.json
     {document-id}
-      manifest.json
+      manifest.json     # todo
       {page-id}
         full
           {size}
@@ -53,16 +53,16 @@ Virtual structure for IIIF:
               default.jpg
 ```
 
-Real structure for IIIF (requires filesystem like ext3, ext4 which support large directories)
+Real structure for IIIF (requires filesystem like ext3/ext4 with support large directories)
 ```
 {collection-id}
   {folder-id}
     .htaccess
-    manifest.intern.json
-    manifest.public.json
+    manifest.intern.json    # todo
+    manifest.public.json    # todo
     {document-id}
       .htaccess
-      manifest.json
+      manifest.json         # todo
       {page-id}
         .htaccess
         info.json
