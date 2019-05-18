@@ -1,6 +1,6 @@
 ## Infrastructure
 
-Viewers normally require setting CORS headers. Apache obviously needs an `.htaccess` file at least one level above the manifest.json.
+Browsers/Viewers normally require having CORS headers set. Apache obviously needs an `.htaccess` file at least one level above the manifest.json.
 ```
 Header add Access-Control-Allow-Origin "*"
 Header add Access-Control-Allow-Headers "origin, x-requested-with, content-type"
@@ -45,7 +45,7 @@ Virtual structure for IIIF:
   {folder-id}
     manifest.json
     {document-id}
-      manifest.json     # todo
+      manifest.json         # todo
       {page-id}
         full
           {size}
