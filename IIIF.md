@@ -1,3 +1,5 @@
+IIIF with Apache and generated static files.
+
 ## Infrastructure
 
 Browsers/Viewers normally require having CORS headers set. Apache obviously needs an `.htaccess` file at least one level above the manifest.json.
@@ -19,12 +21,15 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
 * [Tify](http://tify.sub.uni-goettingen.de/demo.html?manifest=https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN857449303/manifest) Param manifest= can be adapted - only API v3 format supported!
 * [Universal Viewer](http://universalviewer.io/examples/#) Param ?manifest= supported 
 
+
 ## Example manifests
 
 * [static](https://iiif.manducus.net/manifests/exp/static.json)
 
 
 ## PM20
+
+PM20 has jpg images in three different resolutions on an [external server](http://webopac.hwwa.de/pressemappe20), furtheron called `pm-opac`.
 
 ### Directory structure (draft)
 
