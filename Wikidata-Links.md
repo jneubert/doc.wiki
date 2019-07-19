@@ -5,6 +5,7 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 # Tools
 
 ## Browsing
+- [Property Explorer](https://tools.wmflabs.org/prop-explorer/)
 - [SQID](https://tools.wmflabs.org/sqid/#/) nice display, extremely useful for properties and classes
   - Display language depends on browser preference; switch by adding `&lang=en` (etc.) to the URL
 - [List of KOS concordances](http://coli-conc.gbv.de/concordances/wikidata/) (coli-conc project, selection based on [BARTOC](https://bartoc.org/))
