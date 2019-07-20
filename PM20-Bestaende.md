@@ -15,10 +15,10 @@ H|_Warenarchiv - dito?_||||
 H|Personarchiv digitalisiert | Dossiers zu Personen des öffentlichen Lebens | 1908 (z.T. früher) - ca. 1949 | | aufbereitete Dossiers (WWW)
 H|Personarchiv digitalisiert+gesperrt| Dossiers zu Personen des öffentlichen Lebens | 1908 (z.T. früher) - 2005 | | geperrte Artikel in aufbereiteten Dossiers (nur in Räumen der ZBW)
 H|Personarchiv Papierbestand | Dossiers zu Personen des öffentlichen Lebens | ca. 1949 - 2005 | | Papier-Dossiers mit erstem Artikel nach 1949 (eingelagerter Bestand, nicht zugänglich)
-K|Länderarchiv WiA | zu eruieren | zu eruieren | | digitalisierte Rollfilme (nur in Räumen der ZBW)
+K|Sacharchiv WiA | Dossiers zum Wirtschaftsgeschehen international | 2014 - ca. 1949 | | digitalisierte Rollfilme (nur in Räumen der ZBW)
 
 
 P = Provenienz
-* H = Hamburgisches Welt-Wirtschafts-Archiv
-* K = Wirtschaftsarchiv Kiel
+* H = Hamburgisches Welt-Wirtschafts-Archiv (HWWA)
+* K = Wirtschaftsarchiv Kiel (Institut für Weltwirtschaft)
 
