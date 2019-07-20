@@ -25,7 +25,7 @@ k2/sa|Sacharchiv WiA | Dossiers zum Wirtschaftsgeschehen international | ca. 194
 # Legende krz (Provenienz/typ)
 
 * h = Hamburgisches Welt-Wirtschafts-Archiv (HWWA)
-* h = Wirtschaftsarchiv Kiel (Institut für Weltwirtschaft)
+* k = Wirtschaftsarchiv Kiel (Institut für Weltwirtschaft)
 * sh = Sach
 * co = Firmen/Institutionen
 * wa = Waren
