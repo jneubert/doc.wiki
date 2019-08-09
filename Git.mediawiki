@@ -114,6 +114,10 @@ SeeAlso:
 SeeAlso:
 * [http://schacon.github.com/git/gitcvs-migration.html Setting Up a Shared Repository] (gitcvs-migration)
 
+===Merge von zwei Repositories===
+
+[Merging Two Git Repositories Into One Repository Without Losing File History](https://saintgimp.org/2013/01/22/merging-two-git-repositories-into-one-repository-without-losing-file-history/)
+
 ===Anmerkungen zu shared-Repositories===
 
 Der [http://schacon.github.com/git/gitcvs-migration.html gitcvs-migration Guide] merkt an, dass es andere Workflows neben dem Workflow gibt, bei dem alle in ''ein'' zentrales Repository pushen. 
