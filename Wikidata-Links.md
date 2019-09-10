@@ -41,7 +41,8 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 # SPARQL Queries
 
 ## Endpoints
-- [Live SPARQL endpoint](http://query.wikidata.org)
+- [Live SPARQL endpoint (WDQS)](http://query.wikidata.org)
+  - [Help on WDQS result views specfics](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/Wikidata_Query_Help/Result_Views)
 - [Fuseki endpoint, with text search](http://zbw.eu/beta/sparql-lab/?endpoint=http://172.16.10.102:3030/wikidata/query&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/wikidata/search_person_by_gnd_names.rq) (loaded with Wikidata "truthy" RDF dump, as of 2017-07-12). _Only available within ZBW - sorry!_
 
 ## Query collections
