@@ -119,5 +119,8 @@ For my own publications re. Wikidata, see [User:Jneubert](https://www.wikidata.o
   - http://wikigenomes.org/
   - https://academic.oup.com/database/article/doi/10.1093/database/bax025/3084697 
   - https://github.com/SuLab/wikidataintegrator
+- [Wikidata as a knowledge graph for the life sciences](https://elifesciences.org/articles/52614) eLife 17-03-2020, A. Waagmeester et al. (incl. review process)
 - [Yale Digital Preservation](https://guides.library.yale.edu/WikidataDigitalPreservation)
 - [WikiProject Performing Arts](https://www.wikidata.org/wiki/Wikidata:WikiProject_Performing_arts)
+- [Using Wikidata to build an authority list of Holocaust-era ghettos (EHRI)](https://blog.ehri-project.eu/2018/02/12/using-wikidata/)
+
