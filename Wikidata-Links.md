@@ -38,6 +38,9 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 - [PetScan](https://petscan.wmflabs.org/) ([User manual](https://meta.wikimedia.org/wiki/PetScan/en)) _not yet tested - seems to be quite powerful_
 - [Beacon Generator](https://tools.wmflabs.org/wikidata-todo/beacon.php)
 
+## Batch download of subsets
+- [wdump - tool to create custom RDF dumps](https://tools.wmflabs.org/wdumps/)
+
 # SPARQL Queries
 
 ## Endpoints
