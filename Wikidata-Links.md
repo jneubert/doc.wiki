@@ -5,11 +5,11 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 # Tools
 
 ## Browsing
-- [Property Explorer](https://tools.wmflabs.org/prop-explorer/)
-- [SQID](https://tools.wmflabs.org/sqid/#/) nice display, extremely useful for properties and classes
+- [Property Explorer](https://prop-explorer.toolforge.org/)
+- [SQID](https://sqid.toolforge.org/#/) nice display, extremely useful for properties and classes
   - Display language depends on browser preference; switch by adding `&lang=en` (etc.) to the URL
 - [List of KOS concordances](http://coli-conc.gbv.de/concordances/wikidata/) (coli-conc project, selection based on [BARTOC](https://bartoc.org/))
-- [Wikidata as hub](https://tools.wmflabs.org/hub/)
+- [Wikidata as hub](https://hub.toolforge.org/)
 
 ## Querying
 - SPARQL see [below](#sparql-queries)
@@ -18,28 +18,28 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 
 ## Lookup, Visualization
 
-- [Lookup by external identifier](https://tools.wmflabs.org/wikidata-todo/resolver.php)
-  - https://tools.wmflabs.org/wikidata-todo/resolver.php?quick=VIAF:12307054
-  - https://tools.wmflabs.org/wikidata-todo/resolver.php?prop=P227&value=120434059 
+- [Lookup by external identifier](https://wikidata-todo.toolforge.org/resolver.php)
+  - https://wikidata-todo.toolforge.org/resolver.php?quick=VIAF:12307054
+  - https://wikidata-todo.toolforge.org/resolver.php?prop=P227&value=120434059 
   - add "&project=sqid" for alternate display
 - [Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/?property=P279&item=Q17152639&mode=both)
 
 ## (Batch) editing, reconciliation
-- [Mix'n'match](http://tools.wmflabs.org/mix-n-match/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual)), [WD Magnus Manske talk](https://www.wikidata.org/wiki/User_talk:Magnus_Manske)
-- [QuickStatements2](https://tools.wmflabs.org/quickstatements/) ([Help](https://www.wikidata.org/wiki/Help:QuickStatements))
+- [Mix'n'match](https://mix-n-match.toolforge.org/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual)), [WD Magnus Manske talk](https://www.wikidata.org/wiki/User_talk:Magnus_Manske)
+- [QuickStatements2](https://quickstatements.toolforge.org/) ([Help](https://www.wikidata.org/wiki/Help:QuickStatements))
 - [OpenRefine](https://www.wikidata.org/wiki/Wikidata:Tools/OpenRefine)
   - [Demo at WikidataCon 2017](https://www.youtube.com/watch?v=kIpPZyZp1kI)
-  - [Further links](https://tools.wmflabs.org/openrefine-wikidata/)
+  - [Further links](https://openrefine-wikidata.toolforge.org/)
 - [Google sheets Wikidata integration](https://meta.wikimedia.org/wiki/Wikipedia_Tools_for_Google_Spreadsheets)
   - [Blog](https://blogs.bodleian.ox.ac.uk/digital/2017/10/12/reconciling-database-identifiers-with-wikidata/) (incl. other tools), [Blog](https://blogs.bodleian.ox.ac.uk/digital/2018/02/12/a-reconciliation-recipe-for-wikidata/)
 
 
 ## List generation
 - [PetScan](https://petscan.wmflabs.org/) ([User manual](https://meta.wikimedia.org/wiki/PetScan/en)) _not yet tested - seems to be quite powerful_
-- [Beacon Generator](https://tools.wmflabs.org/wikidata-todo/beacon.php)
+- [Beacon Generator](https://wikidata-todo.toolforge.org/beacon.php)
 
 ## Batch download of subsets
-- [wdump - tool to create custom RDF dumps](https://tools.wmflabs.org/wdumps/)
+- [wdump - tool to create custom RDF dumps](https://wdumps.toolforge.org/)
 
 # SPARQL Queries
 
@@ -78,8 +78,8 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 - [Wikimedia analytics](https://analytics.wikimedia.org/)
 - [Wikimedia downloads](https://dumps.wikimedia.org/)
 - [Percentage of articles making use of data from Wikidata](https://wdcm.wmflabs.org/WD_percentUsageDashboard/)
-- [Wikidata SPARQL Recent Changes](https://tools.wmflabs.org/wikidata-todo/sparql_rc.php)
-- [WD edit stats](https://tools.wmflabs.org/wikidata-todo/wd_edit_stats.php)
+- [Wikidata SPARQL Recent Changes](https://wikidata-todo.toolforge.org/sparql_rc.php)
+- [WD edit stats](https://wikidata-todo.toolforge.org/wd_edit_stats.php)
 - [WD Concepts Monitor](https://www.wikidata.org/wiki/Wikidata:Wikidata_Concepts_Monitor/WDCM_Journal)
 - [Wikiscan](http://wikidata.wikiscan.org/) (global usage visualizations)
 - [Quarry - Wikidata/Wikipedia statistics in SQL](https://quarry.wmflabs.org/) (w/o timeouts)
@@ -115,9 +115,9 @@ For my own publications re. Wikidata, see [User:Jneubert](https://www.wikidata.o
 
 # Domain-specific applications working on Wikidata
 
-- [Scholia](https://tools.wmflabs.org/scholia)
+- [Scholia](https://scholia.toolforge.org)
   - [An overview of Scholia](http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/7003/pdf/imm7003.pdf)
-  - [Bibliography of newspaper Articles by Kim Wall](https://tools.wmflabs.org/scholia/q-to-bibliography-templates?q=Q36519983) (in Danish Wikipedia)
+  - [Bibliography of newspaper Articles by Kim Wall](https://scholia.toolforge.org/q-to-bibliography-templates?q=Q36519983) (in Danish Wikipedia)
 - GeneWiki / WikiGenomes
   - http://wikigenomes.org/
   - https://academic.oup.com/database/article/doi/10.1093/database/bax025/3084697 
