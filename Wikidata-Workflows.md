@@ -3,9 +3,9 @@ see also [Wikidata Links](Wikidata-Links)
 # Search item by external ID
 
 - interactively in search box: `haswbstatement:P227=118578537`
-- https://tools.wmflabs.org/wikidata-todo/resolver.php?quick=VIAF:12307054
-- https://tools.wmflabs.org/wikidata-todo/resolver.php?prop=P227&value=120434059
-- https://tools.wmflabs.org/hub/P227:118578537?site=wikidata
+- https://wikidata-todo.toolforge.org/resolver.php?quick=VIAF:12307054
+- https://wikidata-todo.toolforge.org/resolver.php?prop=P227&value=120434059
+- https://hub.toolforge.org/P227:118578537?site=wikidata
 
 # Load Mix'n'match
 
@@ -18,8 +18,8 @@ Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly 
   - *Result Control* 'First row is column names' deactivated
   - *Result Separator* 'Tab'
 - *Convert CSV to Delimited*
-- Open [Mix'n'match](https://tools.wmflabs.org/mix-n-match/) and log into WiDaR
-- Copy&paste result into https://tools.wmflabs.org/mix-n-match/import.php
+- Open [Mix'n'match](https://mix-n-match.toolforge.org/) and log into WiDaR
+- Copy&paste result into https://mix-n-match.toolforge.org/import.php
 
 ## command line
 - Execute local query file
@@ -33,8 +33,8 @@ Input created through a [YASR](http://yasr.yasgui.org) web frontend or directly 
      | sed 's/^"//' | sed 's/"$//' | sed 's/"\t"/\t/g' \  # remove enclosing quotes
      > stw_w_en_mnm.tsv  # output file
 ```
-- Open [Mix'n'match](https://tools.wmflabs.org/mix-n-match/) and log into WiDaR
-- Upload in https://tools.wmflabs.org/mix-n-match/import.php
+- Open [Mix'n'match](https://mix-n-match.toolforge.org/) and log into WiDaR
+- Upload in https://mix-n-match.toolforge.org/import.php
 
 # Move, merge and split items
 
