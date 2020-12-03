@@ -89,3 +89,9 @@ View with
 [Universal Viewer](http://universalviewer.io/examples/#?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json),
 [Tify](http://tify.sub.uni-goettingen.de/demo.html?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json).
 
+
+## Weblinks
+
+* [IIIF Cookbook](https://iiif.io/api/cookbook/)
+* [SimpleAnnotationServer](https://github.com/glenrobson/SimpleAnnotationServer)
+
