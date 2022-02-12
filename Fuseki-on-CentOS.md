@@ -1,5 +1,12 @@
 # Fuseki Workflows
 
+## Installing Fuseki 4.x on CentOS 7.x
+
+### Upgrade Java
+
+    sudo yum install java-11-openjdk java-11-openjdk-devel
+    sudo alternatives --config java
+
 ## Installing Fuseki 3.x on CentOS 7.x
 
 Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few additions
