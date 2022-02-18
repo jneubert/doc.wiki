@@ -2,22 +2,12 @@
 
 ## Installing Fuseki 4.x on CentOS 7.x
 
+Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few additions
+
 ### Upgrade Java
 
     sudo yum install java-11-openjdk java-11-openjdk-devel
     sudo alternatives --config java
-
-## Custom logging
-
-Leave `/opt/fuseki/log4j2.properties` untouched, and modify a copy of it in `/etc/fuseki`.
-
-Add a line to `/etc/systemd/system/fuseki.service`:
-
-    Environment=LOGGING=-Dlog4j.configurationFile=/etc/fuseki/log4j2.properties
-
-## Installing Fuseki 3.x on CentOS 7.x
-
-Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few additions
 
 ### Create directories
 
@@ -33,6 +23,14 @@ Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few a
 - Stop service (if running)
 - Replace `/opt/fuseki` symlink
 - Start fuseki `sudo /opt/fuseki/fuseki start`
+
+## Custom logging
+
+Leave `/opt/fuseki/log4j2.properties` untouched, and modify a copy of it in `/etc/fuseki`.
+
+Add a line to `/etc/systemd/system/fuseki.service`:
+
+    Environment=LOGGING=-Dlog4j.configurationFile=/etc/fuseki/log4j2.properties
 
 ## Migrating datasets from Fuseki 2.x to 3.x
 
