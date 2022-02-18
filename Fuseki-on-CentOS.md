@@ -1,4 +1,4 @@
-# Fuseki Workflows
+[Fuseki](https://jena.apache.org/documentation/fuseki2/) Workflows
 
 ## Installing Fuseki 4.x on CentOS 7.x
 
