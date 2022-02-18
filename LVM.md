@@ -8,34 +8,34 @@ s.a. <http://zbwintern/wiki/pages/viewpage.action?pageId=12790497>
 
 Create Partition (rather than using an unpartitioned disk):
 
-  sudo fdisk /dev/sdX
+    sudo fdisk /dev/sdX
 
 Create PV
 
-  sudo pvcreate /dev/sdXn
+    sudo pvcreate /dev/sdXn
 
 
 ### Create a new volume group (if necessary)
 
 Adds a physical volume to the VG
 
-  sudo lvcreate vgdata /dev/sdXn
+    sudo lvcreate vgdata /dev/sdXn
 
 ### Create a logical volume
 
-  lvcreate -n data -l100%FREE vgdata
+    lvcreate -n data -l100%FREE vgdata
 
 ### Format and mount new volume
 
-  sudo mkfs.xfs /dev/mapper/vgdata-data
-  sudo mount /zbw
+    sudo mkfs.xfs /dev/mapper/vgdata-data
+    sudo mount /zbw
 
 ### Verify:
 
-  pvs
-  vgs
-  lvs
-  df -h
+    pvs
+    vgs
+    lvs
+    df -h
 
 ## Add LV on existing VG
 
