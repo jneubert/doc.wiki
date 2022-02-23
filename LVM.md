@@ -35,9 +35,9 @@ Define in `/etc/fstab` (via `/dev/mapper`), and
 
 ### Verify:
 
-    pvs
-    vgs
-    lvs
+    sudo pvs
+    sudo vgs
+    sudo lvs
     df -h
 
 ## Add LV on existing VG
