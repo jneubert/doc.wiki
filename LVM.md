@@ -19,15 +19,18 @@ Create PV
 
 Adds a physical volume to the VG
 
-    sudo lvcreate vgdata /dev/sdXn
+    sudo vgcreate vgdata /dev/sdXn
 
 ### Create a logical volume
 
-    lvcreate -n data -l100%FREE vgdata
+    sudo lvcreate -n data -l100%FREE vgdata
 
 ### Format and mount new volume
 
     sudo mkfs.xfs /dev/mapper/vgdata-data
+
+Define in `/etc/fstab` (via `/dev/mapper`), and
+
     sudo mount /zbw
 
 ### Verify:
