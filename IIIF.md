@@ -17,9 +17,9 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
 
 ## Viewer demo services
 
-* [Mirador instance](http://mirador.britishart.yale.edu/) Param manifest= supported; [Demo](http://projectmirador.org/demo/)
-* [Tify](http://tify.sub.uni-goettingen.de/demo.html?manifest=https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN857449303/manifest) Param manifest= can be adapted - only API v3 format supported!
-* [Universal Viewer](http://universalviewer.io/examples/#) Param ?manifest= supported 
+* [Mirador instance](https://mirador.britishart.yale.edu/) Param manifest= supported; [Demo](https://projectmirador.org/demo/)
+* [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN857449303/manifest) Param manifest= can be adapted - only API v3 format supported!
+* [Universal Viewer](https://universalviewer.io/examples/#) Param ?manifest= supported 
 
 
 ## Example manifests
@@ -80,18 +80,19 @@ Real structure for IIIF (requires filesystem like ext3/ext4 with support large d
 ### Examples
 
 Schluchseewerk AG
-[manifest.json](http://zbw.eu/beta/tmp/co/019784/manifest.json),
-[example info.json](http://zbw.eu/beta/tmp/co/019784/00001/0000/info.json),
-[example .htaccess](http://zbw.eu/beta/tmp/co/019784/00001/0000/example_htaccess.txt).
+[manifest.json](https://zbw.eu/beta/tmp/co/019784/manifest.json),
+[example info.json](https://zbw.eu/beta/tmp/co/019784/00001/0000/info.json),
+[example .htaccess](https://zbw.eu/beta/tmp/co/019784/00001/0000/example_htaccess.txt).
 
 View with
-[Mirador](http://mirador.britishart.yale.edu/?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json),
-[Universal Viewer](http://universalviewer.io/examples/#?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json),
-[Tify](http://tify.sub.uni-goettingen.de/demo.html?manifest=http://zbw.eu/beta/tmp/co/019784/manifest.json).
+[Mirador](https://mirador.britishart.yale.edu/?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
+[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
+[Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json).
 
 
 ## Weblinks
 
 * [IIIF Cookbook](https://iiif.io/api/cookbook/)
 * [SimpleAnnotationServer](https://github.com/glenrobson/SimpleAnnotationServer)
+* [IIIF Newspapers](https://dev.llgc.org.uk/wiki/index.php?title=IIIF_Newspapers) (National library of Wales)
 
