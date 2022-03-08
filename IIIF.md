@@ -85,7 +85,7 @@ Schluchseewerk AG
 [example .htaccess](https://zbw.eu/beta/tmp/co/019784/00001/0000/example_htaccess.txt).
 
 View with
-[Mirador](https://mirador.britishart.yale.edu/?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
+[Mirador](http://mirador.britishart.yale.edu/?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
 [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json).
 
