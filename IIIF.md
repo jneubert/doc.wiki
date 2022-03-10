@@ -88,6 +88,10 @@ iiif
 [manifest.json](https://pm20.zbw.eu/iiif/folder/co/019784/public.manifest.json),
 [example info.json](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/info.json),
 [example .htaccess](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/example_htaccess.txt).
+View with
+[Mirador](http://mirador.britishart.yale.edu/?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
+[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
+[Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json).
 
 
 ## Implementation in 2.x
