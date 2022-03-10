@@ -89,19 +89,19 @@ iiif
 [example info.json](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/info.json),
 [example .htaccess](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/example_htaccess.txt).
 View with
-[Mirador](https://iiif.gdmrdigital.com/mirador/?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
+[Mirador](https://mirador.toolforge.org/?manifest=?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
 [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json).
 * Ernst Abbe
 [manifest.json](https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
 View with
-[Mirador](https://iiif.gdmrdigital.com/mirador/?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json),
+[Mirador](https://mirador.toolforge.org/?manifest=?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json),
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json),
 [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
 * Irak : Bagdadbahn
 [manifest.json](https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
 View with
-[Mirador](https://iiif.gdmrdigital.com/mirador/?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json),
+[Mirador](https://mirador.toolforge.org/?manifest=?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json),
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json),
 [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
 
@@ -116,7 +116,7 @@ Schluchseewerk AG
 [example .htaccess](https://zbw.eu/beta/tmp/co/019784/00001/0000/example_htaccess.txt).
 
 View with
-[Mirador](https://iiif.gdmrdigital.com/mirador/?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
+[Mirador](https://mirador.toolforge.org/?manifest=?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
 [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json).
 
