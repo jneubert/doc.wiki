@@ -37,7 +37,7 @@ On `pm-opac`:
 ```
 {some-root}
   {folder-hash}
-    {folder-id}
+    {folder-nk}
       {document-hash}
         {document-id}
           PIC
@@ -46,8 +46,8 @@ On `pm-opac`:
 
 Virtual structure for IIIF:
 ```
-{collection-id}
-  {folder-id}
+{collection}
+  {folder-nk}
     manifest.json
     {document-id}
       manifest.json         # todo
@@ -58,24 +58,39 @@ Virtual structure for IIIF:
               default.jpg
 ```
 
-Real structure for IIIF (requires filesystem like ext3/ext4 with support large directories)
+Real structure for IIIF (limit 65,000 sub-dirs for ext4 - 'institution' row count 62,255, under /folder/ max 12,000)
 ```
-{collection-id}
-  {folder-id}
-    .htaccess
-    manifest.intern.json    # todo
-    manifest.public.json    # todo
-    {document-id}
-      .htaccess
-      manifest.json         # todo
-      {page-id}
-        .htaccess
-        info.json
-        thumb.jpg
+iiif
+  folder
+    {collection}
+        {folder-hash}
+          {folder-nk}
+            .htaccess
+            manifest.intern.json    # todo
+            manifest.public.json    # todo
+            {document-id}
+              .htaccess
+              manifest.json         # todo
+              {page-id}
+                .htaccess
+                info.json
+                thumb.jpg
 ```
 
-`{collection-id}/{folder-id}/{document-id}/{page-id}/.htaccess` is used for mapping virtual to real URL on `pm-opac`.
 
+`{collection}/{folder-nk}/{document-id}/{page-id}/.htaccess` is used for mapping virtual to real URL on `pm-opac`.
+
+## Implementation
+
+### Examples
+
+* Schluchseewerk AG
+[manifest.json](https://pm20.zbw.eu/iiif/folder/co/019784/public.manifest.json),
+[example info.json](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/info.json),
+[example .htaccess](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/example_htaccess.txt).
+
+
+## Implementation in 2.x
 
 ### Examples
 
