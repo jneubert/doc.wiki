@@ -67,18 +67,18 @@ the real file names is done by .htaccess files.
 [example info.json](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/info.json),
 [example .htaccess](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/example_htaccess.txt).
 View with
-[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually),
-[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json).
+[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
+[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually).
 * Ernst Abbe
 [manifest.json](https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
 View with
-[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually),
-[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
+[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json),
+[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually).
 * Irak : Bagdadbahn
 [manifest.json](https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
 View with
-[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually),
-[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
+[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json),
+[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually).
 
 
 ### Implementation in 2.x
