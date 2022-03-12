@@ -29,19 +29,19 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
 
 ## PM20
 
-PM20 has jpg images in three different resolutions on an [external server](http://webopac.hwwa.de/pressemappe20), furtheron called `pm-opac`.
+PM20 has jpg images in three different resolutions on an [external server](http://webopac.hwwa.de/pressemappe20), furtheron called `pm-opac`. Obsoleted by pm20.zbw.eu in 2022-01.
 
 ### Directory structure (draft)
 
-On `pm-opac`:
+Copied from `pm-opac`:
 ```
-{some-root}
+{collection}
   {folder-hash}
     {folder-nk}
       {document-hash}
         {document-id}
           PIC
-            {image-file}
+            {image-file}    # _[ABC].jpg
 ```
 
 Virtual structure for IIIF:
@@ -53,7 +53,7 @@ Virtual structure for IIIF:
       manifest.json
       {page-id}
         full
-          {size}
+          {size}            # defaults to "max"
             0
               default.jpg
 ```
@@ -124,10 +124,10 @@ View with
 * [SimpleAnnotationServer](https://github.com/glenrobson/SimpleAnnotationServer)
 * [IIIF Newspapers](https://dev.llgc.org.uk/wiki/index.php?title=IIIF_Newspapers) (National library of Wales)
 * static
-** [IIIF without an image server? No problem! (Simeon Warner, 2017)](https://www.slideshare.net/simeonwarner/iiif-without-an-image-server)
-*** [Mandelbrot demo](https://zimeon.github.io/iiif-static-mandlebrot/)
-** [Generating static tiles](https://training.iiif.io/iiif-online-workshop/day-two/image-servers/static-tiles.html)
-** [Scaling IIIF Image Tiling in the Cloud (Virginia Tech, 2020)](https://journal.code4lib.org/articles/14933)
-** [Image API 3.0: escribe implementation with static web resources](https://iiif.io/api/image/3.0/change-log/#310-describe-implementation-with-static-web-resources)
+  * [IIIF without an image server? No problem! (Simeon Warner, 2017)](https://www.slideshare.net/simeonwarner/iiif-without-an-image-server)
+    * [Mandelbrot demo](https://zimeon.github.io/iiif-static-mandlebrot/)
+  * [Generating static tiles](https://training.iiif.io/iiif-online-workshop/day-two/image-servers/static-tiles.html)
+  * [Scaling IIIF Image Tiling in the Cloud (Virginia Tech, 2020)](https://journal.code4lib.org/articles/14933)
+  * [Image API 3.0: escribe implementation with static web resources](https://iiif.io/api/image/3.0/change-log/#310-describe-implementation-with-static-web-resources)
 
 
