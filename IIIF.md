@@ -15,7 +15,7 @@ Copied from `pm-opac`:
       {document-hash}
         {document-id}
           PIC
-            {image-file}    # _[ABC].jpg
+            {image-file}    # _[ABC].jpg, includes image id, starting with 0
 ```
 
 Virtual structure for IIIF:
@@ -25,7 +25,7 @@ Virtual structure for IIIF:
     manifest.json
     {document-id}
       manifest.json
-      {page-id}
+      {page-no}             # starting with 1
         full
           {size}            # defaults to "max"
             0
@@ -45,14 +45,14 @@ iiif
             {document-id}
               .htaccess
               manifest.json         # todo
-              {page-id}
+              {page-no}
                 .htaccess
                 info.json
                 thumb.jpg
 ```
 
 
-`{collection}/{folder-nk}/{document-id}/{page-id}/.htaccess` is used for mapping virtual to real URL on `pm-opac`.
+`{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is used for mapping virtual to real URL on `pm-opac`.
 
 ### Implementation in 3.0
 
@@ -84,7 +84,7 @@ View with
 Schluchseewerk AG
 [manifest.json](https://zbw.eu/beta/tmp/co/019784/manifest.json),
 [example info.json](https://zbw.eu/beta/tmp/co/019784/00001/0000/info.json),
-[example .htaccess](https://zbw.eu/beta/tmp/co/019784/00001/0000/example_htaccess.txt).
+[example .htaccess](https://zbw.eu/beta/tmp/co/019784/00001/0001/example_htaccess.txt).
 
 View with
 [Mirador](https://mirador.toolforge.org/?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
