@@ -119,7 +119,7 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
 * [SimpleAnnotationServer](https://github.com/glenrobson/SimpleAnnotationServer)
 * [IIIF Newspapers](https://dev.llgc.org.uk/wiki/index.php?title=IIIF_Newspapers) (National library of Wales)
 * static
-  * [example manifest](https://iiif.manducus.net/manifests/exp/static.json) (Leander)
+  * [Simplest Manifest - single image file](https://iiif.io/api/cookbook/recipe/0001-mvm-image/manifest.json) (IIIF Cookbook), [example manifest](https://iiif.manducus.net/manifests/exp/static.json) (Leander Seige)
   * [IIIF without an image server? No problem! (Simeon Warner, 2017)](https://www.slideshare.net/simeonwarner/iiif-without-an-image-server)
     * [Mandelbrot demo](https://zimeon.github.io/iiif-static-mandlebrot/)
   * [Generating static tiles](https://training.iiif.io/iiif-online-workshop/day-two/image-servers/static-tiles.html)
