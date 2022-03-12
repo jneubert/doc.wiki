@@ -80,7 +80,7 @@ iiif
 
 `{collection}/{folder-nk}/{document-id}/{page-id}/.htaccess` is used for mapping virtual to real URL on `pm-opac`.
 
-## Implementation
+## Implementation in 3.0
 
 ### Examples
 
@@ -89,21 +89,18 @@ iiif
 [example info.json](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/info.json),
 [example .htaccess](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/example_htaccess.txt).
 View with
-[Mirador](https://mirador.toolforge.org/?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
-[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
-[Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json).
+[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually),
+[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json).
 * Ernst Abbe
 [manifest.json](https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
 View with
-[Mirador](https://mirador.toolforge.org/?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json),
-[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json),
-[Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
+[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually),
+[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
 * Irak : Bagdadbahn
 [manifest.json](https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
 View with
-[Mirador](https://mirador.toolforge.org/?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json),
-[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json),
-[Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
+[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually),
+[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
 
 
 ## Implementation in 2.x
@@ -126,4 +123,11 @@ View with
 * [IIIF Cookbook](https://iiif.io/api/cookbook/)
 * [SimpleAnnotationServer](https://github.com/glenrobson/SimpleAnnotationServer)
 * [IIIF Newspapers](https://dev.llgc.org.uk/wiki/index.php?title=IIIF_Newspapers) (National library of Wales)
+* static
+** [IIIF without an image server? No problem! (Simeon Warner, 2017)](https://www.slideshare.net/simeonwarner/iiif-without-an-image-server)
+*** [Mandelbrot demo](https://zimeon.github.io/iiif-static-mandlebrot/)
+** [Generating static tiles](https://training.iiif.io/iiif-online-workshop/day-two/image-servers/static-tiles.html)
+** [Scaling IIIF Image Tiling in the Cloud (Virginia Tech, 2020)](https://journal.code4lib.org/articles/14933)
+** [Image API 3.0: escribe implementation with static web resources](https://iiif.io/api/image/3.0/change-log/#310-describe-implementation-with-static-web-resources)
+
 
