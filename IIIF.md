@@ -1,31 +1,5 @@
 IIIF with Apache and generated static files.
 
-## Infrastructure
-
-Browsers/Viewers normally require having CORS headers set. Apache obviously needs an `.htaccess` file at least one level above the manifest.json.
-```
-Header add Access-Control-Allow-Origin "*"
-Header add Access-Control-Allow-Headers "origin, x-requested-with, content-type"
-Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
-```
-
-
-## Validator
-
-* https://iiif.io/api/presentation/validator/service/
-* https://iiif.io/api/image/validator/
-
-## Viewer demo services
-
-* [Mirador instance](https://mirador.britishart.yale.edu/) Param manifest= supported; [Demo](https://projectmirador.org/demo/)
-* [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN857449303/manifest) Param manifest= can be adapted - only API v3 format supported!
-* [Universal Viewer](https://universalviewer.io/examples/#) Param ?manifest= supported 
-
-
-## Example manifests
-
-* [static](https://iiif.manducus.net/manifests/exp/static.json)
-
 
 ## PM20
 
@@ -80,9 +54,9 @@ iiif
 
 `{collection}/{folder-nk}/{document-id}/{page-id}/.htaccess` is used for mapping virtual to real URL on `pm-opac`.
 
-## Implementation in 3.0
+### Implementation in 3.0
 
-### Examples
+#### Examples
 
 * Schluchseewerk AG
 [manifest.json](https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
@@ -103,9 +77,9 @@ View with
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
 
 
-## Implementation in 2.x
+### Implementation in 2.x
 
-### Examples
+#### Examples
 
 Schluchseewerk AG
 [manifest.json](https://zbw.eu/beta/tmp/co/019784/manifest.json),
@@ -118,12 +92,34 @@ View with
 [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json).
 
 
+## Validators
+
+* https://iiif.io/api/presentation/validator/service/
+* https://iiif.io/api/image/validator/
+
+## Viewer demo services
+
+* [Mirador instance](https://mirador.britishart.yale.edu/) Param manifest= supported; [Demo](https://projectmirador.org/demo/)
+* [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN857449303/manifest) Param manifest= can be adapted - only API v3 format supported!
+* [Universal Viewer](https://universalviewer.io/examples/#) Param ?manifest= supported 
+
+## Infrastructure
+
+Browsers/Viewers normally require having CORS headers set. Apache obviously needs an `.htaccess` file at least one level above the manifest.json.
+```
+Header add Access-Control-Allow-Origin "*"
+Header add Access-Control-Allow-Headers "origin, x-requested-with, content-type"
+Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
+```
+
+
 ## Weblinks
 
 * [IIIF Cookbook](https://iiif.io/api/cookbook/)
 * [SimpleAnnotationServer](https://github.com/glenrobson/SimpleAnnotationServer)
 * [IIIF Newspapers](https://dev.llgc.org.uk/wiki/index.php?title=IIIF_Newspapers) (National library of Wales)
 * static
+  * [example manifest](https://iiif.manducus.net/manifests/exp/static.json) (Leander)
   * [IIIF without an image server? No problem! (Simeon Warner, 2017)](https://www.slideshare.net/simeonwarner/iiif-without-an-image-server)
     * [Mandelbrot demo](https://zimeon.github.io/iiif-static-mandlebrot/)
   * [Generating static tiles](https://training.iiif.io/iiif-online-workshop/day-two/image-servers/static-tiles.html)
