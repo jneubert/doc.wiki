@@ -12,7 +12,7 @@ Copied from `pm-opac`:
 {collection}
   {folder-hash}
     {folder-nk}
-      {document-hash}
+      {document-hash}       # for sh and wa, hash1/nk1/hash2/nk2
         {document-id}
           PIC
             {image-file}    # _[ABC].jpg, includes image id, starting with 0
@@ -55,6 +55,10 @@ iiif
 `{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is used for mapping virtual to real URL on `pm-opac`.
 
 ### Implementation in 3.0
+
+The implementations are not based on titles, but just on the existing image
+files, which are provided by a level0 Imageservice3 via Apache. The mapping to
+the real file names is done by .htaccess files.
 
 #### Examples
 
