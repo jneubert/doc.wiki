@@ -5,6 +5,34 @@ IIIF with Apache and generated static files.
 
 PM20 has jpg images in three different resolutions on an [external server](http://webopac.hwwa.de/pressemappe20), furtheron called `pm-opac`. Obsoleted by pm20.zbw.eu in 2022-01.
 
+
+### Structure for persistent URIs
+
+#### Common prefix
+
+`http://purl.org/pressemappe20/folder/`
+
+#### Collection
+
+`{collection}`   # co|pe|sh|wa for company/persons/subject/wares archive
+
+#### Folder
+
+`{collection}/{folder-nk}`   # folder-nk = numerical key
+
+#### Document
+
+`{collection}/{folder-nk}/{document-id}`   # document-id = numerus currens for doc wthin folder
+
+#### Page
+
+`{collection}/{folder-nk}/{document-id}/{page-id}`   # page-id = numerus currens for page wthin document
+
+#### Usage/implementation
+
+The URIs are mapped to `https://pm20.zbw.eu/folder` by Purl and to implementation-specific URLs via Apache Rewrite Rules. The Purl URIs are published for citations. The inner linking within the application is done by URLs pointing to files on `https://pm20.zbw.eu`.
+
+
 ### Directory structure (draft)
 
 Copied from `pm-opac`:
@@ -56,9 +84,10 @@ iiif
 
 ### Implementation in 3.0
 
-The implementations are not based on titles, but just on the existing image
-files, which are provided by a level0 Imageservice3 via Apache. The mapping to
-the real file names is done by .htaccess files.
+The implementation is not based on tiles, but just on the existing image
+files in different resolutions, which are provided by a level0 compliant
+Imageservice3 via Apache. The mapping to the real file names is done by
+.htaccess files.
 
 #### Examples
 
@@ -103,9 +132,10 @@ View with
 
 ## Viewer demo services
 
-* [Mirador instance](https://mirador.britishart.yale.edu/) Param manifest= supported; [Demo](https://projectmirador.org/demo/)
-* [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN857449303/manifest) Param manifest= can be adapted - only API v3 format supported!
 * [Universal Viewer](https://universalviewer.io/examples/#) Param ?manifest= supported 
+* [Mirador 2 instance](https://mirador.britishart.yale.edu/) Param manifest= supported; [Demo](https://projectmirador.org/demo/)
+* [Tify](https://tify.sub.uni-goettingen.de/demo.html?manifest=https://manifests.sub.uni-goettingen.de/iiif/presentation/PPN857449303/manifest) Param manifest= can be adapted - API v3 not supported [#83](https://github.com/tify-iiif-viewer/tify/issues/83)!
+* see also [formatter list at Wikidata property](https://www.wikidata.org/wiki/Property:P6108#P3303)
 
 ## Infrastructure
 
