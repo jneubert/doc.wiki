@@ -3,7 +3,7 @@ IIIF with Apache and generated static files.
 
 ## PM20
 
-PM20 has digitized pages as jpg images in three different resolutions. Previously located at http://webopac.hwwa.de/pressemappe20 (internally `pm-opac`. Since 2022-01 moved to https://pm20.zbw.eu.
+PM20 has digitized pages as jpg images in three different resolutions. Previously located at http://webopac.hwwa.de/pressemappe20 (internally `pm-opac`). Since 2022-01 moved to https://pm20.zbw.eu.
 
 
 ### Structure for persistent URIs
@@ -18,7 +18,7 @@ PM20 has digitized pages as jpg images in three different resolutions. Previousl
 
 #### Folder
 
-`{collection}/{folder-nk}`   # folder-nk = numerical key
+`{collection}/{folder-nk}`   # folder-nk = numerical key, e.g. "000012" or "141113,161612"
 
 #### Document
 
@@ -28,7 +28,7 @@ PM20 has digitized pages as jpg images in three different resolutions. Previousl
 
 `{collection}/{folder-nk}/{document-id}/{page-id}`   # page-id = numerus currens for page wthin document
 
-#### Usage/implementation
+#### Mapping/implementation
 
 The URIs are mapped to `https://pm20.zbw.eu/folder` by Purl and to implementation-specific URLs via Apache Rewrite rules (including [RewriteMap](https://httpd.apache.org/docs/2.4/rewrite/rewritemap.html)). The Purl URIs are published for citations. The inner linking within the application is done by URLs pointing to files on `https://pm20.zbw.eu`.
 
