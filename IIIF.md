@@ -30,7 +30,7 @@ PM20 has jpg images in three different resolutions on an [external server](http:
 
 #### Usage/implementation
 
-The URIs are mapped to `https://pm20.zbw.eu/folder` by Purl and to implementation-specific URLs via Apache Rewrite Rules. The Purl URIs are published for citations. The inner linking within the application is done by URLs pointing to files on `https://pm20.zbw.eu`.
+The URIs are mapped to `https://pm20.zbw.eu/folder` by Purl and to implementation-specific URLs via Apache Rewrite rules (including [RewriteMap](https://httpd.apache.org/docs/2.4/rewrite/rewritemap.html)). The Purl URIs are published for citations. The inner linking within the application is done by URLs pointing to files on `https://pm20.zbw.eu`.
 
 
 ### Directory structure (draft)
