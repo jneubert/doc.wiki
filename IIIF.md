@@ -3,7 +3,7 @@ IIIF with Apache and generated static files.
 
 ## PM20
 
-PM20 has jpg images in three different resolutions on an [external server](http://webopac.hwwa.de/pressemappe20), furtheron called `pm-opac`. Obsoleted by pm20.zbw.eu in 2022-01.
+PM20 has digitized pages as jpg images in three different resolutions. Previously located at http://webopac.hwwa.de/pressemappe20 (internally `pm-opac`. Since 2022-01 moved to https://pm20.zbw.eu.
 
 
 ### Structure for persistent URIs
