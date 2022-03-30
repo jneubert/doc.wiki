@@ -97,7 +97,7 @@ Imageservice3 via Apache. The mapping to the real file names is done by
 [example .htaccess](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/example_htaccess.txt).
 View with
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
-[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually).
+[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually). [Open document 2](https://manducus.net/m3c/?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json&canvas=https://pm20.zbw.eu/iiif/folder/co/019784/00002/0001/canvas) in experimental Mirador 3 (by Leander Seige)
 * Ernst Abbe
 [manifest.json](https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
 View with
