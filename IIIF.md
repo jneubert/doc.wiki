@@ -3,7 +3,8 @@ IIIF with Apache and generated static files.
 
 ## PM20
 
-PM20 has digitized pages as jpg images in three different resolutions. Previously located at http://webopac.hwwa.de/pressemappe20 (internally `pm-opac`). Since 2022-01 moved to https://pm20.zbw.eu.
+PM20 has c. 2m digitized pages as jpg images in three different resolutions, organized in about 25,000 folders. Previously located at http://webopac.hwwa.de/pressemappe20 (internally `pm-opac`). Since 2022-01 moved to https://pm20.zbw.eu.
+
 
 
 ### Structure for persistent URIs
@@ -35,7 +36,7 @@ The URIs are mapped to `https://pm20.zbw.eu/folder` by Purl and to implementatio
 
 ### Directory structure (draft)
 
-Copied from `pm-opac`:
+Physical structure (as copied from `pm-opac`):
 ```
 {collection}
   {folder-hash}
@@ -97,17 +98,16 @@ Imageservice3 via Apache. The mapping to the real file names is done by
 [example .htaccess](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/example_htaccess.txt).
 View with
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
-[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually). [Open document 2](https://manducus.net/m3c/?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json&canvas=https://pm20.zbw.eu/iiif/folder/co/019784/00002/0001/canvas) in experimental Mirador 3 (by Leander Seige)
+[Mirador3](https://pm20.zbw.eu/mirador/?manifestId=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json).
 * Ernst Abbe
 [manifest.json](https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
 View with
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json),
-[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually).
+[Mirador3](https://pm20.zbw.eu/mirador/?manifestId=https://pm20.zbw.eu/iiif/folder/pe/000012/manifest.json).
 * Irak : Bagdadbahn
 [manifest.json](https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
 View with
-[Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json),
-[Mirador3](https://mirador-dev.netlify.app/__tests__/integration/mirador/) (load manifest manually).
+[Mirador3](https://pm20.zbw.eu/mirador/?manifestId=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
 
 
 ### Implementation in 2.x
