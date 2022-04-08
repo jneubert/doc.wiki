@@ -27,7 +27,7 @@ PM20 has c. 2m digitized pages as jpg images in three different resolutions, org
 
 #### Page
 
-`{collection}/{folder-nk}/{document-id}/{page-id}`   # page-id = numerus currens for page wthin document
+`{collection}/{folder-nk}/{document-id}/{page-no}`   # page-no = numerus currens for page wthin document, starting with 1
 
 #### Mapping/implementation
 
@@ -73,21 +73,21 @@ iiif
           {document-id}
             .htaccess
             manifest.json         # todo (?)
-            {page-no}
+            {page-no}             # starting with 1
               .htaccess
               info.json
               thumb.jpg
 ```
 
 
-`{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is used for mapping virtual to a working URL to a physical file.
+The file `{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is used
+for mapping virtual IIIF image URLs to a working URL to a physical file.
 
-### Implementation in 3.0
+### Implementation in Presentation API 3.0
 
 The implementation is not based on tiles, but just on the existing image
 files in different resolutions, which are provided by a level0 compliant
-Imageservice3 via Apache. The mapping to the real file names is done by
-.htaccess files.
+Imageservice3 via Apache (rewrite rules to physical files).
 
 #### Examples
 
