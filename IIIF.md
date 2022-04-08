@@ -81,7 +81,8 @@ iiif
 
 
 The file `{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is used
-for mapping virtual IIIF image URLs to a working URL to a physical file.
+for mapping virtual IIIF image URLs to working URLs to physical files (in
+different resolutions).
 
 ### Implementation in Presentation API 3.0
 
