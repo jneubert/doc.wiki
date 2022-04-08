@@ -31,7 +31,7 @@ PM20 has c. 2m digitized pages as jpg images in three different resolutions, org
 
 #### Mapping/implementation
 
-The URIs are mapped to `https://pm20.zbw.eu/folder` by Purl and to implementation-specific URLs via Apache Rewrite rules (including [RewriteMap](https://httpd.apache.org/docs/2.4/rewrite/rewritemap.html)). The Purl URIs are published for citations. The inner linking within the application is done by URLs pointing to files on `https://pm20.zbw.eu`.
+The URIs are mapped to `https://pm20.zbw.eu/folder` by Purl and to implementation-specific URLs via Apache Rewrite rules ([RewriteMap](https://httpd.apache.org/docs/2.4/rewrite/rewritemap.html) currently not used). The Purl URIs are published for citations, they are resolved via content negotiation to language-specific html files, which sometimes exist in a "public" and "intern" version due to intellectual property restrictions. The inner linking within the application is done by URLs pointing to files on `https://pm20.zbw.eu`.
 
 
 ### Directory structure (draft)
@@ -66,22 +66,21 @@ Real structure for IIIF (limit 65,000 sub-dirs for ext4 - 'institution' row coun
 iiif
   folder
     {collection}
-        {folder-hash}
-          {folder-nk}
+        {folder-nk}
+          .htaccess
+          intern.manifest.json    # via rewrite rule
+          public.manifest.json    # via rewrite rule
+          {document-id}
             .htaccess
-            intern.manifest.json    # via rewrite rule
-            public.manifest.json    # via rewrite rule
-            {document-id}
+            manifest.json         # todo (?)
+            {page-no}
               .htaccess
-              manifest.json         # todo
-              {page-no}
-                .htaccess
-                info.json
-                thumb.jpg
+              info.json
+              thumb.jpg
 ```
 
 
-`{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is used for mapping virtual to real URL on `pm-opac`.
+`{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is used for mapping virtual to a working URL to a physical file.
 
 ### Implementation in 3.0
 
@@ -111,7 +110,7 @@ View with
 [Mirador3](https://pm20.zbw.eu/mirador/?manifestId=https://pm20.zbw.eu/iiif/folder/sh/141113,161612/manifest.json).
 
 
-### Implementation in 2.x
+### Previous experimental implementation in 2.x
 
 #### Examples
 
@@ -161,4 +160,5 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
   * [Scaling IIIF Image Tiling in the Cloud (Virginia Tech, 2020)](https://journal.code4lib.org/articles/14933)
   * [Image API 3.0: escribe implementation with static web resources](https://iiif.io/api/image/3.0/change-log/#310-describe-implementation-with-static-web-resources)
 
+* [IIIF Presentation 3.0 Manifest examples (including A/V examples)](https://docs.google.com/document/d/1SZWv4GsSF80zkvM3O7KCm5clpDH8PtK68ZDLXJ-z7MQ/edit)
 
