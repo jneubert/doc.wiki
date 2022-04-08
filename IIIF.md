@@ -15,7 +15,7 @@ PM20 has c. 2m digitized pages as jpg images in three different resolutions, org
 
 #### Collection
 
-`{collection}`   # co|pe|sh|wa for company/persons/subject/wares archive
+`{collection}`   # (co|pe|sh|wa) for company/persons/subject/wares archive
 
 #### Folder
 
@@ -31,12 +31,21 @@ PM20 has c. 2m digitized pages as jpg images in three different resolutions, org
 
 #### Mapping/implementation
 
-The URIs are mapped to `https://pm20.zbw.eu/folder` by Purl and to implementation-specific URLs via Apache Rewrite rules ([RewriteMap](https://httpd.apache.org/docs/2.4/rewrite/rewritemap.html) currently not used). The Purl URIs are published for citations, they are resolved via content negotiation to language-specific html files, which sometimes exist in a "public" and "intern" version due to intellectual property restrictions. The inner linking within the application is done by URLs pointing to files on `https://pm20.zbw.eu`.
+The URIs are mapped 1:1 to `https://pm20.zbw.eu/folder` by Purl and to
+implementation-specific URLs via Apache Rewrite rules
+([RewriteMap](https://httpd.apache.org/docs/2.4/rewrite/rewritemap.html) is
+currently not used). The Purl URIs are published for citations. Folder URIs are
+resolved via content negotiation to language-specific html files. Document and
+page URIs are resolved to IIIF viewer URLs addressing a manifest and a specific
+canvas. Manifest files exist in a "public" and "intern" version due to
+intellectual property rights restrictions. All inner linking within the
+application is done by URLs pointing to files under `https://pm20.zbw.eu`.
 
 
 ### Directory structure (draft)
 
 Physical structure (as copied from `pm-opac`):
+
 ```
 {collection}
   {folder-hash}
@@ -48,6 +57,7 @@ Physical structure (as copied from `pm-opac`):
 ```
 
 Virtual structure for IIIF:
+
 ```
 {collection}
   {folder-nk}
@@ -61,7 +71,9 @@ Virtual structure for IIIF:
               default.jpg
 ```
 
-Real structure for IIIF (limit 65,000 sub-dirs for ext4 - 'institution' row count 62,255, under /folder/ max 12,000)
+Real structure for IIIF (limit 65,000 sub-dirs for ext4 - under
+folder/{collection} max 12,000 sub-dirs; db 'institution' row count 62,255)
+
 ```
 iiif
   folder
@@ -71,8 +83,6 @@ iiif
           intern.manifest.json    # via rewrite rule
           public.manifest.json    # via rewrite rule
           {document-id}
-            .htaccess
-            manifest.json         # todo (?)
             {page-no}             # starting with 1
               .htaccess
               info.json
