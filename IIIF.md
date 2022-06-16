@@ -127,7 +127,7 @@ View with
 
 Schluchseewerk AG
 [manifest.json](https://zbw.eu/beta/tmp/co/019784/manifest.json),
-[example info.json](https://zbw.eu/beta/tmp/co/019784/00001/0000/info.json),
+[example info.json](https://zbw.eu/beta/tmp/co/019784/00001/0001/info.json),
 [example .htaccess](https://zbw.eu/beta/tmp/co/019784/00001/0001/example_htaccess.txt).
 
 View with
@@ -172,4 +172,6 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
   * [Image API 3.0: escribe implementation with static web resources](https://iiif.io/api/image/3.0/change-log/#310-describe-implementation-with-static-web-resources)
 
 * [IIIF Presentation 3.0 Manifest examples (including A/V examples)](https://docs.google.com/document/d/1SZWv4GsSF80zkvM3O7KCm5clpDH8PtK68ZDLXJ-z7MQ/edit)
+* Mirador
+** [Config settings](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
 
