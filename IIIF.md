@@ -42,36 +42,39 @@ intellectual property rights restrictions. All inner linking within the
 application is done by URLs pointing to files under `https://pm20.zbw.eu`.
 
 
-### Directory structure (draft)
+### Directory structure
 
-Physical structure (as copied from `pm-opac`):
+Physical structure (as copied from `pm-opac`, not visible on the web):
 
 ```
-{collection}
-  {folder-hash}
-    {folder-nk}
-      {document-hash}       # for sh and wa, hash1/nk1/hash2/nk2
-        {document-id}
-          PIC
-            {image-file}    # _[ABC].jpg, includes image id, starting with 0
+folder
+  {collection}
+    {folder-hash}
+      {folder-nk}
+        {document-hash}       # for sh and wa, hash1/nk1/hash2/nk2
+          {document-id}
+            PIC
+              {image-file}    # _[ABC].jpg ([format](https://www.wikidata.org/wiki/Wikidata:WikiProject_20th_Century_Press_Archives/Data_structure/Dateinamensformat), includes image id, starting with 0
 ```
 
 Virtual structure for IIIF:
 
 ```
-{collection}
-  {folder-nk}
-    manifest.json
-    {document-id}
-      manifest.json
-      {page-no}             # starting with 1
-        full
-          {size}            # defaults to "max"
-            0
-              default.jpg
+iiif
+  folder
+    {collection}
+      {folder-nk}
+        manifest.json
+        {document-id}
+          ~~manifest.json~~         # implemented differently (see below)
+          {page-no}             # starting with 1
+            full
+              {size}            # defaults to "max"
+                0
+                  default.jpg
 ```
 
-Real structure for IIIF (limit 65,000 sub-dirs for ext4 - under
+Real structure for IIIF (no directory hashing here - limit 65,000 sub-dirs for ext4 - under
 folder/{collection} max 12,000 sub-dirs; db 'institution' row count 62,255)
 
 ```
@@ -86,26 +89,64 @@ iiif
             {page-no}             # starting with 1
               .htaccess
               info.json
-              thumb.jpg
+              thumbnail.jpg
 ```
 
 
-The file `{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is used
-for mapping virtual IIIF image URLs to working URLs to physical files (in
-different resolutions).
+### Implementation in Image / Presentation API 3.0
 
-### Implementation in Presentation API 3.0
+#### Static image files
 
 The implementation is not based on tiles, but just on the existing image
 files in different resolutions, which are provided by a level0 compliant
 Imageservice3 via Apache (rewrite rules to physical files).
 
+The file
+`iiif/folder/{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is
+used for mapping virtual IIIF image URLs (under `iiif/`) to paths of physical
+files (under `folder/` in different resolutions). The actual file names are not
+visible externally.
+
+#### Addressing documents and pages
+
+The `document` structure, as necessary for the persistent document and page
+URIs, and for the table of contents in the viewing of folders, is implemented
+as `structures` element in the folder manifest. It contains `Range` items,
+representing the (possibly multiple) page of a document. The
+`{folder-nk}/{document-id}/{page-no}`  hierarchy is reflected in the `Canvas`
+URIs.
+
+**As off 04/2022, nested ranges are apparently not directly supported in
+existing IIIF viewers.**
+
+##### Mapping of document and page URIs to start canvases (pages)
+
+Implemented in two steps, using `/iiifview/` as an intermediate level.
+
+in `folder/.htaccess`:
+```
+### URIs for documents - rewrite to iiif view
+RewriteRule "^(co|pe|sh|wa)/([0-9,]+)/([0-9]{5})$" "https://pm20.zbw.eu/iiifview/folder/$1/$2/$3"
+
+### URIs for pages of documents - rewrite to iiif view
+RewriteRule "^(co|pe|sh|wa)/([0-9,]+)/([0-9]{5})/([0-9]{4})$" "https://pm20.zbw.eu/iiifview/folder/$1/$2/$3/$4"
+```
+
+in `.htaccess`:
+```
+# IIIF viewer links for documents
+RewriteRule "^iiifview/folder/(co|pe|sh|wa)/([0-9,]+)/([0-9]{5})$" "https://pm20.zbw.eu/mirador/?manifestId=https://pm20.zbw.eu/iiif/folder/$1/$2/manifest.json&canvasId=https://pm20.zbw.eu/iiif/folder/$1/$2/$3/0001/canvas"
+
+# IIIF viewer links for pages of documents
+RewriteRule "^iiifview/folder/(co|pe|sh|wa)/([0-9,]+)/([0-9]{5})/([0-9]{4})$" "https://pm20.zbw.eu/mirador/?manifestId=https://pm20.zbw.eu/iiif/folder/$1/$2/manifest.json&canvasId=https://pm20.zbw.eu/iiif/folder/$1/$2/$3/$4/canvas"
+```
+
 #### Examples
 
 * Schluchseewerk AG
 [manifest.json](https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
-[example info.json](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/info.json),
-[example .htaccess](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0000/example_htaccess.txt).
+[example info.json](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0001/info.json),
+[example .htaccess](https://pm20.zbw.eu/iiif/folder/co/019784/00001/0001/example_htaccess.txt).
 View with
 [Universal Viewer](https://universalviewer.io/examples/#?manifest=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json),
 [Mirador3](https://pm20.zbw.eu/mirador/?manifestId=https://pm20.zbw.eu/iiif/folder/co/019784/manifest.json).
@@ -127,8 +168,8 @@ View with
 
 Schluchseewerk AG
 [manifest.json](https://zbw.eu/beta/tmp/co/019784/manifest.json),
-[example info.json](https://zbw.eu/beta/tmp/co/019784/00001/0001/info.json),
-[example .htaccess](https://zbw.eu/beta/tmp/co/019784/00001/0001/example_htaccess.txt).
+[example info.json](https://zbw.eu/beta/tmp/co/019784/00001/0000/info.json),
+[example .htaccess](https://zbw.eu/beta/tmp/co/019784/00001/0000/example_htaccess.txt).
 
 View with
 [Mirador](https://mirador.toolforge.org/?manifest=https://zbw.eu/beta/tmp/co/019784/manifest.json),
