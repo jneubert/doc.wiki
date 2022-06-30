@@ -102,10 +102,10 @@ files in different resolutions, which are provided by a level0 compliant
 Imageservice3 via Apache (rewrite rules to physical files).
 
 The file
-`iiif/folder/{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess` is
-used for mapping virtual IIIF image URLs (under `iiif/`) to paths of physical
-files (under `folder/` in different resolutions). The actual file names are not
-visible externally.
+`iiif/folder/{collection}/{folder-nk}/{document-id}/{page-no}/.htaccess`
+(example linked below) is used for mapping virtual IIIF image URLs (under
+`iiif/`) to paths of physical files (under `folder/` in different resolutions).
+The actual file names are not visible externally.
 
 #### Addressing documents and pages
 
@@ -116,7 +116,7 @@ representing the (possibly multiple) page of a document. The
 `{folder-nk}/{document-id}/{page-no}`  hierarchy is reflected in the `Canvas`
 URIs.
 
-_As off 04/2022, nested ranges are apparently not directly supported in
+_As of 04/2022, nested ranges are apparently not directly supported in
 existing IIIF viewers._
 
 ##### Mapping of document and page URIs to start canvases (pages) for the viewer
