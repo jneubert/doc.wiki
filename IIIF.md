@@ -37,8 +37,8 @@ implementation-specific URLs via Apache Rewrite rules
 currently not used). The Purl URIs are published for citations. Folder URIs are
 resolved via content negotiation to language-specific html files. Document and
 page URIs are resolved to IIIF viewer URLs addressing a manifest and a specific
-canvas. Manifest files exist in a "public" and "intern" version due to
-intellectual property rights restrictions. All inner linking within the
+canvas (details below). Manifest files exist in a "public" and "intern" version
+due to intellectual property rights restrictions. All inner linking within the
 application is done by URLs pointing to files under `https://pm20.zbw.eu`.
 
 
@@ -116,24 +116,24 @@ representing the (possibly multiple) page of a document. The
 `{folder-nk}/{document-id}/{page-no}`  hierarchy is reflected in the `Canvas`
 URIs.
 
-**As off 04/2022, nested ranges are apparently not directly supported in
-existing IIIF viewers.**
+_As off 04/2022, nested ranges are apparently not directly supported in
+existing IIIF viewers._
 
-##### Mapping of document and page URIs to start canvases (pages)
+##### Mapping of document and page URIs to start canvases (pages) for the viewer
 
 Implemented in two steps, using `/iiifview/` as an intermediate level.
 
 in `folder/.htaccess`:
-```
-### URIs for documents - rewrite to iiif view
+```ApacheConf
+# URIs for documents - rewrite to iiif view
 RewriteRule "^(co|pe|sh|wa)/([0-9,]+)/([0-9]{5})$" "https://pm20.zbw.eu/iiifview/folder/$1/$2/$3"
 
-### URIs for pages of documents - rewrite to iiif view
+# URIs for pages of documents - rewrite to iiif view
 RewriteRule "^(co|pe|sh|wa)/([0-9,]+)/([0-9]{5})/([0-9]{4})$" "https://pm20.zbw.eu/iiifview/folder/$1/$2/$3/$4"
 ```
 
 in `.htaccess`:
-```
+```ApacheConf
 # IIIF viewer links for documents
 RewriteRule "^iiifview/folder/(co|pe|sh|wa)/([0-9,]+)/([0-9]{5})$" "https://pm20.zbw.eu/mirador/?manifestId=https://pm20.zbw.eu/iiif/folder/$1/$2/manifest.json&canvasId=https://pm20.zbw.eu/iiif/folder/$1/$2/$3/0001/canvas"
 
