@@ -107,6 +107,10 @@ The file
 `iiif/`) to paths of physical files (under `folder/` in different resolutions).
 The actual file names are not visible externally.
 
+_Other than Mirador, Univeral Viewer currently (as of 04/2022) does not use the
+different resolutions offered._
+
+
 #### Addressing documents and pages
 
 The `document` structure, as necessary for the persistent document and page
@@ -116,8 +120,8 @@ representing the (possibly multiple) page of a document. The
 `{folder-nk}/{document-id}/{page-no}`  hierarchy is reflected in the `Canvas`
 URIs.
 
-_As of 04/2022, nested ranges are apparently not directly supported in
-existing IIIF viewers._
+_As of 04/2022, metadata for ranges is apparently not shown in Mirador and
+Universal Viewer._
 
 ##### Mapping of document and page URIs to start canvases (pages) for the viewer
 
