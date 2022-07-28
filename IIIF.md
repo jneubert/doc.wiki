@@ -123,7 +123,7 @@ URIs.
 _As of 04/2022, metadata for ranges is apparently not shown in Mirador and
 Universal Viewer._
 
-##### Mapping of document and page URIs to start canvases (pages) for the viewer
+##### Mapping of document and page URIs to "start" canvases (pages) for the viewer
 
 Implemented in two steps, using `/iiifview/` as an intermediate level.
 
@@ -218,5 +218,6 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
 
 * [IIIF Presentation 3.0 Manifest examples (including A/V examples)](https://docs.google.com/document/d/1SZWv4GsSF80zkvM3O7KCm5clpDH8PtK68ZDLXJ-z7MQ/edit)
 * Mirador
-** [Config settings](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
+  * [Config settings](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
+  * [Plugins](https://stackoverflow.com/questions/65962990/cant-get-miradorimagetools-plugin-to-work) (need custom build)
 
