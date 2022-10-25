@@ -1,5 +1,7 @@
 Redland RDF Library - http://librdf.org
 
+==Installation on Ubuntu 22.04==
+
 ==Installation on CentOS 7.x==
 
   sudo yum install libtool curl-devel mysql-devel sqlite-devel \
