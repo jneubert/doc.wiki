@@ -5,7 +5,7 @@ Redland RDF Library - http://librdf.org
 adapted from https://github.com/ropensci/rdflib/blob/master/inst/docker/Dockerfile
 
 BUT: Redland Perl bindings cannot be created with current perl 5.34. It works with perl 5.16 (as in Centos 7), and perhaps with 5.22.
-
+```
 		sudo apt-get update && sudo apt-get -yq install \
 			libxml2-dev \
 			libcurl4-openssl-dev \
@@ -26,10 +26,12 @@ BUT: Redland Perl bindings cannot be created with current perl 5.34. It works wi
 			libdb-dev \
 			libsqlite3-dev \
 				unixodbc-dev
+```
 
 
 unpack .tar.gz sources in /usr/local/src
 
+```
 	cd raptor2-2.0.15
 
 	./configure 
@@ -54,6 +56,7 @@ unpack .tar.gz sources in /usr/local/src
 	# xfailed, but no failed
 	sudo make install
 
+```
 
 
 ==Installation on CentOS 7.x==
