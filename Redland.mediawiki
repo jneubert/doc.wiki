@@ -55,12 +55,13 @@ unpack .tar.gz sources in /usr/local/src
 
 ```
 
-##### Compiling `redland-bindings`
+=====Compiling `redland-bindings`=====
 
 
 ```
 # Install `perlbrew`
 # SeeAlso: https://perlbrew.pl/
+
 curl -L https://install.perlbrew.pl | bash
 # Add perlbrew stuff to `~/.profile` or:
 source ~/perl5/perlbrew/etc/bashrc
