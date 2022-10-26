@@ -47,12 +47,11 @@ unpack .tar.gz sources in /usr/local/src
 	# xfailed (because test case did not compile), but no failed test
 	sudo make install
 
-
 	cd ../redland-1.0.17
 	./configure 
 	make
 	# warnings
-	make test
+	make check
 	sudo make install
 
 ```
