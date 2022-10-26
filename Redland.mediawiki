@@ -33,7 +33,6 @@ unpack .tar.gz sources in /usr/local/src
 
 ```
 	cd raptor2-2.0.15
-
 	./configure 
 	make
 	make test
