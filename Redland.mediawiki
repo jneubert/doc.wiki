@@ -44,7 +44,7 @@ unpack .tar.gz sources in /usr/local/src
 	make
 	# warnings
 	make test
-	# xfailed, but no failed
+	# xfailed (because test case did not compile), but no failed test
 	sudo make install
 
 
@@ -53,7 +53,6 @@ unpack .tar.gz sources in /usr/local/src
 	make
 	# warnings
 	make test
-	# xfailed, but no failed
 	sudo make install
 
 ```
