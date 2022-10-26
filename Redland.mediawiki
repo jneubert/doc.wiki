@@ -2,7 +2,59 @@ Redland RDF Library - http://librdf.org
 
 ==Installation on Ubuntu 22.04==
 
-or https://github.com/ropensci/rdflib/blob/master/inst/docker/Dockerfile
+adapted from https://github.com/ropensci/rdflib/blob/master/inst/docker/Dockerfile
+
+BUT: Redland Perl bindings cannot be created with current perl 5.34. It works with perl 5.16 (as in Centos 7), and perhaps with 5.22.
+
+		sudo apt-get update && sudo apt-get -yq install \
+			libxml2-dev \
+			libcurl4-openssl-dev \
+			libssl-dev \
+			git \
+			automake \
+			libtool \
+			gtk-doc-tools \
+			bison \
+			flex \
+			libgmp-dev  \
+			libmhash-dev \
+			libgcrypt20-dev \
+			libpcre3-dev \
+			libv8-dev \
+			libjq-dev \
+			libpq-dev \
+			libdb-dev \
+			libsqlite3-dev \
+				unixodbc-dev
+
+
+unpack .tar.gz sources in /usr/local/src
+
+	cd raptor2-2.0.15
+
+	./configure 
+	make
+	make test
+	sudo make install
+
+	cd ../rasqal-0.9.33
+	./configure 
+	make
+	# warnings
+	make test
+	# xfailed, but no failed
+	sudo make install
+
+
+	cd ../redland-1.0.17
+	./configure 
+	make
+	# warnings
+	make test
+	# xfailed, but no failed
+	sudo make install
+
+
 
 ==Installation on CentOS 7.x==
 
