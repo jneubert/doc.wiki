@@ -55,6 +55,42 @@ unpack .tar.gz sources in /usr/local/src
 
 ```
 
+##### Compiling `redland-bindings`
+
+
+```
+# Install `perlbrew`
+# SeeAlso: https://perlbrew.pl/
+curl -L https://install.perlbrew.pl | bash
+# Add perlbrew stuff to `~/.profile` or:
+source ~/perl5/perlbrew/etc/bashrc
+
+perlbrew install perl-5.16.3
+```
+```
+# Compile bindings
+# SeeAlso: 
+#   - https://librdf.org/bindings/INSTALL.html
+#   - https://librdf.org/docs/perl.html
+
+perlbrew switch perl-5.16.3
+
+cd redland-bindings-1.0.17.1
+# Set `LD_LIBRARY_PATH`, so that perlbrew's `DynaLoader` can find `librdf.so`
+# NOTE: This is an ad hoc solution that has not yet been thoroughly validated.
+export LD_LIBRARY_PATH=/usr/local/lib
+./configure --with-perl
+make
+make check
+cd perl
+perl -Iblib/arch -Iblib/lib ./example.pl
+# ... 
+# See also example output at https://librdf.org/docs/perl.html
+
+# make install?
+```
+
+
 
 ==Installation on CentOS 7.x==
 
