@@ -4,94 +4,32 @@ Redland RDF Library - http://librdf.org
 
 adapted from https://github.com/ropensci/rdflib/blob/master/inst/docker/Dockerfile
 
-BUT: Redland Perl bindings cannot be created with current perl 5.34. It works with perl 5.16 (as in Centos 7), and perhaps with 5.22.
 ```
-		sudo apt-get update && sudo apt-get -yq install \
-			libxml2-dev \
-			libcurl4-openssl-dev \
-			libssl-dev \
-			git \
-			automake \
-			libtool \
-			gtk-doc-tools \
-			bison \
-			flex \
-			libgmp-dev  \
-			libmhash-dev \
-			libgcrypt20-dev \
-			libpcre3-dev \
-			libv8-dev \
-			libjq-dev \
-			libpq-dev \
-			libdb-dev \
-			libsqlite3-dev \
-				unixodbc-dev
-```
-
-
-unpack .tar.gz sources in /usr/local/src
-
-```
-	cd raptor2-2.0.15
-	./configure 
-	make
-	make test
-	sudo make install
-
-	cd ../rasqal-0.9.33
-	./configure 
-	make
-	# warnings
-	make test
-	# xfailed (because test case did not compile), but no failed test
-	sudo make install
-
-	cd ../redland-1.0.17
-	./configure 
-	make
-	# warnings
-	make check
-	sudo make install
-
-```
-
-=====Compiling `redland-bindings`=====
-
-
-```
-# Install `perlbrew`
-# SeeAlso: https://perlbrew.pl/
-
-curl -L https://install.perlbrew.pl | bash
-# Add perlbrew stuff to `~/.profile` or:
-source ~/perl5/perlbrew/etc/bashrc
-
-perlbrew install perl-5.16.3
-```
-```
-# Compile bindings
-# SeeAlso: 
-#   - https://librdf.org/bindings/INSTALL.html
-#   - https://librdf.org/docs/perl.html
-
-perlbrew switch perl-5.16.3
-
-cd redland-bindings-1.0.17.1
-# Set `LD_LIBRARY_PATH`, so that perlbrew's `DynaLoader` can find `librdf.so`
-# NOTE: This is an ad hoc solution that has not yet been thoroughly validated.
-export LD_LIBRARY_PATH=/usr/local/lib
-./configure --with-perl
-make
-make check
-cd perl
-perl -Iblib/arch -Iblib/lib ./example.pl
-# ... 
-# See also example output at https://librdf.org/docs/perl.html
-
-# make install?
+  sudo apt-get update && sudo apt-get -yq install \
+	libxml2-dev \
+	libcurl4-openssl-dev \
+	libssl-dev \
+	git \
+	automake \
+	libtool \
+	gtk-doc-tools \
+	bison \
+	flex \
+	libgmp-dev  \
+	libmhash-dev \
+	libgcrypt20-dev \
+	libpcre3-dev \
+	libv8-dev \
+	libjq-dev \
+	libpq-dev \
+	libdb-dev \
+	libsqlite3-dev \
+        librdf \       # the docker recipe installs this as dependency of virtuoso
+	unixodbc-dev
 ```
 
 
+```
 
 ==Installation on CentOS 7.x==
 
