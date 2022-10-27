@@ -28,8 +28,42 @@ adapted from https://github.com/ropensci/rdflib/blob/master/inst/docker/Dockerfi
 	unixodbc-dev
 ```
 
-`RDF::Helper 2.01` had errors in the make step. The syntax errors were solved by patching the module (in /usr/local/src/RDF-Helper-patched). An error related to RDF::Helper::RDFQuery was ignored, and the module installed anyway.
+### Perl modules
 
+`RDF::Helper 2.01` had errors in the make step. The syntax errors were solved by patching the module as below. An error related to RDF::Helper::RDFQuery was ignored, and the module installed anyway.
+
+```
+index 3b2e17e..f09d0d9 100644
+--- a/lib/RDF/Helper/RDFRedland.pm
++++ b/lib/RDF/Helper/RDFRedland.pm
+@@ -130,7 +130,7 @@ sub add_statement {
+     my $statement = shift;
+
+     my @nodes = ();
+-    foreach my $type qw( subject predicate object ) {
++    foreach my $type ( qw( subject predicate object ) ) {
+         push @nodes, $self->helper2native( $statement->$type );
+     }
+
+@@ -145,7 +145,7 @@ sub remove_statements {
+     my $e = $self->get_enumerator(@_);
+     while ( my $s = $e->next ) {
+         my @nodes = ();
+-        foreach my $type qw( subject predicate object ) {
++        foreach my $type ( qw( subject predicate object ) ) {
+             push @nodes, $self->helper2native( $s->$type );
+         }
+
+@@ -325,7 +325,7 @@ sub next {
+
+     my $s     = undef;
+     my @nodes = ();
+-    foreach my $type qw( subject predicate object ) {
++    foreach my $type ( qw( subject predicate object ) ) {
+         push @nodes, process_node( $in->$type );
+     }
+     return RDF::Helper::Statement->new(@nodes);
+````
 
 ==Installation on CentOS 7.x==
 
