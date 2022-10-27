@@ -24,9 +24,11 @@ adapted from https://github.com/ropensci/rdflib/blob/master/inst/docker/Dockerfi
 	libpq-dev \
 	libdb-dev \
 	libsqlite3-dev \
-        librdf \       # the docker recipe installs this as dependency of virtuoso
+	librdf \       # the docker recipe installs this as dependency of virtuoso
 	unixodbc-dev
 ```
+
+`RDF::Helper 2.01` had errors in the make step. The syntax errors were solved by patching the module (in /usr/local/src/RDF-Helper-patched). An error related to RDF::Helper::RDFQuery was ignored, and the module installed anyway.
 
 
 ```
