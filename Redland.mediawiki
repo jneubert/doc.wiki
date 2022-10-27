@@ -31,8 +31,6 @@ adapted from https://github.com/ropensci/rdflib/blob/master/inst/docker/Dockerfi
 `RDF::Helper 2.01` had errors in the make step. The syntax errors were solved by patching the module (in /usr/local/src/RDF-Helper-patched). An error related to RDF::Helper::RDFQuery was ignored, and the module installed anyway.
 
 
-```
-
 ==Installation on CentOS 7.x==
 
   sudo yum install libtool curl-devel mysql-devel sqlite-devel \
