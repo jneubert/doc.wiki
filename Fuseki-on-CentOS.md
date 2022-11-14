@@ -17,6 +17,33 @@ Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few a
 - create `/var/lib/fuseki/databases/temp`, which is not referenced in config.ttl, for batch operations (tdbloader, textindexer) in parallel to a running Fuseki, and make it owned by the operating user
 - locate text indexes in a `text` subdirectory beyond the dataset directory
 
+### Link systemd script (provided by fuseki dist)
+
+    cd /etc/systemd/system
+    sudo ln -s /opt/fuseki/fuseki.service .
+
+or provide customized version (as of v4.6.1, necessary for adding the `--tdb2` flag), e.g. in `/usr/local/etc/systemd/system/`
+
+### Custom logging
+
+Logging to file needs `/etc/rsyslog.d/fuseki.conf`:
+
+    if $programname == 'fuseki' then /var/log/fuseki/stderrout.log
+    if $programname == 'fuseki' then stop
+
+To activate: 
+
+    sudo systemctl restart rsyslog
+
+_Not sure if the following works__
+
+Leave `/opt/fuseki/log4j2.properties` untouched, and modify a copy of it in `/etc/fuseki`.
+
+Add a line to `/etc/systemd/system/fuseki.service`:
+
+    Environment=LOGGING=-Dlog4j.configurationFile=/etc/fuseki/log4j2.properties
+
+
 ## Install new minor version of Fuseki
 
 - Extract apache-jena-fuseki-x.y.z.tar.gz to `/opt`
@@ -24,13 +51,6 @@ Based on https://github.com/NatLibFi/Skosmos/wiki/InstallTutorial - only a few a
 - Replace `/opt/fuseki` symlink
 - Start fuseki `sudo /opt/fuseki/fuseki start`
 
-## Custom logging
-
-Leave `/opt/fuseki/log4j2.properties` untouched, and modify a copy of it in `/etc/fuseki`.
-
-Add a line to `/etc/systemd/system/fuseki.service`:
-
-    Environment=LOGGING=-Dlog4j.configurationFile=/etc/fuseki/log4j2.properties
 
 ## Migrating datasets from Fuseki 2.x to 3.x
 
