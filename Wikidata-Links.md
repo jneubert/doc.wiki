@@ -2,6 +2,10 @@ Some links for working with Wikidata, mostly in the context of authority and KOS
 
 See also [Wikidata Workflows](Wikidata-Workflows)
 
+# Data model
+
+- [Wikibook SPARQL/WIKIDATA Qualifiers, References and Ranks](https://en.wikibooks.org/wiki/SPARQL/WIKIDATA_Qualifiers,_References_and_Ranks)
+
 # Tools
 
 ## Browsing
