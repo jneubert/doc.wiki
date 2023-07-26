@@ -2,10 +2,6 @@ Some links for working with Wikidata, mostly in the context of authority and KOS
 
 See also [Wikidata Workflows](Wikidata-Workflows)
 
-# Data model
-
-- [Wikibook SPARQL/WIKIDATA Qualifiers, References and Ranks](https://en.wikibooks.org/wiki/SPARQL/WIKIDATA_Qualifiers,_References_and_Ranks)
-
 # Tools
 
 ## Browsing
@@ -71,7 +67,8 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 - [RDF in Wikidata](https://www.wikidata.org/wiki/Wikidata:RDF)
   - [RDF dump format](https://www.mediawiki.org/wiki/Wikibase/Indexing/RDF_Dump_Format)
   - [Relation between properties in RDF and in Wikidata](https://www.wikidata.org/wiki/Wikidata:Relation_between_properties_in_RDF_and_in_Wikidata)
-
+- [Wikibook SPARQL/WIKIDATA Qualifiers, References and Ranks](https://en.wikibooks.org/wiki/SPARQL/WIKIDATA_Qualifiers,_References_and_Ranks)
+  - [RDF mapping diagram](https://en.wikibooks.org/wiki/SPARQL/WIKIDATA_Qualifiers,_References_and_Ranks#/media/File:Rdf_mapping-vector.svg)
 
 # Statistics/analytics/downloads
 - [Wikidata Statistics hub](https://www.wikidata.org/wiki/Wikidata:Statistics)
