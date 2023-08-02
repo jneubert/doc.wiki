@@ -41,7 +41,7 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 ## Batch download of subsets
 - [wdump - tool to create custom RDF dumps](https://wdumps.toolforge.org/)
 
-### APIs
+## APIs
 
 * [An introduction to using Wikidata APIs](https://agg-shashank.medium.com/an-introduction-to-using-wikidata-apis-a678ee6d2968)
 * [SPARQL/SERVICE - mwapi](https://en.wikibooks.org/wiki/SPARQL/SERVICE_-_mwapi)
