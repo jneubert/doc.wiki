@@ -41,6 +41,20 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 ## Batch download of subsets
 - [wdump - tool to create custom RDF dumps](https://wdumps.toolforge.org/)
 
+### APIs
+
+* [An introduction to using Wikidata APIs](https://agg-shashank.medium.com/an-introduction-to-using-wikidata-apis-a678ee6d2968)
+* [SPARQL/SERVICE - mwapi](https://en.wikibooks.org/wiki/SPARQL/SERVICE_-_mwapi)
+* [Wikibase/API](https://www.mediawiki.org/wiki/Wikibase/API)
+* [Wikidata:REST API](https://www.wikidata.org/wiki/Wikidata:REST_API)
+* [Wikibase REST API](https://doc.wikimedia.org/Wikibase/master/js/rest-api/) (formal definition)
+* [freearhey / wikidata](https://github.com/freearhey/wikidata) (PHP search and retrieve)
+* [Reconciliation API](https://openrefine.org/docs/technical-reference/reconciliation-api) (description)
+* [Reconciliation service test bench](https://reconciliation-api.github.io/testbench/#/client/https%3A%2F%2Fwikidata.reconci.link%2Fen%2Fapi)
+* [OpenRefine Wikibase - Wikibase reconciliation interface for OpenRefine](https://gitlab.com/nfdi4culture/ta1-data-enrichment/openrefine-wikibase)
+* [Reconciliation Service API v0.2 - W3C](https://www.w3.org/community/reports/reconciliation/CG-FINAL-specs-0.2-20230410/)
+* [tcdent / php-restclient](https://github.com/tcdent/php-restclient) (general PHP)
+
 # SPARQL Queries
 
 ## Endpoints
