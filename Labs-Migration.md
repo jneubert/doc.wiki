@@ -1,5 +1,3 @@
-# ZBW-Labs Migration
-
 
 ## Vorbereitung
 
@@ -52,14 +50,17 @@ gibt es Optimierungpotential bei den Parametern?
 
 Alternativen:
 - eigenes html-Verzeichnis, bin/ und templates/ eine Ebene höher
-- statt flache Struktur statt Unterverzeichnis-Struktur unter blog/ (mit {slug}.md und {slug}.html - schwieriger beim Umbenennen
+- flache Struktur statt Unterverzeichnis-Struktur unter blog/ (mit {slug}.md und {slug}.html - schwieriger beim Umbenennen
 
 
 ## Workflow
 
 noch nicht getestet
 
-- Text des reinen Blogbeitrags (ohne Seitenrahmen) wird in Markdown geschrieben und korrigiert
-- per Template (mit dem Seitenrahmen in HTML) wird daraus eine HTML-Seite unter blog/{slug} generiert
-- es gibt eine .md-Version (als Kopie der HTML-Version!) von /index, in die händisch der verlinkte Titel und der Anreiser-Text des neuen Beitrags (in Markdown) eingesetzt werden. Pandoc lässt das HTML-Markup unberührt und konvertiert nur den Markdown-Anteil.
+# Text des reinen Blogbeitrags (ohne Seitenrahmen) wird in Markdown geschrieben und korrigiert
+# per Template (mit dem Seitenrahmen in HTML) wird daraus eine HTML-Seite unter blog/{slug} generiert
+# es gibt eine .md-Version (als Kopie der HTML-Version!) von /index, in die händisch der verlinkte Titel und der Anreiser-Text des neuen Beitrags (in Markdown) eingesetzt werden. Pandoc lässt das HTML-Markup unberührt und konvertiert nur den Markdown-Anteil.
+# make-File zur Neugenerierung alle HTML-Seiten (wenn sich z.B. im Seitenrahmen-Template was geändert hat).
+
+Eine Konvertierung alter Seiten in Markdown wird sehr aufwendig, weil viele Drupal-HTML-Strukturen nicht erkannt werden (z.B. Tabellen), obwohl sie zumindest in Github-flavoured Markdown (Pandoc-Outputformat gfm) erlaubt sind.
 
