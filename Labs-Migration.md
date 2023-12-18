@@ -58,7 +58,7 @@ DONE
 
 1. Text des reinen Blogbeitrags (ohne Seitenrahmen) wird in Markdown als `index.md` geschrieben und korrigiert
 2. Aus dem Titel wird (z.B. per [slugify](https://blog.tersmitten.nl/slugify/)) ein Slug generiert, unter `blog/{slug}` ein Verzeichnis angelegt und `index.md` dort gespeichert.
-3. per Template (mit dem Seitenrahmen in HTML) wird daraus eine HTML-Seite `blog/{slug}/index.html` generiert.
+3. Durch Pandoc (Aufruf als `bin/mk_page.sh {slug}`) wird daraus per Template (mit dem Seitenrahmen in HTML) eine HTML-Seite `blog/{slug}/index.html` generiert.
 4. Als persistenter Link kann die URL *ohne* `/index.html` kommuniziert werden.
 5. (optional, noch nicht getestet) es gibt eine `/labs/index.md` (zunächst als Kopie der HTML-Version!), in die händisch der verlinkte Titel und der Anreiser-Text des neuen Beitrags (in Markdown) eingesetzt werden. Pandoc lässt das HTML-Markup unberührt und konvertiert nur den Markdown-Anteil.
 6. (todo) make-File zur Neugenerierung aller HTML-Seiten (wenn sich z.B. im Seitenrahmen-Template was geändert hat).
