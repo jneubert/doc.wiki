@@ -203,17 +203,18 @@ ins zentrale Repository senden.
 6. Das temporär im eigenen home Verzeichnis angelegte Repository kann jetzt gelöscht werden.
 
 ==Einzelne Commits zu Upstream-Repository beitragen==
-
+```
   # frischer Branch vom Upstream HEAD
   git checkout -b tmp
   git fetch upstream
   git reset --hard upstream/main
   
   # Ausgewählte Commits einfügen
-  git cherry-pick {commit-hash}
+  git cherry-pick <commit-hash>
   
   # temporären Branch pushen (Github bietet Erstellung von Pull Request an)
   git push origin tmp:tmp
+```
 
 ==diverse Fehlermeldungen==
 
