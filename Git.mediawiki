@@ -211,7 +211,6 @@ ins zentrale Repository senden.
 
   # Ausgewählte Commits einfügen
   git cherry-pick <commit-hash>
-  ...
   
   # temporären Branch pushen (Github bietet Erstellung von Pull Request an)
   git push origin tmp:tmp
