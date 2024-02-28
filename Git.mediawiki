@@ -215,6 +215,7 @@ ins zentrale Repository senden.
   # temporären Branch pushen (Github bietet Erstellung von Pull Request an)
   git push origin tmp:tmp
 ```
+https://stackoverflow.com/a/25955829
 
 ==diverse Fehlermeldungen==
 
