@@ -208,9 +208,9 @@ ins zentrale Repository senden.
   git checkout -b tmp
   git fetch upstream
   git reset --hard upstream/main
-
+  
   # Ausgewählte Commits einfügen
-  git cherry-pick <commit-hash>
+  git cherry-pick {commit-hash}
   
   # temporären Branch pushen (Github bietet Erstellung von Pull Request an)
   git push origin tmp:tmp
