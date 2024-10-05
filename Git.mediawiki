@@ -14,7 +14,22 @@ remote:
 
 Offenbar nicht im CentOS 7.x Paket für git enthalten, daher git-git19 installiert. Gitweb aus dem rpm verlinkt (/var/www/git) und [https://stackoverflow.com/questions/31532625/xml-parsing-error-when-trying-to-configure-gitweb-after-installing-bugzilla-perl angepasst], ohne ansonsten git19 zu aktivieren.
 
-==zentrales Git Projekt Repository auf ite-git==
+==Remote aus bestehendem lokalem Repo einrichten (ssh mit anderem Port)==
+
+auf lokalem Rechner:
+
+  cd xyz
+  git remote add origin ssh://myuser@myhost.org:1234/srv/git/xyz.git
+  git push origin main
+
+auf Server (unter User myuser):
+
+  cd /srv/git
+  git init --bare xyz.git
+
+Funktioniert nur mit explizitem ssh:// Protokoll
+
+==UNMAINTAINED zentrales Git Projekt Repository auf ite-git==
 
 ite-git ist physisch identisch mit ite-srv24
 
