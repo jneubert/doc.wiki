@@ -23,6 +23,7 @@ See also [Wikidata Workflows](Wikidata-Workflows)
   - https://wikidata-todo.toolforge.org/resolver.php?prop=P227&value=120434059 
   - add "&project=sqid" for alternate display
 - [Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/?property=P279&item=Q17152639&mode=both)
+- [Wikidata Edits Heatmap](https://wdrecentchanges.toolforge.org/)
 
 ## (Batch) editing, reconciliation
 - [Mix'n'match](https://mix-n-match.toolforge.org/) ([User manual](https://meta.wikimedia.org/wiki/Mix%27n%27match/Manual)), [WD Magnus Manske talk](https://www.wikidata.org/wiki/User_talk:Magnus_Manske)
