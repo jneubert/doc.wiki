@@ -221,3 +221,5 @@ Header add Access-Control-Allow-Methods "PUT, GET, POST, DELETE, OPTIONS"
   * [Config settings](https://github.com/ProjectMirador/mirador/blob/master/src/config/settings.js)
   * [Plugins](https://stackoverflow.com/questions/65962990/cant-get-miradorimagetools-plugin-to-work) (need custom build)
 
+* [Navigating the IIIF Landscape: A Guide to Finding Images & Manifests](https://liiive.now/blog/2025-02-navigating-the-iiif-landscape/) also tools, directories etc. (as of 2025)
+
