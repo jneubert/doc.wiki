@@ -99,6 +99,7 @@ See also [Wikidata Workflows](Wikidata-Workflows)
 - [WD Concepts Monitor](https://www.wikidata.org/wiki/Wikidata:Wikidata_Concepts_Monitor/WDCM_Journal)
 - [Wikiscan](http://wikidata.wikiscan.org/) (global usage visualizations)
 - [Quarry - Wikidata/Wikipedia statistics in SQL](https://quarry.wmflabs.org/) (w/o timeouts)
+- [Wikidata QRank](https://github.com/brawer/wikidata-qrank)
 
 # Guidelines
 
